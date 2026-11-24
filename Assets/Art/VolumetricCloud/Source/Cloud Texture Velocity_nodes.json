@@ -1,0 +1,318 @@
+{
+  "K2Node_FunctionResult_0": [
+    "FunctionReference=(MemberName=\"Cloud Texture Velocity\")",
+    {
+      "PinId": "DC005E5F46E39E81070CC28D1934E0BC",
+      "PinName": "\"execute\"",
+      "LinkedTo": "(K2Node_FunctionEntry_0 E7F9DBD24094D616C955248D4FD480AA,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "18DC29BA4E39549424F2AAB8422CC2C3",
+      "PinName": "\"ReturnValue\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_CallFunction_20 B1673CCA4271304886B9F583F235230E,)",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_FunctionEntry_0": [
+    "FunctionReference=(MemberName=\"Cloud Texture Velocity\")",
+    {
+      "PinId": "E7F9DBD24094D616C955248D4FD480AA",
+      "PinName": "\"then\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_FunctionResult_0 DC005E5F46E39E81070CC28D1934E0BC,)",
+      "PinCategory": "\"exec\""
+    }
+  ],
+  "K2Node_CallFunction_9": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"GreaterGreater_VectorRotator\")",
+    {
+      "PinId": "BE113E734135E9552B60BC9A5B5C32DF",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "2200EF20499C4FFD269CBD992A1A8D39",
+      "PinName": "\"A\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_CallFunction_5 441A351A483AA632E1556D98C07D4EFF,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "6DA7876A41C0C33C2F3F46A54A94859B",
+      "PinName": "\"B\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_CallFunction_8 7334F08947AA73ACD96E7BA39BC180F6,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "8AC4CE8249F821D0965FC4B50E3515E2",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_CallFunction_1 0DE5C1704D8475E3C9C777B16B76C204,)",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_VariableGet_46": [
+    "VariableReference=(MemberName=\"Cloud Direction\",MemberGuid=454CB64447E313E1C83A139D1F4A41C7,bSelfContext=True)",
+    {
+      "PinId": "CF8176A949116EB4A248C8A4ABEFAA1C",
+      "PinName": "\"Cloud Direction\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_1 E32E5A97417B786087C441B091EF846F,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "2530F7B240186D3B00D4689B98E9FFB9",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_CallFunction_8": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"MakeRotator\")",
+    {
+      "PinId": "736B0BA244BEF00FAD506D86052E3F54",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "D5FE34B1463CF866B5712AA1735DA539",
+      "PinName": "\"Roll\"",
+      "DefaultValue": "\"0.0\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "E834EDEE46D51325593CA88642636060",
+      "PinName": "\"Pitch\"",
+      "DefaultValue": "\"0.0\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "934BFF864E20294A894D328FE0987971",
+      "PinName": "\"Yaw\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_1 9D65658546BF6FE3D93030811F41A797,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "7334F08947AA73ACD96E7BA39BC180F6",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_CallFunction_9 6DA7876A41C0C33C2F3F46A54A94859B,)",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_CallFunction_20": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Multiply_VectorFloat\")",
+    {
+      "PinId": "B952204C40E9D0BA8483F2992729DC80",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "DB42D00E4C244A5F4EAFB2B27C9ADB64",
+      "PinName": "\"A\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_2 C953DB1E41EE38117926C59585488DC6,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "934D89F845DEE3A78605D2ADB262FDAA",
+      "PinName": "\"B\"",
+      "DefaultValue": "\"0.020000\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "B1673CCA4271304886B9F583F235230E",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_FunctionResult_0 18DC29BA4E39549424F2AAB8422CC2C3,)",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_CallFunction_5": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"MakeVector\")",
+    {
+      "PinId": "B4595F7244DA4B9BF2F777B2FF3AB30B",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "3BE3D0C043D89B0CA18B1A961D6DB127",
+      "PinName": "\"X\"",
+      "DefaultValue": "\"1.000000\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "49186DF540BF426BD1DA8BAAC212FF7B",
+      "PinName": "\"Y\"",
+      "DefaultValue": "\"0.0\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "26449F7449EC7B6CC4CE308E735C625D",
+      "PinName": "\"Z\"",
+      "DefaultValue": "\"0.0\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "441A351A483AA632E1556D98C07D4EFF",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_CallFunction_9 2200EF20499C4FFD269CBD992A1A8D39,)",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_PromotableOperator_0": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Multiply_DoubleDouble\")",
+    {
+      "PinId": "7B1C21C94F7960A053C3518483523EDC",
+      "PinName": "\"A\"",
+      "LinkedTo": "(K2Node_VariableGet_1 67D6A79F4A21A6B8D650FB911FB0D2A0,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "6C182D0442D23B1C7EF5AAB13F009779",
+      "PinName": "\"B\"",
+      "DefaultValue": "\"-1.000000\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "355569994B439F8D1C0BB0892AF5248B",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_CallFunction_0 F36342164A6AEEAD9BC149959A706780,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_VariableGet_1": [
+    "VariableReference=(MemberName=\"3D Noise Vertical Movement\",MemberGuid=75F3D0714A1B5A1AE10200A42F005FA7,bSelfContext=True)",
+    {
+      "PinId": "67D6A79F4A21A6B8D650FB911FB0D2A0",
+      "PinName": "\"3D Noise Vertical Movement\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_0 7B1C21C94F7960A053C3518483523EDC,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "F2FB16AF44E5DE920DCD5F890BAA0858",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_PromotableOperator_1": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Subtract_DoubleDouble\")",
+    {
+      "PinId": "E32E5A97417B786087C441B091EF846F",
+      "PinName": "\"A\"",
+      "LinkedTo": "(K2Node_VariableGet_46 CF8176A949116EB4A248C8A4ABEFAA1C,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "5445F0EF4B5E391A988EF284C79C077C",
+      "PinName": "\"B\"",
+      "DefaultValue": "\"180.000000\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "9D65658546BF6FE3D93030811F41A797",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_CallFunction_8 934BFF864E20294A894D328FE0987971,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_PromotableOperator_2": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Add_VectorVector\")",
+    {
+      "PinId": "D465389B4463046203F81A85FCABD771",
+      "PinName": "\"A\"",
+      "LinkedTo": "(K2Node_CallFunction_1 59803E294C6DF0E4E24D1095B97BED40,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "43439029408D54FA974E5D9FD170BFBE",
+      "PinName": "\"B\"",
+      "LinkedTo": "(K2Node_CallFunction_0 9125A31F4DFB9F1BCB362D9AC6B31332,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "C953DB1E41EE38117926C59585488DC6",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_CallFunction_20 DB42D00E4C244A5F4EAFB2B27C9ADB64,)",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_CallFunction_0": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"MakeVector\")",
+    {
+      "PinId": "021D5398401464A264D8EF9542D53422",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "0131457945966BF4076A8F89815696D2",
+      "PinName": "\"X\"",
+      "DefaultValue": "\"0.0\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "DC2CDE324DF1DA59E93D6D8550AB170E",
+      "PinName": "\"Y\"",
+      "DefaultValue": "\"0.0\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "F36342164A6AEEAD9BC149959A706780",
+      "PinName": "\"Z\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_0 355569994B439F8D1C0BB0892AF5248B,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "9125A31F4DFB9F1BCB362D9AC6B31332",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_2 43439029408D54FA974E5D9FD170BFBE,)",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_CallFunction_1": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Normal\")",
+    {
+      "PinId": "3DE2591C4B7CA788118DEAB010D44605",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "0DE5C1704D8475E3C9C777B16B76C204",
+      "PinName": "\"A\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_CallFunction_9 8AC4CE8249F821D0965FC4B50E3515E2,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "1C72B5824D8C707F2B344DB38EB005F9",
+      "PinName": "\"Tolerance\"",
+      "DefaultValue": "\"0.000100\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "59803E294C6DF0E4E24D1095B97BED40",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_2 D465389B4463046203F81A85FCABD771,)",
+      "PinCategory": "\"struct\""
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+Editor=UDSUnity.Editor.UDSCloudModesInspector
+Selection=1
+CustomInspector=UDSUnity.Editor.UDSCloudModesInspector, Assembly-CSharp-Editor, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null

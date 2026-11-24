@@ -1,0 +1,2 @@
+Scene saved. Closed empty Failed to load layout placeholders=1
+Runtime UI verified: switched 2D to volume and back; shared speed 0.33 persisted.

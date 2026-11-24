@@ -1,0 +1,18 @@
+passed=True
+2D speedZeroChangedPixels=0
+2D windChangedPixels=351919
+2D phaseChangedPixels=332737
+2D formationChangedPixels=305048
+Volume speedZeroChangedPixels=0
+Volume windChangedPixels=299594
+Volume phaseChangedPixels=327824
+Volume formationChangedPixels=287622
+2D singleLayerChangedPixels=302864
+2D cloudPixels=314526
+2D foregroundDepthError=0
+motion speedRatioError=0
+motion directionOppositeError=2.449294E-17
+motion modeSwitchStateError=0
+motion timeOfDayPhaseError=1.490116E-08
+VolumetricCloud/UDS 2D Dynamic Clouds URP supported=True errors=0
+VolumetricCloud/UDS Volumetric Clouds URP supported=True errors=0

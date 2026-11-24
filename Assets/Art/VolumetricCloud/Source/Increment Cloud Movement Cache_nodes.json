@@ -1,0 +1,1850 @@
+{
+  "K2Node_FunctionEntry_0": [
+    "FunctionReference=(MemberName=\"Increment Cloud Movement Cache\")",
+    {
+      "PinId": "1A98734446E317E5FC0FB6B9FD41F955",
+      "PinName": "\"then\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_14 920326624BCBBC7C8C2A099732BC6219,)",
+      "PinCategory": "\"exec\""
+    }
+  ],
+  "K2Node_CommutativeAssociativeBinaryOperator_0": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Multiply_DoubleDouble\")",
+    {
+      "PinId": "2F327E0848992360D18B588165FBEAEF",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "5F898BF94BD57BA1588B13B85422884D",
+      "PinName": "\"A\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_7 09C509B94CF0AEAD471E8298B6C66D99,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "8F25C50843B1F9063ED36190F10BE0E3",
+      "PinName": "\"B\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_VariableGet_23 BE9996244FC416EEEA804C8EB448D578,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "E44FEE7D49439D2C3AB869BBFB0BA31D",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_VariableSet_11 6607B66F4893F083546002BF60108073,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_CommutativeAssociativeBinaryOperator_7": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Multiply_DoubleDouble\")",
+    {
+      "PinId": "B3FC56314BB76EE190C9ADA340A15555",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "C06224F647162CC0B4E4E1A912D161C8",
+      "PinName": "\"A\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_VariableGet_27 5819045B4BBBA4D2C96746B9442AE058,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "601765B84187B8F84ABDFF876473DE5F",
+      "PinName": "\"B\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_VariableGet_6 1BBD16EE4A051A742CBB2BBE3BC0526C,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "458C94E5497E140223012D810E8A4557",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_VariableSet_16 F6D773C64590938DD43688BA672A3AFB,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_VariableGet_6": [
+    "VariableReference=(MemberName=\"Time Speed\",MemberGuid=F6C09D8944ED8CD23B11FDBC5ED1DE61,bSelfContext=True)",
+    {
+      "PinId": "1BBD16EE4A051A742CBB2BBE3BC0526C",
+      "PinName": "\"Time Speed\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_CommutativeAssociativeBinaryOperator_7 601765B84187B8F84ABDFF876473DE5F,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "A1D993BA4427E27A23B667947089A63C",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_VariableSet_11": [
+    "VariableReference=(MemberScope=\"Increment Cloud Movement Cache\",MemberName=\"Clouds Time Offset\",MemberGuid=7B50A58E4392A649737300AD902CAA30)",
+    {
+      "PinId": "68DC758E42596A80B916688FE8A19ABE",
+      "PinName": "\"execute\"",
+      "LinkedTo": "(K2Node_VariableSet_16 B28B15304D5562ECC5CF269AA61D2968,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "28A991B74FBB228C310508AB39DBCFD1",
+      "PinName": "\"then\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_3 9888859544156C7B3A8E15B5C03DA6E9,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "6607B66F4893F083546002BF60108073",
+      "PinName": "\"Clouds Time Offset\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_CommutativeAssociativeBinaryOperator_0 E44FEE7D49439D2C3AB869BBFB0BA31D,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "6EAB65C3449B0DDBD7474DBE9438F250",
+      "PinName": "\"Output_Get\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_VariableSet_12": [
+    "VariableReference=(MemberName=\"Clouds B Time\",MemberGuid=B526CD404B1B34C18F96CFB63036FFF5,bSelfContext=True)",
+    {
+      "PinId": "B9A8D8874A31C3517E50BEB2E3E45FA0",
+      "PinName": "\"execute\"",
+      "LinkedTo": "(K2Node_VariableSet_3 E96951A349944C643183609850C56E44,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "A8EC9CD040BF80A74AF94AABD7373CFF",
+      "PinName": "\"then\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_17 EFAB9A8B4C8EFE7957FF7FA3BE6F64D6,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "24CDEE8E427F7036A52129A5A9D85325",
+      "PinName": "\"Clouds B Time\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_2 B70668A240CF982B1C74B0874BF39AC4,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "185E2C06434D38F458A4BDB8886E05B8",
+      "PinName": "\"Output_Get\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "8B954E8A49E7CBC4943A729778BFDDE7",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_PromotableOperator_2": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Add_DoubleDouble\")",
+    {
+      "PinId": "684BBF9C4068B7F169F0948860437353",
+      "PinName": "\"A\"",
+      "LinkedTo": "(K2Node_VariableGet_28 B399483A46B634B7D3E7BA85E08464E5,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "4756BD244BE2AA45E56016BB120F43E3",
+      "PinName": "\"B\"",
+      "LinkedTo": "(K2Node_VariableGet_30 EB637E2B467BD43CBEC4FFA71F654BDD,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "B70668A240CF982B1C74B0874BF39AC4",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_12 24CDEE8E427F7036A52129A5A9D85325,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_VariableGet_30": [
+    "VariableReference=(MemberName=\"Clouds B Time\",MemberGuid=B526CD404B1B34C18F96CFB63036FFF5,bSelfContext=True)",
+    {
+      "PinId": "EB637E2B467BD43CBEC4FFA71F654BDD",
+      "PinName": "\"Clouds B Time\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_2 4756BD244BE2AA45E56016BB120F43E3,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "5381973D47360A54B6C98EADEB4BAEE4",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_CallFunction_12": [
+    "FunctionReference=(MemberName=\"Cloud Texture Velocity\",MemberGuid=6790ECA04F5B3B0634B10AA06A43D7AB,bSelfContext=True)",
+    {
+      "PinId": "50EEDA2A456E01F9CB14339F82A57EC2",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "0E355FDD44A5FD56E3803A80E101A2CB",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_VariableSet_17 7C7BBCC54B28512CF8E3A09A0334375E,)",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_CommutativeAssociativeBinaryOperator_10": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Add_VectorVector\")",
+    {
+      "PinId": "EB7357124826CEB955E8B084C5E95E92",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "A47961524FCC25F81DFFF280CBB50AFB",
+      "PinName": "\"A\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_VariableGet_16 BD4EF99C4D86D6BE706C028FD7AF846F,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "9EFD39AA4D9060368BDCD2BCDBDDC3F3",
+      "PinName": "\"B\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_8 2F044BB0440DCBBBEA888FB8ADE7BA75,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "3A0362774B9EB7A797BE799C39A46483",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_VariableSet_7 B410BE63498228963AA64896163FC99E,)",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_VariableSet_7": [
+    "VariableReference=(MemberName=\"Clouds Position\",MemberGuid=DE8442CA46C84CEC2BA682A4459B7C6A,bSelfContext=True)",
+    {
+      "PinId": "C656E17B4EAD2F94E7CD11827FD33C61",
+      "PinName": "\"execute\"",
+      "LinkedTo": "(K2Node_VariableSet_18 91DBBEA345B4278CD00EB39125860458,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "0D70CC2A410AC78B16ADD59A097C31A5",
+      "PinName": "\"then\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_13 0DDA67D64EBB43AFF518CE91372F26C4,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "B410BE63498228963AA64896163FC99E",
+      "PinName": "\"Clouds Position\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_CommutativeAssociativeBinaryOperator_10 3A0362774B9EB7A797BE799C39A46483,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "99077B4F444B7DC19076A593F358D59B",
+      "PinName": "\"Output_Get\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "BDE5702346460659FA52779586D1EB42",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_VariableGet_16": [
+    "VariableReference=(MemberName=\"Clouds Position\",MemberGuid=DE8442CA46C84CEC2BA682A4459B7C6A,bSelfContext=True)",
+    {
+      "PinId": "BD4EF99C4D86D6BE706C028FD7AF846F",
+      "PinName": "\"Clouds Position\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_CommutativeAssociativeBinaryOperator_10 A47961524FCC25F81DFFF280CBB50AFB,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "CD617F3C43B20B8C82C292A86F355D94",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_CallFunction_39": [
+    "FunctionReference=(MemberName=\"Cloud Texture Pan Scale\",MemberGuid=E85EE8EC4E5ED3CED4AC588F28CD4599,bSelfContext=True)",
+    {
+      "PinId": "1F4F2D464A9FBD9FAAE2589AC46551BB",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "60E326694486635B81365C9F9D4D05E0",
+      "PinName": "\"Scale\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_8 4E60C26D43AE936096FD5FB73DF2384A,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_PromotableOperator_12": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Multiply_VectorVector\")",
+    {
+      "PinId": "0E68E4AD4CE09518795DE19C0DCCDB60",
+      "PinName": "\"A\"",
+      "LinkedTo": "(K2Node_VariableGet_31 6CA3ADBE4B846E0EEE1D49BAFD2FDF2F,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "5D29B42C4B83F8A3B261D59B613C9436",
+      "PinName": "\"B\"",
+      "LinkedTo": "(K2Node_VariableGet_29 B399483A46B634B7D3E7BA85E08464E5,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "F4788E7C441C4E0AB68612ADC1681AED",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_1 EECF94DC447DF42E3092DB87EC59361A,)",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_VariableGet_17": [
+    "VariableReference=(MemberName=\"Fog Position\",MemberGuid=710E14244074DC1EE87C5B93CC3B0433,bSelfContext=True)",
+    {
+      "PinId": "ADDE325746EF7A2EDD32B797E85D90B4",
+      "PinName": "\"Fog Position\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_15 3D1CCD4F460A9D66F03B268506FB5616,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "66247FE9457D0AA44547B69967257FA7",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_VariableSet_13": [
+    "VariableReference=(MemberName=\"Fog Position\",MemberGuid=710E14244074DC1EE87C5B93CC3B0433,bSelfContext=True)",
+    {
+      "PinId": "0DDA67D64EBB43AFF518CE91372F26C4",
+      "PinName": "\"execute\"",
+      "LinkedTo": "(K2Node_VariableSet_7 0D70CC2A410AC78B16ADD59A097C31A5,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "306B5DE144341539BF106EAD8BD67A8D",
+      "PinName": "\"then\"",
+      "Direction": "\"EGPD_Output\"",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "AF4DAABC4792E50ACD40F0B2137291DE",
+      "PinName": "\"Fog Position\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_15 99B92A3A494793D4F04A6BB6B8F7F3C5,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "2E4C2ECF46D93E46740C5A9BA3491C81",
+      "PinName": "\"Output_Get\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "B125A99E4A41B0B69925959C140BE607",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_PromotableOperator_15": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Add_VectorVector\")",
+    {
+      "PinId": "3D1CCD4F460A9D66F03B268506FB5616",
+      "PinName": "\"A\"",
+      "LinkedTo": "(K2Node_VariableGet_17 ADDE325746EF7A2EDD32B797E85D90B4,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "8E4577924EDC95FCF57A5AB7EBEE1BCD",
+      "PinName": "\"B\"",
+      "LinkedTo": "(K2Node_PromotableOperator_5 F4788E7C441C4E0AB68612ADC1681AED,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "99B92A3A494793D4F04A6BB6B8F7F3C5",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_13 AF4DAABC4792E50ACD40F0B2137291DE,)",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_PromotableOperator_8": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Multiply_VectorVector\")",
+    {
+      "PinId": "B2431AB44D54D09492900BAD2ED2D5B2",
+      "PinName": "\"A\"",
+      "LinkedTo": "(K2Node_VariableGet_4 1549CE6B4772CBD11775E59D37CDE26A,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "4E60C26D43AE936096FD5FB73DF2384A",
+      "PinName": "\"B\"",
+      "LinkedTo": "(K2Node_CallFunction_39 60E326694486635B81365C9F9D4D05E0,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "2F044BB0440DCBBBEA888FB8ADE7BA75",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_CommutativeAssociativeBinaryOperator_10 9EFD39AA4D9060368BDCD2BCDBDDC3F3,)",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_PromotableOperator_5": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Multiply_VectorVector\")",
+    {
+      "PinId": "0E68E4AD4CE09518795DE19C0DCCDB60",
+      "PinName": "\"A\"",
+      "LinkedTo": "(K2Node_PromotableOperator_10 2F9D8E3E4BF027AD1A74369E14D6CEA7,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "5D29B42C4B83F8A3B261D59B613C9436",
+      "PinName": "\"B\"",
+      "DefaultValue": "\"80000.000000\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "F4788E7C441C4E0AB68612ADC1681AED",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_PromotableOperator_15 8E4577924EDC95FCF57A5AB7EBEE1BCD,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "58680C5944898EDBE88AD1B1F0DCF962",
+      "PinName": "\"C\"",
+      "LinkedTo": "(K2Node_VariableGet_2 39AE050B437A1D99864EF98F27DB6699,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_VariableGet_2": [
+    "VariableReference=(MemberName=\"Fog Noise Speed Scale\",MemberGuid=D14B936E473E6559E0C4778ED7310278,bSelfContext=True)",
+    {
+      "PinId": "39AE050B437A1D99864EF98F27DB6699",
+      "PinName": "\"Fog Noise Speed Scale\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_5 58680C5944898EDBE88AD1B1F0DCF962,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "33A6B33C4DBBE91040C726901F97B85C",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_VariableGet_29": [
+    "VariableReference=(MemberScope=\"Increment Cloud Movement Cache\",MemberName=\"Clouds Time Offset\",MemberGuid=4057150246B57614E5525C8BA84B0801)",
+    {
+      "PinId": "B399483A46B634B7D3E7BA85E08464E5",
+      "PinName": "\"Clouds Time Offset\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_12 5D29B42C4B83F8A3B261D59B613C9436,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_VariableSet_1": [
+    "VariableReference=(MemberScope=\"Increment Cloud Movement Cache\",MemberName=\"Cloud Movement Vector\",MemberGuid=70953D7B4E819EFAD65F638E22D96951)",
+    {
+      "PinId": "CE4CFA304B06F3CB6CA0B3B906C83E67",
+      "PinName": "\"execute\"",
+      "LinkedTo": "(K2Node_VariableSet_17 57B2B14F43E1ADC97E8B359DFF5C1AFB,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "43429ACB447FE643DF9E1B99869C3EDC",
+      "PinName": "\"then\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_18 1C168D2140A30985D9B3E18E61F9504C,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "EECF94DC447DF42E3092DB87EC59361A",
+      "PinName": "\"Cloud Movement Vector\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_12 F4788E7C441C4E0AB68612ADC1681AED,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "3B3531EF4ECEF39E8E88C49FDF90330F",
+      "PinName": "\"Output_Get\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_VariableGet_4": [
+    "VariableReference=(MemberScope=\"Increment Cloud Movement Cache\",MemberName=\"Cloud Movement Vector\",MemberGuid=70953D7B4E819EFAD65F638E22D96951)",
+    {
+      "PinId": "1549CE6B4772CBD11775E59D37CDE26A",
+      "PinName": "\"Cloud Movement Vector\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_8 B2431AB44D54D09492900BAD2ED2D5B2,)",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_VariableSet_0": [
+    "VariableReference=(MemberName=\"Clouds Position Color B\",MemberGuid=6287DE274AFC8A114F4412B96F670D6B,bSelfContext=True)",
+    {
+      "PinId": "2034DC8C46A91F9446FD0EA1E734BFB9",
+      "PinName": "\"execute\"",
+      "LinkedTo": "(K2Node_VariableSet_2 3EDDB20D4ABF65C18EB86AADDA487FF5,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "7EAA576C4EBDF0323D85C79D2E04AD4A",
+      "PinName": "\"then\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_6 DC1316FF455E4216EAC6A9B8A48CF31B,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "A8394513481B69BEBD0C7C88D3101C9C",
+      "PinName": "\"Clouds Position Color B\"",
+      "LinkedTo": "(K2Node_CallFunction_4 79AC6E8547A6B34596CC2EB26341DD26,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "0C66309740A76EA47FD6B896458CC4C8",
+      "PinName": "\"Output_Get\"",
+      "Direction": "\"EGPD_Output\"",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "CD6C661C41E18163521A98A544D4E50D",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_VariableSet_2": [
+    "VariableReference=(MemberName=\"Clouds Position Color A\",MemberGuid=A3256D964F39114BB0AFBDA7CC0DAE30,bSelfContext=True)",
+    {
+      "PinId": "481D3E2E41AE7B9758DA94BF7D2DF91D",
+      "PinName": "\"execute\"",
+      "LinkedTo": "(K2Node_Knot_0 98EC5CE342C7B79BD5CE48B5B847BCDA,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "3EDDB20D4ABF65C18EB86AADDA487FF5",
+      "PinName": "\"then\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_0 2034DC8C46A91F9446FD0EA1E734BFB9,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "9969FE9646EEF18F2A0A218F4FACBB50",
+      "PinName": "\"Clouds Position Color A\"",
+      "LinkedTo": "(K2Node_VariableGet_5 CBE322654F12D97077BA268E2FFA43A4,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "63B8A42443B4CA11817F2AAC57991EC8",
+      "PinName": "\"Output_Get\"",
+      "Direction": "\"EGPD_Output\"",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "0944D1204C0B23951B5E16B62C02EED2",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_VariableGet_5": [
+    "VariableReference=(MemberName=\"Clouds Position Color B\",MemberGuid=6287DE274AFC8A114F4412B96F670D6B,bSelfContext=True)",
+    {
+      "PinId": "CBE322654F12D97077BA268E2FFA43A4",
+      "PinName": "\"Clouds Position Color B\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_2 9969FE9646EEF18F2A0A218F4FACBB50,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "9018289549BFBFA00787D49D3557AFB4",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_VariableGet_9": [
+    "VariableReference=(MemberName=\"Clouds Position\",MemberGuid=DE8442CA46C84CEC2BA682A4459B7C6A,bSelfContext=True)",
+    {
+      "PinId": "80EEDE1847ACF4E3B8998FA669C88FCD",
+      "PinName": "\"Clouds Position\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_CallFunction_4 9F20E5F14E3E4D1E87DA9A90529A4711,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "CC7714A440268404318D0F8FA9D28F07",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_CallFunction_4": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Conv_VectorToLinearColor\")",
+    {
+      "PinId": "056EDD754DFB195A89B2D8814B2815F5",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "9F20E5F14E3E4D1E87DA9A90529A4711",
+      "PinName": "\"InVec\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_VariableGet_9 80EEDE1847ACF4E3B8998FA669C88FCD,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "79AC6E8547A6B34596CC2EB26341DD26",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_0 A8394513481B69BEBD0C7C88D3101C9C,)",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_VariableSet_3": [
+    "VariableReference=(MemberName=\"Clouds B Time Old\",MemberGuid=BDEB2FBE4E41173244B23CB480E11FFE,bSelfContext=True)",
+    {
+      "PinId": "9888859544156C7B3A8E15B5C03DA6E9",
+      "PinName": "\"execute\"",
+      "LinkedTo": "(K2Node_VariableSet_11 28A991B74FBB228C310508AB39DBCFD1,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "E96951A349944C643183609850C56E44",
+      "PinName": "\"then\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_12 B9A8D8874A31C3517E50BEB2E3E45FA0,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "1410419B4C0CD7CC668BC88AE6F2AB3B",
+      "PinName": "\"Clouds B Time Old\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_VariableGet_8 E0D19D784C844974DCC90983E6731A2F,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "6E7DE0494073C71977B46DA17B3D15E9",
+      "PinName": "\"Output_Get\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "E55A3F3046DE52A38134779E2F5BF276",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_VariableGet_8": [
+    "VariableReference=(MemberName=\"Clouds B Time\",MemberGuid=B526CD404B1B34C18F96CFB63036FFF5,bSelfContext=True)",
+    {
+      "PinId": "E0D19D784C844974DCC90983E6731A2F",
+      "PinName": "\"Clouds B Time\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_VariableSet_3 1410419B4C0CD7CC668BC88AE6F2AB3B,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "C1AFBEDE4AC23172DC5033967C3ECDE7",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_VariableGet_28": [
+    "VariableReference=(MemberScope=\"Increment Cloud Movement Cache\",MemberName=\"Clouds Time Offset\",MemberGuid=4057150246B57614E5525C8BA84B0801)",
+    {
+      "PinId": "B399483A46B634B7D3E7BA85E08464E5",
+      "PinName": "\"Clouds Time Offset\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_2 684BBF9C4068B7F169F0948860437353,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_VariableSet_6": [
+    "VariableReference=(MemberName=\"Fog Position Color A\",MemberGuid=778F82CB4479BC22759060BF4366AD3B,bSelfContext=True)",
+    {
+      "PinId": "DC1316FF455E4216EAC6A9B8A48CF31B",
+      "PinName": "\"execute\"",
+      "LinkedTo": "(K2Node_VariableSet_0 7EAA576C4EBDF0323D85C79D2E04AD4A,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "6D79EC684C70BA6C447BE0AAC68CFFC7",
+      "PinName": "\"then\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_8 A4FB39364C11B3C04C9341B495A1C660,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "4C34713141F37657C5BF72B7A396A79E",
+      "PinName": "\"Fog Position Color A\"",
+      "LinkedTo": "(K2Node_VariableGet_13 BCAC63564F096AA840A24C94A83B1568,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "364F386844641C5049690E8C5FB4BCFA",
+      "PinName": "\"Output_Get\"",
+      "Direction": "\"EGPD_Output\"",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "E81A22744106D8768780CE8A5F29B645",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_VariableGet_13": [
+    "VariableReference=(MemberName=\"Fog Position Color B\",MemberGuid=06689B0540D7AFB5EF56F68F136908FF,bSelfContext=True)",
+    {
+      "PinId": "BCAC63564F096AA840A24C94A83B1568",
+      "PinName": "\"Fog Position Color B\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_6 4C34713141F37657C5BF72B7A396A79E,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "10D5E2CE404CC33B5AE0559EB685651F",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_VariableSet_8": [
+    "VariableReference=(MemberName=\"Fog Position Color B\",MemberGuid=06689B0540D7AFB5EF56F68F136908FF,bSelfContext=True)",
+    {
+      "PinId": "A4FB39364C11B3C04C9341B495A1C660",
+      "PinName": "\"execute\"",
+      "LinkedTo": "(K2Node_VariableSet_6 6D79EC684C70BA6C447BE0AAC68CFFC7,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "FF7A7FF74FF381F871E429BCA1D19133",
+      "PinName": "\"then\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_4 0B3694F14E6DEF725071BFB76415C3DF,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "0E93600C4C088C3B6CFA74BB13D7C7A5",
+      "PinName": "\"Fog Position Color B\"",
+      "LinkedTo": "(K2Node_CallFunction_1 F6D972934234E62C4219FCACF94A11BF,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "842A715546DBA7F28B8A71A96AB1B731",
+      "PinName": "\"Output_Get\"",
+      "Direction": "\"EGPD_Output\"",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "4596DCEE41E6631CE0B3AE96FE3B273F",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_VariableGet_14": [
+    "VariableReference=(MemberName=\"Fog Position\",MemberGuid=710E14244074DC1EE87C5B93CC3B0433,bSelfContext=True)",
+    {
+      "PinId": "0A14A8344263F92360535A8D5610D21D",
+      "PinName": "\"Fog Position\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_CallFunction_1 64987A104CA91D9AE4E6E7B4566AA94E,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "FE1432AD49D9DE9712F99A812A0A9AD5",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_CallFunction_1": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Conv_VectorToLinearColor\")",
+    {
+      "PinId": "078DBE8047033DA52700DDA29CE04706",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "64987A104CA91D9AE4E6E7B4566AA94E",
+      "PinName": "\"InVec\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_VariableGet_14 0A14A8344263F92360535A8D5610D21D,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "F6D972934234E62C4219FCACF94A11BF",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_8 0E93600C4C088C3B6CFA74BB13D7C7A5,)",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_ExecutionSequence_0": [
+    {
+      "PinId": "1A3ED3DD4CEA66FDF8764999E52FF894",
+      "PinName": "\"execute\"",
+      "LinkedTo": "(K2Node_VariableSet_14 1D7ADBF2429C7B1510F475AC844AFCE3,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "6F4E19CD46D6EC69F6AEF7B9399AABA0",
+      "PinName": "\"then_0\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_5 7EAA93364359EEC5FAD56FBC89E12E99,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "9F61F02646B6E6948EBFA69E19E97EC3",
+      "PinName": "\"then_1\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_Knot_0 B9A2F1F341986CD898DF3FBC87BF1A7A,)",
+      "PinCategory": "\"exec\""
+    }
+  ],
+  "EdGraphNode_Comment_2": [
+    "NodeComment=\"Increment Position and Time\""
+  ],
+  "EdGraphNode_Comment_3": [
+    "NodeComment=\"Set Cached Values\""
+  ],
+  "K2Node_Knot_0": [
+    {
+      "PinId": "B9A2F1F341986CD898DF3FBC87BF1A7A",
+      "PinName": "\"InputPin\"",
+      "LinkedTo": "(K2Node_ExecutionSequence_0 9F61F02646B6E6948EBFA69E19E97EC3,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "98EC5CE342C7B79BD5CE48B5B847BCDA",
+      "PinName": "\"OutputPin\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_2 481D3E2E41AE7B9758DA94BF7D2DF91D,)",
+      "PinCategory": "\"exec\""
+    }
+  ],
+  "K2Node_PromotableOperator_6": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Multiply_VectorVector\")",
+    {
+      "PinId": "C5064FBF4747BF4B15475F80DE3506F1",
+      "PinName": "\"A\"",
+      "LinkedTo": "(K2Node_VariableGet_33 4E9808344F37472BFB628F9E54073B48,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "9A0FA41F499FCD2276C95ABECC748339",
+      "PinName": "\"B\"",
+      "DefaultValue": "\"1.000000,1.000000,0\"",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "C532A454494F65E56B3F9AA4ECB6329B",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_PromotableOperator_10 AE5C539345571245B78A7FA4BEE8684E,)",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_PromotableOperator_10": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Add_VectorVector\")",
+    {
+      "PinId": "AE5C539345571245B78A7FA4BEE8684E",
+      "PinName": "\"A\"",
+      "LinkedTo": "(K2Node_PromotableOperator_6 C532A454494F65E56B3F9AA4ECB6329B,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "A9F414694F67C3753BBAC39FF43C0B96",
+      "PinName": "\"B\"",
+      "LinkedTo": "(K2Node_CallFunction_14 D412BC7E43AB43250D693FB473D9F4A1,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "2F9D8E3E4BF027AD1A74369E14D6CEA7",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_PromotableOperator_5 0E68E4AD4CE09518795DE19C0DCCDB60,)",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_PromotableOperator_11": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Multiply_DoubleDouble\")",
+    {
+      "PinId": "05B218E541511510D40F54A985E38736",
+      "PinName": "\"A\"",
+      "LinkedTo": "(K2Node_CommutativeAssociativeBinaryOperator_1 38F4D3824F82ED4D99D4A283AD945801,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "6ADD811D461DF87045BDE89864F2AADD",
+      "PinName": "\"B\"",
+      "LinkedTo": "(K2Node_VariableGet_26 5819045B4BBBA4D2C96746B9442AE058,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "BDBDFDC24209BCC38C986BA71400374E",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_CallFunction_14 344F4BB64D8ACC205C76C592128C0B18,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_VariableSet_14": [
+    "VariableReference=(MemberScope=\"Increment Cloud Movement Cache\",MemberName=\"Time Delta\",MemberGuid=05D3360841A8655415B697B2DDF88CBF)",
+    {
+      "PinId": "920326624BCBBC7C8C2A099732BC6219",
+      "PinName": "\"execute\"",
+      "LinkedTo": "(K2Node_FunctionEntry_0 1A98734446E317E5FC0FB6B9FD41F955,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "1D7ADBF2429C7B1510F475AC844AFCE3",
+      "PinName": "\"then\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_ExecutionSequence_0 1A3ED3DD4CEA66FDF8764999E52FF894,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "80DAB31A49AAB428D545E38E3E11F772",
+      "PinName": "\"Time Delta\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_CallFunction_13 F24CA3DE4D59E5B6D4C78EA530EB2EA5,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "A23229C14583D167897E4F976C9B13F4",
+      "PinName": "\"Output_Get\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_VariableGet_27": [
+    "VariableReference=(MemberScope=\"Increment Cloud Movement Cache\",MemberName=\"Time Delta\",MemberGuid=05D3360841A8655415B697B2DDF88CBF)",
+    {
+      "PinId": "5819045B4BBBA4D2C96746B9442AE058",
+      "PinName": "\"Time Delta\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_CommutativeAssociativeBinaryOperator_7 C06224F647162CC0B4E4E1A912D161C8,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_VariableGet_26": [
+    "VariableReference=(MemberScope=\"Increment Cloud Movement Cache\",MemberName=\"Time Delta\",MemberGuid=05D3360841A8655415B697B2DDF88CBF)",
+    {
+      "PinId": "5819045B4BBBA4D2C96746B9442AE058",
+      "PinName": "\"Time Delta\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_11 6ADD811D461DF87045BDE89864F2AADD,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_CallFunction_14": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"MakeVector\")",
+    {
+      "PinId": "F7E6890E4199C5719B0F6D8DDBEE456B",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "E64A24A54096BADE75CDB7A4505BFF64",
+      "PinName": "\"X\"",
+      "DefaultValue": "\"0.0\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "A7FADAF04F75044E45A5DE8319CBAB95",
+      "PinName": "\"Y\"",
+      "DefaultValue": "\"0.0\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "344F4BB64D8ACC205C76C592128C0B18",
+      "PinName": "\"Z\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_11 BDBDFDC24209BCC38C986BA71400374E,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "D412BC7E43AB43250D693FB473D9F4A1",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_10 A9F414694F67C3753BBAC39FF43C0B96,)",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_VariableSet_16": [
+    "VariableReference=(MemberScope=\"Increment Cloud Movement Cache\",MemberName=\"Shared Time Offset\",MemberGuid=D9786E024A01CD552A57778C7A4E4076)",
+    {
+      "PinId": "0E89DA0E4D9375E39E9FF1AB1C4246D6",
+      "PinName": "\"execute\"",
+      "LinkedTo": "(K2Node_VariableSet_5 34C653304027CDD5A12B38AE85ACAB3A,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "B28B15304D5562ECC5CF269AA61D2968",
+      "PinName": "\"then\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_11 68DC758E42596A80B916688FE8A19ABE,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "F6D773C64590938DD43688BA672A3AFB",
+      "PinName": "\"Shared Time Offset\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_CommutativeAssociativeBinaryOperator_7 458C94E5497E140223012D810E8A4557,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "C6D8475F49094449FB4BC5BF02373E2D",
+      "PinName": "\"Output_Get\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_VariableGet_23": [
+    "VariableReference=(MemberScope=\"Increment Cloud Movement Cache\",MemberName=\"Shared Time Offset\",MemberGuid=D9786E024A01CD552A57778C7A4E4076)",
+    {
+      "PinId": "BE9996244FC416EEEA804C8EB448D578",
+      "PinName": "\"Shared Time Offset\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_CommutativeAssociativeBinaryOperator_0 8F25C50843B1F9063ED36190F10BE0E3,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_VariableSet_17": [
+    "VariableReference=(MemberScope=\"Increment Cloud Movement Cache\",MemberName=\"Texture Velocity\",MemberGuid=EDFF06894B5CD34B83136CB313A08EF3)",
+    {
+      "PinId": "EFAB9A8B4C8EFE7957FF7FA3BE6F64D6",
+      "PinName": "\"execute\"",
+      "LinkedTo": "(K2Node_VariableSet_12 A8EC9CD040BF80A74AF94AABD7373CFF,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "57B2B14F43E1ADC97E8B359DFF5C1AFB",
+      "PinName": "\"then\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_1 CE4CFA304B06F3CB6CA0B3B906C83E67,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "7C7BBCC54B28512CF8E3A09A0334375E",
+      "PinName": "\"Texture Velocity\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_CallFunction_12 0E355FDD44A5FD56E3803A80E101A2CB,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "10A09C694181C3287AB75EA7654937DD",
+      "PinName": "\"Output_Get\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_VariableGet_31": [
+    "VariableReference=(MemberScope=\"Increment Cloud Movement Cache\",MemberName=\"Texture Velocity\",MemberGuid=EDFF06894B5CD34B83136CB313A08EF3)",
+    {
+      "PinId": "6CA3ADBE4B846E0EEE1D49BAFD2FDF2F",
+      "PinName": "\"Texture Velocity\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_12 0E68E4AD4CE09518795DE19C0DCCDB60,)",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_PromotableOperator_4": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Multiply_VectorVector\")",
+    {
+      "PinId": "0E68E4AD4CE09518795DE19C0DCCDB60",
+      "PinName": "\"A\"",
+      "LinkedTo": "(K2Node_VariableGet_25 6CA3ADBE4B846E0EEE1D49BAFD2FDF2F,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "5D29B42C4B83F8A3B261D59B613C9436",
+      "PinName": "\"B\"",
+      "LinkedTo": "(K2Node_PromotableOperator_13 EE2B25124743C18C22BAD3BC5E75E3FD,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "F4788E7C441C4E0AB68612ADC1681AED",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_18 867400744DB1D62814D38A900D94C585,)",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_VariableGet_25": [
+    "VariableReference=(MemberScope=\"Increment Cloud Movement Cache\",MemberName=\"Texture Velocity\",MemberGuid=EDFF06894B5CD34B83136CB313A08EF3)",
+    {
+      "PinId": "6CA3ADBE4B846E0EEE1D49BAFD2FDF2F",
+      "PinName": "\"Texture Velocity\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_4 0E68E4AD4CE09518795DE19C0DCCDB60,)",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_VariableGet_32": [
+    "VariableReference=(MemberScope=\"Increment Cloud Movement Cache\",MemberName=\"Shared Time Offset\",MemberGuid=D9786E024A01CD552A57778C7A4E4076)",
+    {
+      "PinId": "A274D0734F174071E849F896CEF41D99",
+      "PinName": "\"Shared Time Offset\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_13 4FABA7AA432D5DA01DCDBE826AD0BB9A,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_PromotableOperator_13": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Multiply_DoubleDouble\")",
+    {
+      "PinId": "4FABA7AA432D5DA01DCDBE826AD0BB9A",
+      "PinName": "\"A\"",
+      "LinkedTo": "(K2Node_VariableGet_32 A274D0734F174071E849F896CEF41D99,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "A00F1D814348769D159308AA1AEFBB90",
+      "PinName": "\"B\"",
+      "LinkedTo": "(K2Node_PromotableOperator_14 9D899A73440ACB52AFF40DBEF5358154,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "EE2B25124743C18C22BAD3BC5E75E3FD",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_PromotableOperator_4 5D29B42C4B83F8A3B261D59B613C9436,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_VariableSet_18": [
+    "VariableReference=(MemberScope=\"Increment Cloud Movement Cache\",MemberName=\"Fog Movement Vector\",MemberGuid=7398B572425A3281ED9E63AAA8A53744)",
+    {
+      "PinId": "1C168D2140A30985D9B3E18E61F9504C",
+      "PinName": "\"execute\"",
+      "LinkedTo": "(K2Node_VariableSet_1 43429ACB447FE643DF9E1B99869C3EDC,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "91DBBEA345B4278CD00EB39125860458",
+      "PinName": "\"then\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_7 C656E17B4EAD2F94E7CD11827FD33C61,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "867400744DB1D62814D38A900D94C585",
+      "PinName": "\"Fog Movement Vector\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_4 F4788E7C441C4E0AB68612ADC1681AED,)",
+      "PinCategory": "\"struct\""
+    },
+    {
+      "PinId": "FEB676F24F6F49D7CA3632B9FC84DACE",
+      "PinName": "\"Output_Get\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_VariableGet_33": [
+    "VariableReference=(MemberScope=\"Increment Cloud Movement Cache\",MemberName=\"Fog Movement Vector\",MemberGuid=7398B572425A3281ED9E63AAA8A53744)",
+    {
+      "PinId": "4E9808344F37472BFB628F9E54073B48",
+      "PinName": "\"Fog Movement Vector\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0, 0, 0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_6 C5064FBF4747BF4B15475F80DE3506F1,)",
+      "PinCategory": "\"struct\""
+    }
+  ],
+  "K2Node_PromotableOperator_14": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Multiply_DoubleDouble\")",
+    {
+      "PinId": "D27417844BB006201BFAFEB53D3E5480",
+      "PinName": "\"A\"",
+      "LinkedTo": "(K2Node_VariableGet_15 867C95634B28A612318D7283E2B80A87,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "03EED423482E0FFBAAB1F6B8D355EF43",
+      "PinName": "\"B\"",
+      "DefaultValue": "\"0.350000\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "9D899A73440ACB52AFF40DBEF5358154",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_PromotableOperator_13 A00F1D814348769D159308AA1AEFBB90,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_VariableSet_4": [
+    "VariableReference=(MemberName=\"Time of Last Cloud Cache\",MemberGuid=84753A1B4F2A53B02D2A2BB43EB8940E,bSelfContext=True)",
+    {
+      "PinId": "0B3694F14E6DEF725071BFB76415C3DF",
+      "PinName": "\"execute\"",
+      "LinkedTo": "(K2Node_VariableSet_8 FF7A7FF74FF381F871E429BCA1D19133,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "96D9E0DB4708E0C51022558CAF6C80AD",
+      "PinName": "\"then\"",
+      "Direction": "\"EGPD_Output\"",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "1E1A39CA4C5C624729367ABA10FD2CA7",
+      "PinName": "\"Time of Last Cloud Cache\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_CallFunction_9 56C6A07A4D92684A73FA1FA0583C2838,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "9ACA5E1249674B50A3299FACD9B075FE",
+      "PinName": "\"Output_Get\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "84756C5E42A6D643CBC58B905EE689BF",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_CallFunction_9": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetSystemLibrary'\",MemberName=\"GetGameTimeInSeconds\")",
+    {
+      "PinId": "DAFAC6D84A6C6199E7A0399C30004529",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "1FB6593743C862BE357E28A57C8C2756",
+      "PinName": "\"WorldContextObject\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "56C6A07A4D92684A73FA1FA0583C2838",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_VariableSet_4 1E1A39CA4C5C624729367ABA10FD2CA7,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_VariableGet_10": [
+    "VariableReference=(MemberName=\"Cloud Movement Update Period\",MemberGuid=794D768A4A622B5D411EBF94327E03F7,bSelfContext=True)",
+    {
+      "PinId": "49980E5B448C97EA387CFB98A2CB4DC7",
+      "PinName": "\"Cloud Movement Update Period\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_CallFunction_13 85D7D55A45A0A34489F23A89FE27BE88,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "2AB6F6754E657C6FE777BCA578F1E104",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_CallFunction_13": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"SelectFloat\")",
+    {
+      "PinId": "ED051C4640BF19EAA9DC3CB610EBDA49",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "D43E1F774852A78E89DE44A59CC6A5D1",
+      "PinName": "\"A\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_VariableGet_19 3A93FDBC482B272AFAE50DBC8A518805,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "85D7D55A45A0A34489F23A89FE27BE88",
+      "PinName": "\"B\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_VariableGet_10 49980E5B448C97EA387CFB98A2CB4DC7,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "845031984D744F390B86C29E67BEBE89",
+      "PinName": "\"bPickA\"",
+      "DefaultValue": "\"false\"",
+      "LinkedTo": "(K2Node_CommutativeAssociativeBinaryOperator_3 F1D81B1A44577AF44BEA76A70D78D375,)",
+      "PinCategory": "\"bool\""
+    },
+    {
+      "PinId": "F24CA3DE4D59E5B6D4C78EA530EB2EA5",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_VariableSet_14 80DAB31A49AAB428D545E38E3E11F772,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_CallFunction_15": [
+    "FunctionReference=(MemberName=\"Runtime Or Initializing\",MemberGuid=36F524B24604FFFF1A59E18DAA4696B0,bSelfContext=True)",
+    {
+      "PinId": "251D401E49635A3677D937866F9DB67E",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "90DADB8B4E046AB3A3C4D0B15FBCD777",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"false\"",
+      "LinkedTo": "(K2Node_CommutativeAssociativeBinaryOperator_3 1FF2BEC24916CB2C910A4585DBF88AF9,)",
+      "PinCategory": "\"bool\""
+    }
+  ],
+  "K2Node_CommutativeAssociativeBinaryOperator_3": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"BooleanAND\")",
+    {
+      "PinId": "66721A5446B59BC584DCF89A84587D35",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "1FF2BEC24916CB2C910A4585DBF88AF9",
+      "PinName": "\"A\"",
+      "DefaultValue": "\"false\"",
+      "LinkedTo": "(K2Node_CallFunction_15 90DADB8B4E046AB3A3C4D0B15FBCD777,)",
+      "PinCategory": "\"bool\""
+    },
+    {
+      "PinId": "71F055AE410C3D0C84E780B83804EE29",
+      "PinName": "\"B\"",
+      "DefaultValue": "\"false\"",
+      "LinkedTo": "(K2Node_VariableGet_0 A5D180B7490244885987DB926439D414,)",
+      "PinCategory": "\"bool\""
+    },
+    {
+      "PinId": "F1D81B1A44577AF44BEA76A70D78D375",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"false\"",
+      "LinkedTo": "(K2Node_CallFunction_13 845031984D744F390B86C29E67BEBE89,)",
+      "PinCategory": "\"bool\""
+    }
+  ],
+  "K2Node_VariableGet_19": [
+    "VariableReference=(MemberName=\"Tick Delta Seconds\",MemberGuid=753985B44B7441B97C5B0A940E1A82E6,bSelfContext=True)",
+    {
+      "PinId": "3A93FDBC482B272AFAE50DBC8A518805",
+      "PinName": "\"Tick Delta Seconds\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_CallFunction_13 D43E1F774852A78E89DE44A59CC6A5D1,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "61187CED4EEA1F89F88AE19BD49A9605",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_VariableGet_11": [
+    "VariableReference=(MemberName=\"UDW Wind Value\",MemberGuid=EBC7F60C4D996E4ECFB4718D5DF8DD5F,bSelfContext=True)",
+    {
+      "PinId": "5A3FCD6E485264E7E87FB38AE2519764",
+      "PinName": "\"UDW Wind Value\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_CallFunction_97 5791671B41E0BB000D239990AA853640,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "18C632DE4A0D8DE1C5004C8A6E1D9EDA",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_CallFunction_97": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Divide_DoubleDouble\")",
+    {
+      "PinId": "73A750C44BFEE5EA823AB6952317761A",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "5791671B41E0BB000D239990AA853640",
+      "PinName": "\"A\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_VariableGet_11 5A3FCD6E485264E7E87FB38AE2519764,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "AAEF93F54AC5AD8BB1508CACFEF0E8DD",
+      "PinName": "\"B\"",
+      "DefaultValue": "\"10.000000\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "1C515350442AF85DE6707C95C90B7056",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_CallFunction_36 064056954A81748D548FC0AD9502EC03,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_CallFunction_36": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"MultiplyMultiply_FloatFloat\")",
+    {
+      "PinId": "A6BBA065452B162D82B5039C75DF498B",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "064056954A81748D548FC0AD9502EC03",
+      "PinName": "\"Base\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_CallFunction_97 1C515350442AF85DE6707C95C90B7056,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "45C7827B494007ACF4A4E8B8E8F189CB",
+      "PinName": "\"Exp\"",
+      "DefaultValue": "\"1.400000\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "5694C0A747363434099555B8A18155CD",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_3 61E18769419943EABF8AF2B0C4DDCC91,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_CallFunction_0": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"FClamp\")",
+    {
+      "PinId": "5F7BC9A94A5AC5DF4EB846BF3E789ABF",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "D153ECDE426E49B29220889F549C3409",
+      "PinName": "\"Value\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_3 CD3604F04D15F97486B2EBA96ABA8578,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "D1D1842B4C09780B6C00A2902057B574",
+      "PinName": "\"Min\"",
+      "DefaultValue": "\"0.050000\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "15D07A9A41E222A49BAA25A5172ACDDF",
+      "PinName": "\"Max\"",
+      "DefaultValue": "\"1.0\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "F78728EA4D1DB6F4751AECB71B23CE8A",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_VariableSet_5 2EA6010441345982554A5981DF62F598,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_PromotableOperator_3": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Multiply_DoubleDouble\")",
+    {
+      "PinId": "61E18769419943EABF8AF2B0C4DDCC91",
+      "PinName": "\"A\"",
+      "LinkedTo": "(K2Node_CallFunction_36 5694C0A747363434099555B8A18155CD,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "287E838D495E7A4466C07792BE30B922",
+      "PinName": "\"B\"",
+      "DefaultValue": "\"0.700000\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "CD3604F04D15F97486B2EBA96ABA8578",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_CallFunction_0 D153ECDE426E49B29220889F549C3409,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_VariableSet_5": [
+    "VariableReference=(MemberScope=\"Increment Cloud Movement Cache\",MemberName=\"UDW Wind Multiplier\",MemberGuid=9BF258144B81FA288A41D7A906AF951E)",
+    {
+      "PinId": "7EAA93364359EEC5FAD56FBC89E12E99",
+      "PinName": "\"execute\"",
+      "LinkedTo": "(K2Node_ExecutionSequence_0 6F4E19CD46D6EC69F6AEF7B9399AABA0,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "34C653304027CDD5A12B38AE85ACAB3A",
+      "PinName": "\"then\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_VariableSet_16 0E89DA0E4D9375E39E9FF1AB1C4246D6,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "2EA6010441345982554A5981DF62F598",
+      "PinName": "\"UDW Wind Multiplier\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_CallFunction_0 F78728EA4D1DB6F4751AECB71B23CE8A,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "C5E89B7B459F67BAA533119F74ADFC61",
+      "PinName": "\"Output_Get\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_VariableGet_1": [
+    "VariableReference=(MemberName=\"Cloud Speed\",MemberGuid=3031BDA64B179A660B39749CE54673C1,bSelfContext=True)",
+    {
+      "PinId": "C02505544027BC4CF33FB38E0FBC5A68",
+      "PinName": "\"Cloud Speed\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_7 2D10716049799584586391941705BEB1,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "84AB8B2E4AB97158C942E18F408D7A0A",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_PromotableOperator_7": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Multiply_DoubleDouble\")",
+    {
+      "PinId": "2D10716049799584586391941705BEB1",
+      "PinName": "\"A\"",
+      "LinkedTo": "(K2Node_VariableGet_1 C02505544027BC4CF33FB38E0FBC5A68,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "1EB12DE344FC580D394BE2BB0966C12F",
+      "PinName": "\"B\"",
+      "LinkedTo": "(K2Node_VariableGet_18 867C95634B28A612318D7283E2B80A87,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "09C509B94CF0AEAD471E8298B6C66D99",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_CommutativeAssociativeBinaryOperator_0 5F898BF94BD57BA1588B13B85422884D,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_VariableGet_18": [
+    "VariableReference=(MemberScope=\"Increment Cloud Movement Cache\",MemberName=\"UDW Wind Multiplier\",MemberGuid=9BF258144B81FA288A41D7A906AF951E)",
+    {
+      "PinId": "867C95634B28A612318D7283E2B80A87",
+      "PinName": "\"UDW Wind Multiplier\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_7 1EB12DE344FC580D394BE2BB0966C12F,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_VariableGet_15": [
+    "VariableReference=(MemberScope=\"Increment Cloud Movement Cache\",MemberName=\"UDW Wind Multiplier\",MemberGuid=9BF258144B81FA288A41D7A906AF951E)",
+    {
+      "PinId": "867C95634B28A612318D7283E2B80A87",
+      "PinName": "\"UDW Wind Multiplier\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_14 D27417844BB006201BFAFEB53D3E5480,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_CommutativeAssociativeBinaryOperator_1": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"FMax\")",
+    {
+      "PinId": "81D992F8438B3813852426A6AA5D2D44",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "64689B374ECDECD6B159E09E5157C374",
+      "PinName": "\"A\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_CallFunction_7 F55283314A166D385A7A24837DD75F58,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "CDA5DCE744ECA58129C98D8286E76E96",
+      "PinName": "\"B\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_CallFunction_8 B82BA00A41770122140A77ADBE4BFDB6,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "38F4D3824F82ED4D99D4A283AD945801",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_11 05B218E541511510D40F54A985E38736,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_VariableGet_20": [
+    "VariableReference=(MemberName=\"UDW Snow Value\",MemberGuid=481E531047127E41D78C5DA6F37DDBAE,bSelfContext=True)",
+    {
+      "PinId": "2C2D0CB24556D9E8F56DD5B8F3E242D2",
+      "PinName": "\"UDW Snow Value\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_16 0C8E79DE4709A3066C8D32A1DBCC74EB,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "0C3806234B2DCD0A63B1BFB4F1B9B173",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_VariableGet_21": [
+    "VariableReference=(MemberName=\"UDW Rain Value\",MemberGuid=950436014A3620D6F0345E8CBE333877,bSelfContext=True)",
+    {
+      "PinId": "02B83970483430EDA10B609C53D0B453",
+      "PinName": "\"UDW Rain Value\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_9 3BF24BBA459B1BA35EE1349360CA0496,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "5C81C331478E1D384E8E68BDA88F917E",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ],
+  "K2Node_PromotableOperator_9": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Subtract_DoubleDouble\")",
+    {
+      "PinId": "3BF24BBA459B1BA35EE1349360CA0496",
+      "PinName": "\"A\"",
+      "LinkedTo": "(K2Node_VariableGet_21 02B83970483430EDA10B609C53D0B453,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "B61BD4CF462739C9B5F6B5B97AB40F94",
+      "PinName": "\"B\"",
+      "DefaultValue": "\"1.000000\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "8BC5A0AA4EC6447582BF4496F42DC922",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_PromotableOperator_17 EB1AA9524ADBA706D21BC9838BB4870F,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_PromotableOperator_16": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Subtract_DoubleDouble\")",
+    {
+      "PinId": "0C8E79DE4709A3066C8D32A1DBCC74EB",
+      "PinName": "\"A\"",
+      "LinkedTo": "(K2Node_VariableGet_20 2C2D0CB24556D9E8F56DD5B8F3E242D2,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "5E92C52E4A053602EB80C6AD6FDE7EE9",
+      "PinName": "\"B\"",
+      "DefaultValue": "\"1.000000\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "09125886404699FBF9883090E357596A",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_PromotableOperator_18 CDCCD795464C6DE03B6100A8E37B2365,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_PromotableOperator_17": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Divide_DoubleDouble\")",
+    {
+      "PinId": "EB1AA9524ADBA706D21BC9838BB4870F",
+      "PinName": "\"A\"",
+      "LinkedTo": "(K2Node_PromotableOperator_9 8BC5A0AA4EC6447582BF4496F42DC922,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "D624C7C443A48F3190D531897F9D6909",
+      "PinName": "\"B\"",
+      "DefaultValue": "\"1400.000000\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "57632D8B4863314CA294498F1BC25629",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_CallFunction_7 5849E6684AFEDC9866156699C8D2719E,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_CallFunction_7": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"FClamp\")",
+    {
+      "PinId": "179742DA40CC211C97A58E8CBB4D8D0D",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "5849E6684AFEDC9866156699C8D2719E",
+      "PinName": "\"Value\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_17 57632D8B4863314CA294498F1BC25629,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "9CA3D24E46B6440B71FA8CA25B9E2B4B",
+      "PinName": "\"Min\"",
+      "DefaultValue": "\"0.0\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "68DF11424BAE7D7900E44AB81C7FA01B",
+      "PinName": "\"Max\"",
+      "DefaultValue": "\"0.005000\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "F55283314A166D385A7A24837DD75F58",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_CommutativeAssociativeBinaryOperator_1 64689B374ECDECD6B159E09E5157C374,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_PromotableOperator_18": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"Divide_DoubleDouble\")",
+    {
+      "PinId": "CDCCD795464C6DE03B6100A8E37B2365",
+      "PinName": "\"A\"",
+      "LinkedTo": "(K2Node_PromotableOperator_16 09125886404699FBF9883090E357596A,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "2579BBB84F6D4D9DCCA1038E5818B571",
+      "PinName": "\"B\"",
+      "DefaultValue": "\"5600.000000\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "32669E914B39B5AFC22CC18FB7EFF01C",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_CallFunction_8 4F48A92E4EE38E1CE61A8094DFB161A3,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_CallFunction_8": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"FClamp\")",
+    {
+      "PinId": "A1D326294436AB33DA9BF7972C0EC9E0",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "4F48A92E4EE38E1CE61A8094DFB161A3",
+      "PinName": "\"Value\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_PromotableOperator_18 32669E914B39B5AFC22CC18FB7EFF01C,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "97D6D93C45665411E2B1A68A2232D121",
+      "PinName": "\"Min\"",
+      "DefaultValue": "\"0.0\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "A72F0D68441E7C734859BF807478F03D",
+      "PinName": "\"Max\"",
+      "DefaultValue": "\"0.001250\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "B82BA00A41770122140A77ADBE4BFDB6",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_CommutativeAssociativeBinaryOperator_1 CDA5DCE744ECA58129C98D8286E76E96,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_VariableGet_0": [
+    "VariableReference=(MemberName=\"Cinematic Project Mode\",MemberGuid=4EC34D464F9FBAF79E03619A3E6E610D,bSelfContext=True)",
+    {
+      "PinId": "A5D180B7490244885987DB926439D414",
+      "PinName": "\"Cinematic Project Mode\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"false\"",
+      "LinkedTo": "(K2Node_CommutativeAssociativeBinaryOperator_3 71F055AE410C3D0C84E780B83804EE29,)",
+      "PinCategory": "\"bool\""
+    },
+    {
+      "PinId": "B3767FAD43D53F3B59B5D9BCFA3A4D89",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ]
+}

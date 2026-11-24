@@ -1,0 +1,112 @@
+{
+  "MaterialExpressionAdd_11": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Sun_Shine_Edges:MaterialExpressionMultiply_96'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Sun_Shine_Edges:MaterialExpressionMultiply_33'\")"
+  ],
+  "MaterialExpressionAdd_32": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionFunctionInput'Sun_Shine_Edges:MaterialExpressionFunctionInput_0'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Sun_Shine_Edges:MaterialExpressionMultiply_97'\")"
+  ],
+  "MaterialExpressionComment_0": [
+    "SizeX=1824",
+    "SizeY=412",
+    "Text=\"Moon and Sun Edge Shine\"",
+    "CommentColor=(R=1.000000,G=0.757300,B=0.339465,A=1.000000)"
+  ],
+  "MaterialExpressionComment_1": [
+    "SizeX=573",
+    "SizeY=211",
+    "Text=\"Add to Input\"",
+    "CommentColor=(R=0.485349,G=0.536318,B=1.000000,A=1.000000)"
+  ],
+  "MaterialExpressionComment_2": [
+    "SizeX=674",
+    "SizeY=328",
+    "Text=\"Dim Near Horizon\"",
+    "CommentColor=(R=0.649525,G=1.000000,B=0.499458,A=1.000000)"
+  ],
+  "MaterialExpressionComment_3": [
+    "SizeX=740",
+    "SizeY=284",
+    "Text=\"Multiply by Light Cloud Color\"",
+    "CommentColor=(R=0.436633,G=0.970143,B=1.000000,A=1.000000)"
+  ],
+  "MaterialExpressionComponentMask_3": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionFunctionInput'Sun_Shine_Edges:MaterialExpressionFunctionInput_7'\")",
+    "R=True"
+  ],
+  "MaterialExpressionComponentMask_4": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionFunctionInput'Sun_Shine_Edges:MaterialExpressionFunctionInput_7'\")",
+    "G=True"
+  ],
+  "MaterialExpressionFunctionInput_0": [
+    "Id=62A4908C4B290F4EE2F68E8A6C208F90",
+    "SortPriority=3"
+  ],
+  "MaterialExpressionFunctionInput_1": [
+    "InputName=\"Edge_Gradient\"",
+    "Id=BD7AE53B418B1FFE2038D8A983DA8528",
+    "InputType=FunctionInput_Scalar"
+  ],
+  "MaterialExpressionFunctionInput_7": [
+    "InputName=\"Sun_Gradient_shine\"",
+    "Id=CD73BED240156C3565AF1DB721858A92",
+    "InputType=FunctionInput_Vector2",
+    "SortPriority=4"
+  ],
+  "MaterialExpressionFunctionOutput_0": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionAdd'Sun_Shine_Edges:MaterialExpressionAdd_32'\")",
+    "bLastPreviewed=True",
+    "Id=47B58A8946B4D9AD9BAD8E8EDE7C440A"
+  ],
+  "MaterialExpressionMaterialFunctionCall_31": [
+    "MaterialFunction=\"/Script/Engine.MaterialFunction'/Game/UltraDynamicSky/Materials/Material_Functions/Light_and_Dark_Cloud_Colors.Light_and_Dark_Cloud_Colors'\"",
+    "FunctionOutputs(0)=(ExpressionOutputId=4BD6C2B94C2DF0FB8F138E917FD26F9F,Output=(OutputName=\"Dark Cloud Color\"))",
+    "FunctionOutputs(1)=(ExpressionOutputId=FCCB904D4F81DF1A88CE3EBA384B6AF1,Output=(OutputName=\"Light Cloud Color\"))"
+  ],
+  "MaterialExpressionMultiply_0": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionVertexColor'Sun_Shine_Edges:MaterialExpressionVertexColor_1'\",OutputIndex=1,Mask=1,MaskR=1)",
+    "ConstB=3.000000"
+  ],
+  "MaterialExpressionMultiply_1": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionAdd'Sun_Shine_Edges:MaterialExpressionAdd_11'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionSaturate'Sun_Shine_Edges:MaterialExpressionSaturate_1'\")"
+  ],
+  "MaterialExpressionMultiply_21": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMaterialFunctionCall'Sun_Shine_Edges:MaterialExpressionMaterialFunctionCall_31'\",OutputIndex=1)",
+    "ConstB=2.000000"
+  ],
+  "MaterialExpressionMultiply_29": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionComponentMask'Sun_Shine_Edges:MaterialExpressionComponentMask_4'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionPower'Sun_Shine_Edges:MaterialExpressionPower_33'\")"
+  ],
+  "MaterialExpressionMultiply_33": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Sun_Shine_Edges:MaterialExpressionMultiply_29'\")",
+    "ConstB=3.500000"
+  ],
+  "MaterialExpressionMultiply_95": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionComponentMask'Sun_Shine_Edges:MaterialExpressionComponentMask_3'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionPower'Sun_Shine_Edges:MaterialExpressionPower_33'\")"
+  ],
+  "MaterialExpressionMultiply_96": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Sun_Shine_Edges:MaterialExpressionMultiply_95'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionScalarParameter'Sun_Shine_Edges:MaterialExpressionScalarParameter_0'\")",
+    "ConstB=5.000000"
+  ],
+  "MaterialExpressionMultiply_97": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Sun_Shine_Edges:MaterialExpressionMultiply_1'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Sun_Shine_Edges:MaterialExpressionMultiply_21'\")"
+  ],
+  "MaterialExpressionPower_33": [
+    "Base=(Expression=\"/Script/Engine.MaterialExpressionFunctionInput'Sun_Shine_Edges:MaterialExpressionFunctionInput_1'\")",
+    "ConstExponent=8.000000"
+  ],
+  "MaterialExpressionSaturate_1": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Sun_Shine_Edges:MaterialExpressionMultiply_0'\")"
+  ],
+  "MaterialExpressionScalarParameter_0": [
+    "DefaultValue=80.000000",
+    "ParameterName=\"Sun_Highlight_Intensity\""
+  ],
+  "MaterialExpressionVertexColor_1": []
+}

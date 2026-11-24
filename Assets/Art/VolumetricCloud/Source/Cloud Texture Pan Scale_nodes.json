@@ -1,0 +1,96 @@
+{
+  "K2Node_FunctionResult_0": [
+    "FunctionReference=(MemberName=\"Cloud Texture Pan Scale\")",
+    {
+      "PinId": "93335CBB4EE71D67357F1B853FABBE35",
+      "PinName": "\"execute\"",
+      "LinkedTo": "(K2Node_FunctionEntry_0 6C89277840515B8DA29EE1872C22F088,)",
+      "PinCategory": "\"exec\""
+    },
+    {
+      "PinId": "888BA802415FCD39BD6FC389334C4428",
+      "PinName": "\"Scale\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_CallFunction_1 DE38151240A36A4CFDEB49BE8365A296,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_FunctionEntry_0": [
+    "FunctionReference=(MemberName=\"Cloud Texture Pan Scale\")",
+    {
+      "PinId": "6C89277840515B8DA29EE1872C22F088",
+      "PinName": "\"then\"",
+      "Direction": "\"EGPD_Output\"",
+      "LinkedTo": "(K2Node_FunctionResult_0 93335CBB4EE71D67357F1B853FABBE35,)",
+      "PinCategory": "\"exec\""
+    }
+  ],
+  "K2Node_CallFunction_1": [
+    "FunctionReference=(MemberParent=\"/Script/CoreUObject.Class'/Script/Engine.KismetMathLibrary'\",MemberName=\"SelectFloat\")",
+    {
+      "PinId": "CA806E6B4D750314FBBDF4B582322128",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "9BDB964745447C59860CEF9D7CBF1BA1",
+      "PinName": "\"A\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_CallFunction_3 3327D4CA4591170D47AE7ABFCE0E7162,)",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "D04D3529471D4E493BD698AA53A7E7F1",
+      "PinName": "\"B\"",
+      "DefaultValue": "\"2565320.100000\"",
+      "PinCategory": "\"real\""
+    },
+    {
+      "PinId": "D5B2ADC742C5036FFACDB28EB34E7233",
+      "PinName": "\"bPickA\"",
+      "DefaultValue": "\"false\"",
+      "LinkedTo": "(K2Node_VariableGet_26 64EAEECA46216366777FF6AFB62A0B37,)",
+      "PinCategory": "\"bool\""
+    },
+    {
+      "PinId": "DE38151240A36A4CFDEB49BE8365A296",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_FunctionResult_0 888BA802415FCD39BD6FC389334C4428,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_CallFunction_3": [
+    "FunctionReference=(MemberName=\"Current Base Clouds Scale\",MemberGuid=595B101A45AC912381A455B5A7872793,bSelfContext=True)",
+    {
+      "PinId": "9841EDA843F03AAC23F46AB8CB364D4A",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    },
+    {
+      "PinId": "3327D4CA4591170D47AE7ABFCE0E7162",
+      "PinName": "\"ReturnValue\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"0.0\"",
+      "LinkedTo": "(K2Node_CallFunction_1 9BDB964745447C59860CEF9D7CBF1BA1,)",
+      "PinCategory": "\"real\""
+    }
+  ],
+  "K2Node_VariableGet_26": [
+    "VariableReference=(MemberName=\"Using Volume/Voxel Clouds\",MemberGuid=C32DB64A4D3E2CD86BBBD283E1863D8D,bSelfContext=True)",
+    {
+      "PinId": "64EAEECA46216366777FF6AFB62A0B37",
+      "PinName": "\"Using Volume/Voxel Clouds\"",
+      "Direction": "\"EGPD_Output\"",
+      "DefaultValue": "\"false\"",
+      "LinkedTo": "(K2Node_CallFunction_1 D5B2ADC742C5036FFACDB28EB34E7233,)",
+      "PinCategory": "\"bool\""
+    },
+    {
+      "PinId": "7182996441633245FA466AA08F6F2500",
+      "PinName": "\"self\"",
+      "PinCategory": "\"object\""
+    }
+  ]
+}

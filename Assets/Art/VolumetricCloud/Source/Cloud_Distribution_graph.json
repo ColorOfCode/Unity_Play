@@ -1,0 +1,187 @@
+{
+  "MaterialExpressionComment_0": [
+    "SizeX=1247",
+    "SizeY=632",
+    "Text=\"Scale with Horizon/Zenith\"",
+    "CommentColor=(R=1.000000,G=0.320677,B=0.724193,A=1.000000)"
+  ],
+  "MaterialExpressionComment_1": [
+    "SizeX=1039",
+    "SizeY=524",
+    "Text=\"Scale Around Sun\"",
+    "CommentColor=(R=0.382053,G=0.645833,B=0.273690,A=1.000000)"
+  ],
+  "MaterialExpressionComment_2": [
+    "SizeX=388",
+    "SizeY=208",
+    "Text=\"Density Parameter\"",
+    "CommentColor=(R=0.428340,G=0.417225,B=1.000000,A=1.000000)"
+  ],
+  "MaterialExpressionComment_3": [
+    "SizeX=504",
+    "SizeY=256",
+    "Text=\"Ignore Distribution on Mobile\"",
+    "CommentColor=(R=1.000000,G=0.347310,B=0.277561,A=1.000000)"
+  ],
+  "MaterialExpressionComment_4": [
+    "SizeX=1039",
+    "SizeY=552",
+    "Text=\"Scale Around Moon\"",
+    "CommentColor=(R=1.000000,G=0.970335,B=0.427936,A=1.000000)"
+  ],
+  "MaterialExpressionComment_5": [
+    "SizeX=1124",
+    "SizeY=456",
+    "Text=\"Scale for 1 Cloud Layer\"",
+    "CommentColor=(R=0.678105,G=0.455835,B=1.000000,A=1.000000)"
+  ],
+  "MaterialExpressionFunctionOutput_0": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionShadingPathSwitch'Cloud_Distribution:MaterialExpressionShadingPathSwitch_0'\")",
+    "bLastPreviewed=True",
+    "Id=9C08DDF7430A94D1DF6AAB9AB31DF43A"
+  ],
+  "MaterialExpressionLinearInterpolate_2": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionScalarParameter'Cloud_Distribution:MaterialExpressionScalarParameter_24'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionScalarParameter'Cloud_Distribution:MaterialExpressionScalarParameter_23'\")",
+    "Alpha=(Expression=\"/Script/Engine.MaterialExpressionSaturate'Cloud_Distribution:MaterialExpressionSaturate_13'\")"
+  ],
+  "MaterialExpressionMaterialFunctionCall_0": [
+    "MaterialFunction=\"/Script/Engine.MaterialFunction'/Game/UltraDynamicSky/Materials/Material_Functions/Moon_Centered_Gradient.Moon_Centered_Gradient'\"",
+    "FunctionOutputs(0)=(ExpressionOutputId=AD5C86EB4E0E243FD93EC281BE2B32BC,Output=(OutputName=\"Result\"))"
+  ],
+  "MaterialExpressionMaterialFunctionCall_1": [
+    "MaterialFunction=\"/Script/Engine.MaterialFunction'/Game/UltraDynamicSky/Materials/Material_Functions/Sun_Centered_Gradient.Sun_Centered_Gradient'\"",
+    "FunctionOutputs(0)=(ExpressionOutputId=B787B6444F2E76D716783AB5573FC1DB,Output=(OutputName=\"Result\"))"
+  ],
+  "MaterialExpressionMultiply_1": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionVertexInterpolator'Cloud_Distribution:MaterialExpressionVertexInterpolator_0'\")",
+    "ConstB=1.100000"
+  ],
+  "MaterialExpressionMultiply_2": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionSaturate'Cloud_Distribution:MaterialExpressionSaturate_18'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionOneMinus'Cloud_Distribution:MaterialExpressionOneMinus_0'\")"
+  ],
+  "MaterialExpressionMultiply_3": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionSaturate'Cloud_Distribution:MaterialExpressionSaturate_20'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionOneMinus'Cloud_Distribution:MaterialExpressionOneMinus_2'\")"
+  ],
+  "MaterialExpressionMultiply_50": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionScalarParameter'Cloud_Distribution:MaterialExpressionScalarParameter_22'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionLinearInterpolate'Cloud_Distribution:MaterialExpressionLinearInterpolate_2'\")"
+  ],
+  "MaterialExpressionMultiply_52": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionSaturate'Cloud_Distribution:MaterialExpressionSaturate_14'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionScalarParameter'Cloud_Distribution:MaterialExpressionScalarParameter_26'\")",
+    "ConstB=25.000000"
+  ],
+  "MaterialExpressionMultiply_54": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Cloud_Distribution:MaterialExpressionMultiply_50'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionOneMinus'Cloud_Distribution:MaterialExpressionOneMinus_1'\")"
+  ],
+  "MaterialExpressionMultiply_55": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Cloud_Distribution:MaterialExpressionMultiply_54'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionOneMinus'Cloud_Distribution:MaterialExpressionOneMinus_3'\")"
+  ],
+  "MaterialExpressionOneMinus_0": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionScalarParameter'Cloud_Distribution:MaterialExpressionScalarParameter_29'\")"
+  ],
+  "MaterialExpressionOneMinus_1": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Cloud_Distribution:MaterialExpressionMultiply_2'\")"
+  ],
+  "MaterialExpressionOneMinus_2": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionScalarParameter'Cloud_Distribution:MaterialExpressionScalarParameter_31'\")"
+  ],
+  "MaterialExpressionOneMinus_3": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Cloud_Distribution:MaterialExpressionMultiply_3'\")"
+  ],
+  "MaterialExpressionPower_8": [
+    "Base=(Expression=\"/Script/Engine.MaterialExpressionMaterialFunctionCall'Cloud_Distribution:MaterialExpressionMaterialFunctionCall_1'\")",
+    "Exponent=(Expression=\"/Script/Engine.MaterialExpressionScalarParameter'Cloud_Distribution:MaterialExpressionScalarParameter_30'\")",
+    "ConstExponent=45.000000"
+  ],
+  "MaterialExpressionPower_9": [
+    "Base=(Expression=\"/Script/Engine.MaterialExpressionMaterialFunctionCall'Cloud_Distribution:MaterialExpressionMaterialFunctionCall_0'\")",
+    "Exponent=(Expression=\"/Script/Engine.MaterialExpressionScalarParameter'Cloud_Distribution:MaterialExpressionScalarParameter_32'\")",
+    "ConstExponent=45.000000"
+  ],
+  "MaterialExpressionReroute_0": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionVertexInterpolator'Cloud_Distribution:MaterialExpressionVertexInterpolator_0'\")"
+  ],
+  "MaterialExpressionReroute_1": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Cloud_Distribution:MaterialExpressionMultiply_55'\")"
+  ],
+  "MaterialExpressionReroute_2": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Cloud_Distribution:MaterialExpressionMultiply_1'\")"
+  ],
+  "MaterialExpressionReroute_3": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionReroute'Cloud_Distribution:MaterialExpressionReroute_2'\")"
+  ],
+  "MaterialExpressionSaturate_13": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Cloud_Distribution:MaterialExpressionMultiply_52'\")"
+  ],
+  "MaterialExpressionSaturate_14": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionSubtract'Cloud_Distribution:MaterialExpressionSubtract_2'\")"
+  ],
+  "MaterialExpressionSaturate_18": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionPower'Cloud_Distribution:MaterialExpressionPower_8'\")"
+  ],
+  "MaterialExpressionSaturate_20": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionPower'Cloud_Distribution:MaterialExpressionPower_9'\")"
+  ],
+  "MaterialExpressionScalarParameter_22": [
+    "DefaultValue=2.033701",
+    "ParameterName=\"Cloud Density\""
+  ],
+  "MaterialExpressionScalarParameter_23": [
+    "DefaultValue=1.000000",
+    "ParameterName=\"Zenith_Density_Multiplier\""
+  ],
+  "MaterialExpressionScalarParameter_24": [
+    "DefaultValue=1.000000",
+    "ParameterName=\"Horizon_Density_Multiplier\""
+  ],
+  "MaterialExpressionScalarParameter_26": [
+    "DefaultValue=2.800000",
+    "ParameterName=\"Latitude_Gradient_Width\""
+  ],
+  "MaterialExpressionScalarParameter_27": [
+    "ParameterName=\"Latitude_Gradient_Position\""
+  ],
+  "MaterialExpressionScalarParameter_29": [
+    "ParameterName=\"Around_Sun_Density_Multiplier\""
+  ],
+  "MaterialExpressionScalarParameter_30": [
+    "DefaultValue=45.000000",
+    "ParameterName=\"Around_Sun_Density_Exponent\""
+  ],
+  "MaterialExpressionScalarParameter_31": [
+    "ParameterName=\"Around_Moon_Density_Multiplier\""
+  ],
+  "MaterialExpressionScalarParameter_32": [
+    "DefaultValue=45.000000",
+    "ParameterName=\"Around_Moon_Density_Exponent\""
+  ],
+  "MaterialExpressionShadingPathSwitch_0": [
+    "Default=(Expression=\"/Script/Engine.MaterialExpressionStaticSwitchParameter'Cloud_Distribution:MaterialExpressionStaticSwitchParameter_0'\")",
+    "Inputs(2)=(Expression=\"/Script/Engine.MaterialExpressionReroute'Cloud_Distribution:MaterialExpressionReroute_3'\")"
+  ],
+  "MaterialExpressionShadingPathSwitch_1": [
+    "Default=(Expression=\"/Script/Engine.MaterialExpressionReroute'Cloud_Distribution:MaterialExpressionReroute_1'\")",
+    "Inputs(2)=(Expression=\"/Script/Engine.MaterialExpressionReroute'Cloud_Distribution:MaterialExpressionReroute_1'\")"
+  ],
+  "MaterialExpressionStaticSwitchParameter_0": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Cloud_Distribution:MaterialExpressionMultiply_1'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionReroute'Cloud_Distribution:MaterialExpressionReroute_0'\")",
+    "DefaultValue=True",
+    "ParameterName=\"One Cloud Layer\"",
+    "SortPriority=35"
+  ],
+  "MaterialExpressionSubtract_2": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionVertexColor'Cloud_Distribution:MaterialExpressionVertexColor_1'\",OutputIndex=1,Mask=1,MaskR=1)",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionScalarParameter'Cloud_Distribution:MaterialExpressionScalarParameter_27'\")"
+  ],
+  "MaterialExpressionVertexColor_1": [],
+  "MaterialExpressionVertexInterpolator_0": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionShadingPathSwitch'Cloud_Distribution:MaterialExpressionShadingPathSwitch_1'\")"
+  ]
+}

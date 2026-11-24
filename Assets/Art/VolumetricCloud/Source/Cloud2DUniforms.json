@@ -1,0 +1,312 @@
+{
+  "items": [
+    {
+      "sourceName": "Cloud Density",
+      "shaderName": "_C2_Cloud_Density",
+      "size": 1,
+      "value": [
+        1.596,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "Horizon_Density_Multiplier",
+      "shaderName": "_C2_Horizon_Density_Multiplier",
+      "size": 1,
+      "value": [
+        1.1,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "Zenith_Density_Multiplier",
+      "shaderName": "_C2_Zenith_Density_Multiplier",
+      "size": 1,
+      "value": [
+        0.9,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "Latitude_Gradient_Position",
+      "shaderName": "_C2_Latitude_Gradient_Position",
+      "size": 1,
+      "value": [
+        0.25,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "Latitude_Gradient_Width",
+      "shaderName": "_C2_Latitude_Gradient_Width",
+      "size": 1,
+      "value": [
+        2.0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "Around_Sun_Density_Exponent",
+      "shaderName": "_C2_Around_Sun_Density_Exponent",
+      "size": 1,
+      "value": [
+        25.0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "Around_Sun_Density_Multiplier",
+      "shaderName": "_C2_Around_Sun_Density_Multiplier",
+      "size": 1,
+      "value": [
+        1.0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "Around_Moon_Density_Exponent",
+      "shaderName": "_C2_Around_Moon_Density_Exponent",
+      "size": 1,
+      "value": [
+        45.0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "Around_Moon_Density_Multiplier",
+      "shaderName": "_C2_Around_Moon_Density_Multiplier",
+      "size": 1,
+      "value": [
+        1.0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "Soften_Cloud_Layer_1",
+      "shaderName": "_C2_Soften_Cloud_Layer_1",
+      "size": 1,
+      "value": [
+        1.0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "Clouds B Speed",
+      "shaderName": "_C2_Clouds_B_Speed",
+      "size": 1,
+      "value": [
+        0.0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "Shine Intensity",
+      "shaderName": "_C2_Shine_Intensity",
+      "size": 1,
+      "value": [
+        1.0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "ShadingClouds_GradientWidth",
+      "shaderName": "_C2_ShadingClouds_GradientWidth",
+      "size": 1,
+      "value": [
+        0.72,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "Shading Offset Vector",
+      "shaderName": "_C2_Shading_Offset_Vector",
+      "size": 4,
+      "value": [
+        0.404509,
+        -0.587785,
+        -0.700629,
+        0.0
+      ]
+    },
+    {
+      "sourceName": "2D Clouds Shading Offset",
+      "shaderName": "_C2_2D_Clouds_Shading_Offset",
+      "size": 1,
+      "value": [
+        -0.028,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "ShadingClouds_Offset",
+      "shaderName": "_C2_ShadingClouds_Offset",
+      "size": 1,
+      "value": [
+        0.101,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "Sun Lighting Intensity",
+      "shaderName": "_C2_Sun_Lighting_Intensity",
+      "size": 1,
+      "value": [
+        3.0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "Sun Brightness",
+      "shaderName": "_C2_Sun_Brightness",
+      "size": 1,
+      "value": [
+        0.35,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "Sun Highlight Radius",
+      "shaderName": "_C2_Sun_Highlight_Radius",
+      "size": 1,
+      "value": [
+        0.288424,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "Moon_Lit_Percent",
+      "shaderName": "_C2_Moon_Lit_Percent",
+      "size": 1,
+      "value": [
+        1.0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "Sun_Highlight_Intensity",
+      "shaderName": "_C2_Sun_Highlight_Intensity",
+      "size": 1,
+      "value": [
+        50.0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "2D Cloud Tint",
+      "shaderName": "_C2_2D_Cloud_Tint",
+      "size": 4,
+      "value": [
+        1.0,
+        1.0,
+        1.0,
+        1.0
+      ]
+    },
+    {
+      "sourceName": "Soften Horizon",
+      "shaderName": "_C2_Soften_Horizon",
+      "size": 1,
+      "value": [
+        2.0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "Cloud Sharpness",
+      "shaderName": "_C2_Cloud_Sharpness",
+      "size": 1,
+      "value": [
+        1.0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "Soften_Cloud_Layer_2",
+      "shaderName": "_C2_Soften_Cloud_Layer_2",
+      "size": 1,
+      "value": [
+        1.0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "Cloud Opacity",
+      "shaderName": "_C2_Cloud_Opacity",
+      "size": 1,
+      "value": [
+        1.0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "Cloud Height",
+      "shaderName": "_C2_Cloud_Height",
+      "size": 1,
+      "value": [
+        0.5,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "sourceName": "Cloud Tiling",
+      "shaderName": "_C2_Cloud_Tiling",
+      "size": 1,
+      "value": [
+        3.5,
+        0,
+        0,
+        0
+      ]
+    }
+  ]
+}

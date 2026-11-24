@@ -1,0 +1,92 @@
+{
+  "MaterialExpressionAppendVector_0": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionConstant'VolumetricCloudLayerMapSample:MaterialExpressionConstant_0'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionOneMinus'VolumetricCloudLayerMapSample:MaterialExpressionOneMinus_0'\")"
+  ],
+  "MaterialExpressionAppendVector_1": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionConstant'VolumetricCloudLayerMapSample:MaterialExpressionConstant_1'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionOneMinus'VolumetricCloudLayerMapSample:MaterialExpressionOneMinus_0'\")"
+  ],
+  "MaterialExpressionAppendVector_2": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionConstant'VolumetricCloudLayerMapSample:MaterialExpressionConstant_2'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionOneMinus'VolumetricCloudLayerMapSample:MaterialExpressionOneMinus_0'\")"
+  ],
+  "MaterialExpressionComponentMask_0": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionTextureSample'VolumetricCloudLayerMapSample:MaterialExpressionTextureSample_0'\",Mask=1,MaskR=1,MaskG=1,MaskB=1)",
+    "R=True",
+    "G=True"
+  ],
+  "MaterialExpressionConstant_0": [
+    "R=0.166667"
+  ],
+  "MaterialExpressionConstant_1": [
+    "R=0.500000"
+  ],
+  "MaterialExpressionConstant_2": [
+    "R=0.833333"
+  ],
+  "MaterialExpressionFunctionInput_0": [
+    "InputName=\"Normalized Altitude\"",
+    "InputType=FunctionInput_Scalar"
+  ],
+  "MaterialExpressionFunctionOutput_0": [
+    "OutputName=\"Formation Texture Scale\"",
+    "A=(Expression=\"/Script/Engine.MaterialExpressionComponentMask'VolumetricCloudLayerMapSample:MaterialExpressionComponentMask_0'\")",
+    "bLastPreviewed=True"
+  ],
+  "MaterialExpressionFunctionOutput_1": [
+    "OutputName=\"Altidue 0-1\"",
+    "A=(Expression=\"/Script/Engine.MaterialExpressionTextureSample'VolumetricCloudLayerMapSample:MaterialExpressionTextureSample_0'\",OutputIndex=3,Mask=1,MaskB=1)"
+  ],
+  "MaterialExpressionFunctionOutput_2": [
+    "OutputName=\"Coverage Multiplier\"",
+    "A=(Expression=\"/Script/Engine.MaterialExpressionTextureSample'VolumetricCloudLayerMapSample:MaterialExpressionTextureSample_1'\",OutputIndex=1,Mask=1,MaskR=1)"
+  ],
+  "MaterialExpressionFunctionOutput_3": [
+    "OutputName=\"Independent Coverage\"",
+    "A=(Expression=\"/Script/Engine.MaterialExpressionTextureSample'VolumetricCloudLayerMapSample:MaterialExpressionTextureSample_1'\",OutputIndex=2,Mask=1,MaskG=1)"
+  ],
+  "MaterialExpressionFunctionOutput_4": [
+    "OutputName=\"Extinction Scale\"",
+    "A=(Expression=\"/Script/Engine.MaterialExpressionTextureSample'VolumetricCloudLayerMapSample:MaterialExpressionTextureSample_2'\",OutputIndex=1,Mask=1,MaskR=1)"
+  ],
+  "MaterialExpressionFunctionOutput_5": [
+    "OutputName=\"Formation Offset\"",
+    "A=(Expression=\"/Script/Engine.MaterialExpressionTextureSample'VolumetricCloudLayerMapSample:MaterialExpressionTextureSample_2'\",OutputIndex=2,Mask=1,MaskG=1)"
+  ],
+  "MaterialExpressionFunctionOutput_6": [
+    "OutputName=\"Mip Offset\"",
+    "A=(Expression=\"/Script/Engine.MaterialExpressionTextureSample'VolumetricCloudLayerMapSample:MaterialExpressionTextureSample_2'\",OutputIndex=3,Mask=1,MaskB=1)"
+  ],
+  "MaterialExpressionFunctionOutput_7": [
+    "OutputName=\"Painted Coverage\"",
+    "A=(Expression=\"/Script/Engine.MaterialExpressionTextureSample'VolumetricCloudLayerMapSample:MaterialExpressionTextureSample_1'\",OutputIndex=3,Mask=1,MaskB=1)"
+  ],
+  "MaterialExpressionOneMinus_0": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionFunctionInput'VolumetricCloudLayerMapSample:MaterialExpressionFunctionInput_0'\")"
+  ],
+  "MaterialExpressionTextureSample_0": [
+    "Coordinates=(Expression=\"/Script/Engine.MaterialExpressionAppendVector'VolumetricCloudLayerMapSample:MaterialExpressionAppendVector_0'\")",
+    "MipValueMode=TMVM_MipLevel",
+    "SamplerSource=SSM_Clamp_WorldGroupSettings",
+    "AutomaticViewMipBias=False",
+    "Texture=\"/Script/Engine.TextureRenderTarget2D'/Game/UltraDynamicSky/Textures/Sky/CloudLayersMap.CloudLayersMap'\"",
+    "SamplerType=SAMPLERTYPE_LinearColor"
+  ],
+  "MaterialExpressionTextureSample_1": [
+    "Coordinates=(Expression=\"/Script/Engine.MaterialExpressionAppendVector'VolumetricCloudLayerMapSample:MaterialExpressionAppendVector_1'\")",
+    "MipValueMode=TMVM_MipLevel",
+    "SamplerSource=SSM_Clamp_WorldGroupSettings",
+    "AutomaticViewMipBias=False",
+    "Texture=\"/Script/Engine.TextureRenderTarget2D'/Game/UltraDynamicSky/Textures/Sky/CloudLayersMap.CloudLayersMap'\"",
+    "SamplerType=SAMPLERTYPE_LinearColor"
+  ],
+  "MaterialExpressionTextureSample_2": [
+    "Coordinates=(Expression=\"/Script/Engine.MaterialExpressionAppendVector'VolumetricCloudLayerMapSample:MaterialExpressionAppendVector_2'\")",
+    "MipValueMode=TMVM_MipLevel",
+    "SamplerSource=SSM_Clamp_WorldGroupSettings",
+    "AutomaticViewMipBias=False",
+    "Texture=\"/Script/Engine.TextureRenderTarget2D'/Game/UltraDynamicSky/Textures/Sky/CloudLayersMap.CloudLayersMap'\"",
+    "SamplerType=SAMPLERTYPE_LinearColor"
+  ]
+}

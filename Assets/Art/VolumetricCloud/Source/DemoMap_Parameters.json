@@ -1,0 +1,120 @@
+{
+  "scalar": {
+    "PhaseG": 0.8500000238418579,
+    "PhaseG2": 0.4000000059604645,
+    "Phase Blend": 0.6499999761581421,
+    "MultiScattering Contribution": 0.8500000238418579,
+    "MultiScattering Occlusion": 0.5,
+    "Eccentricity": 0.4000000059604645,
+    "Reflection Density Scale": 1.0,
+    "Floor Variation Color": 0.9599999785423279,
+    "Inner Emit Limit": 0.20000000298023224,
+    "Outer Emit Limit": 0.07000000029802322,
+    "Close Fade Offset": 5000.0,
+    "Close Fade Distance": 100000.0,
+    "Ambient Occlusion": 0.0,
+    "Clouds Scale": 1200000.0,
+    "Clouds Mip Level": 0.0,
+    "Clouds B Time": 22.950952529907227,
+    "Clouds B Speed": 0.699999988079071,
+    "Cloud Density": 1.3109999895095825,
+    "Macro Scale": 1.7549999952316284,
+    "Macro Offset": 0.5199999809265137,
+    "Macro Variation": 0.1599999964237213,
+    "Cloud Coverage Target Opacity": 1.0,
+    "Lerp to Simplified": 0.0,
+    "Floor Variation Clear": 0.07999999821186066,
+    "Floor Variation Cloudy": 0.6399999856948853,
+    "HF Distortion": 0.20999999344348907,
+    "HF Octaves": 2.0,
+    "HF Octave Zero Distance": 150000.0,
+    "3D Erosion Power": 3.0,
+    "3D Erosion": 1.2000000476837158,
+    "Minimum Erosion": 0.0,
+    "High Frequency Noise": 0.23999999463558197,
+    "Extinction Scale": 10.0,
+    "Bottom Altitude": 60090.0,
+    "Top Altitude": 130090.0,
+    "Shadows Altitude": 77590.0,
+    "Cloud Shadow Falloff": 15000.0,
+    "Cloud Layer Height": 100000.0,
+    "Cloud Shadows Cancel": 1.0,
+    "Z Formation Shift": 0.0,
+    "Fog Density": 0.005510000046342611,
+    "Volumetric Cloud Target Active": 0.0,
+    "2D Overcast Turbulence": 0.0
+  },
+  "vector": {
+    "Albedo": [
+      0.22499999403953552,
+      0.22499999403953552,
+      0.22499999403953552,
+      1.0
+    ],
+    "Top Emissive Color": [
+      0.03864438831806183,
+      0.05821278318762779,
+      0.10192053020000458,
+      1.4514999389648438
+    ],
+    "Bottom Emissive Color": [
+      0.025762926787137985,
+      0.03880852460861206,
+      0.06794702261686325,
+      0.4514999985694885
+    ],
+    "Clouds Position": [
+      652056.125,
+      250.0,
+      -223231.53125,
+      1.0
+    ],
+    "Clouds Position Phase": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "Drawn Target Mapping": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "3D Noise Scale": [
+      120000.0,
+      120000.0,
+      69600.0,
+      1.0
+    ],
+    "Fog Position": [
+      36571.5234375,
+      250.0,
+      -89.99998474121094,
+      1.0
+    ],
+    "Cloud Shadows Light Vector": [
+      0.404508501291275,
+      -0.5877852439880371,
+      0.7006292939186096,
+      0.0
+    ]
+  },
+  "sun_forward_ue": [
+    0.4045084955950108,
+    -0.5877852357108807,
+    -0.7006292840523902
+  ],
+  "camera_ue": {
+    "position": [
+      320.25201933737515,
+      657.8032218328658,
+      172.71751948962157
+    ],
+    "rotation": [
+      19.86842370033264,
+      16.041429224364435,
+      0.0
+    ]
+  }
+}

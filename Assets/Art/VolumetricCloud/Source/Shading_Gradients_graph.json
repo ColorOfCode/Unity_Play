@@ -1,0 +1,217 @@
+{
+  "MaterialExpressionAdd_10": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Shading_Gradients:MaterialExpressionMultiply_12'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionMaterialFunctionCall'Shading_Gradients:MaterialExpressionMaterialFunctionCall_5'\")"
+  ],
+  "MaterialExpressionAppendVector_0": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Shading_Gradients:MaterialExpressionMultiply_16'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Shading_Gradients:MaterialExpressionMultiply_39'\")"
+  ],
+  "MaterialExpressionComment_0": [
+    "SizeX=2468",
+    "SizeY=740",
+    "Text=\"Cloud Shine Gradients\"",
+    "CommentColor=(R=0.000000,G=1.000000,B=0.157130,A=1.000000)",
+    "FontSize=45"
+  ],
+  "MaterialExpressionComment_1": [
+    "SizeX=1616",
+    "SizeY=528",
+    "Text=\"Wide Lighting Gradients\"",
+    "CommentColor=(R=1.000000,G=0.000000,B=0.141360,A=1.000000)",
+    "FontSize=45"
+  ],
+  "MaterialExpressionComment_2": [
+    "SizeX=992",
+    "SizeY=456",
+    "Text=\"Simplified Color Glow Gradients\"",
+    "CommentColor=(R=1.000000,G=0.987935,B=0.355091,A=1.000000)",
+    "FontSize=25"
+  ],
+  "MaterialExpressionComponentMask_0": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionTextureCoordinate'Shading_Gradients:MaterialExpressionTextureCoordinate_0'\")",
+    "R=True"
+  ],
+  "MaterialExpressionComponentMask_2": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionTextureCoordinate'Shading_Gradients:MaterialExpressionTextureCoordinate_1'\")",
+    "G=True"
+  ],
+  "MaterialExpressionComponentMask_4": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionTextureCoordinate'Shading_Gradients:MaterialExpressionTextureCoordinate_3'\")",
+    "R=True"
+  ],
+  "MaterialExpressionComponentMask_5": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionTextureCoordinate'Shading_Gradients:MaterialExpressionTextureCoordinate_4'\")",
+    "G=True"
+  ],
+  "MaterialExpressionConstant_0": [
+    "R=0.100000"
+  ],
+  "MaterialExpressionConstant_1": [
+    "R=0.500000"
+  ],
+  "MaterialExpressionConstant_10": [
+    "R=0.250000"
+  ],
+  "MaterialExpressionConstant_5": [
+    "R=0.350000"
+  ],
+  "MaterialExpressionConstant_7": [
+    "R=1.500000"
+  ],
+  "MaterialExpressionConstant_8": [
+    "R=0.500000"
+  ],
+  "MaterialExpressionFunctionInput_0": [
+    "Preview=(Expression=\"/Script/Engine.MaterialExpressionStaticBool'Shading_Gradients:MaterialExpressionStaticBool_0'\")",
+    "InputName=\"Use Custom UVs\"",
+    "Id=A287143A418994EAC18F44950B1BE059",
+    "InputType=FunctionInput_StaticBool",
+    "bUsePreviewValueAsDefault=True"
+  ],
+  "MaterialExpressionFunctionOutput_1": [
+    "OutputName=\"Wide\"",
+    "A=(Expression=\"/Script/Engine.MaterialExpressionAdd'Shading_Gradients:MaterialExpressionAdd_10'\")",
+    "bLastPreviewed=True",
+    "Id=74E2690342B880804BE757909F254C8C"
+  ],
+  "MaterialExpressionFunctionOutput_2": [
+    "OutputName=\"Shine\"",
+    "A=(Expression=\"/Script/Engine.MaterialExpressionAppendVector'Shading_Gradients:MaterialExpressionAppendVector_0'\")",
+    "bLastPreviewed=True",
+    "Id=B865B1D2468F3782F27687AA9BDEFE71"
+  ],
+  "MaterialExpressionFunctionOutput_3": [
+    "OutputName=\"Sun Glow\"",
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMaterialFunctionCall'Shading_Gradients:MaterialExpressionMaterialFunctionCall_0'\")",
+    "Id=487EDAA84B68ACAED3FCF8A1DC13B02E"
+  ],
+  "MaterialExpressionFunctionOutput_4": [
+    "OutputName=\"Moon Glow\"",
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMaterialFunctionCall'Shading_Gradients:MaterialExpressionMaterialFunctionCall_1'\")",
+    "Id=34F1A61542D243381EF582B746117542"
+  ],
+  "MaterialExpressionMaterialFunctionCall_0": [
+    "MaterialFunction=\"/Script/Engine.MaterialFunction'/Game/UltraDynamicSky/Materials/Material_Functions/Scale_Radial_Gradient_Around_White.Scale_Radial_Gradient_Around_White'\"",
+    "FunctionInputs(0)=(ExpressionInputId=351133A148C40D0DCA409B95C8AE0E22,Input=(Expression=\"/Script/Engine.MaterialExpressionConstant'Shading_Gradients:MaterialExpressionConstant_5'\",InputName=\"New Scale\"))",
+    "FunctionInputs(1)=(ExpressionInputId=BDA69BBC4246F6F0026EFEA4972FC8A4,Input=(Expression=\"/Script/Engine.MaterialExpressionMaterialFunctionCall'Shading_Gradients:MaterialExpressionMaterialFunctionCall_3'\",InputName=\"In\"))",
+    "FunctionOutputs(0)=(ExpressionOutputId=F94A8BE2453A353D34A44A99EDF62D2D,Output=(OutputName=\"Result\"))"
+  ],
+  "MaterialExpressionMaterialFunctionCall_1": [
+    "MaterialFunction=\"/Script/Engine.MaterialFunction'/Game/UltraDynamicSky/Materials/Material_Functions/Scale_Radial_Gradient_Around_White.Scale_Radial_Gradient_Around_White'\"",
+    "FunctionInputs(0)=(ExpressionInputId=351133A148C40D0DCA409B95C8AE0E22,Input=(Expression=\"/Script/Engine.MaterialExpressionConstant'Shading_Gradients:MaterialExpressionConstant_1'\",InputName=\"New Scale\"))",
+    "FunctionInputs(1)=(ExpressionInputId=BDA69BBC4246F6F0026EFEA4972FC8A4,Input=(Expression=\"/Script/Engine.MaterialExpressionMaterialFunctionCall'Shading_Gradients:MaterialExpressionMaterialFunctionCall_2'\",InputName=\"In\"))",
+    "FunctionOutputs(0)=(ExpressionOutputId=F94A8BE2453A353D34A44A99EDF62D2D,Output=(OutputName=\"Result\"))"
+  ],
+  "MaterialExpressionMaterialFunctionCall_10": [
+    "MaterialFunction=\"/Script/Engine.MaterialFunction'/Game/UltraDynamicSky/Materials/Material_Functions/Scale_Radial_Gradient_Around_White.Scale_Radial_Gradient_Around_White'\"",
+    "FunctionInputs(0)=(ExpressionInputId=351133A148C40D0DCA409B95C8AE0E22,Input=(Expression=\"/Script/Engine.MaterialExpressionScalarParameter'Shading_Gradients:MaterialExpressionScalarParameter_13'\",InputName=\"New Scale\"))",
+    "FunctionInputs(1)=(ExpressionInputId=BDA69BBC4246F6F0026EFEA4972FC8A4,Input=(Expression=\"/Script/Engine.MaterialExpressionStaticSwitch'Shading_Gradients:MaterialExpressionStaticSwitch_1'\",InputName=\"In\"))",
+    "FunctionOutputs(0)=(ExpressionOutputId=F94A8BE2453A353D34A44A99EDF62D2D,Output=(OutputName=\"Result\"))"
+  ],
+  "MaterialExpressionMaterialFunctionCall_11": [
+    "MaterialFunction=\"/Script/Engine.MaterialFunction'/Game/UltraDynamicSky/Materials/Material_Functions/Scale_Radial_Gradient_Around_White.Scale_Radial_Gradient_Around_White'\"",
+    "FunctionInputs(0)=(ExpressionInputId=351133A148C40D0DCA409B95C8AE0E22,Input=(Expression=\"/Script/Engine.MaterialExpressionConstant'Shading_Gradients:MaterialExpressionConstant_10'\",InputName=\"New Scale\"))",
+    "FunctionInputs(1)=(ExpressionInputId=BDA69BBC4246F6F0026EFEA4972FC8A4,Input=(Expression=\"/Script/Engine.MaterialExpressionStaticSwitch'Shading_Gradients:MaterialExpressionStaticSwitch_0'\",InputName=\"In\"))",
+    "FunctionOutputs(0)=(ExpressionOutputId=F94A8BE2453A353D34A44A99EDF62D2D,Output=(OutputName=\"Result\"))"
+  ],
+  "MaterialExpressionMaterialFunctionCall_2": [
+    "MaterialFunction=\"/Script/Engine.MaterialFunction'/Game/UltraDynamicSky/Materials/Material_Functions/Moon_Centered_Gradient.Moon_Centered_Gradient'\"",
+    "FunctionOutputs(0)=(ExpressionOutputId=AD5C86EB4E0E243FD93EC281BE2B32BC,Output=(OutputName=\"Result\"))"
+  ],
+  "MaterialExpressionMaterialFunctionCall_3": [
+    "MaterialFunction=\"/Script/Engine.MaterialFunction'/Game/UltraDynamicSky/Materials/Material_Functions/Sun_Centered_Gradient.Sun_Centered_Gradient'\"",
+    "FunctionOutputs(0)=(ExpressionOutputId=B787B6444F2E76D716783AB5573FC1DB,Output=(OutputName=\"Result\"))"
+  ],
+  "MaterialExpressionMaterialFunctionCall_4": [
+    "MaterialFunction=\"/Script/Engine.MaterialFunction'/Game/UltraDynamicSky/Materials/Material_Functions/Scale_Radial_Gradient_Around_White.Scale_Radial_Gradient_Around_White'\"",
+    "FunctionInputs(0)=(ExpressionInputId=351133A148C40D0DCA409B95C8AE0E22,Input=(Expression=\"/Script/Engine.MaterialExpressionConstant'Shading_Gradients:MaterialExpressionConstant_7'\",InputName=\"New Scale\"))",
+    "FunctionInputs(1)=(ExpressionInputId=BDA69BBC4246F6F0026EFEA4972FC8A4,Input=(Expression=\"/Script/Engine.MaterialExpressionComponentMask'Shading_Gradients:MaterialExpressionComponentMask_0'\",InputName=\"In\"))",
+    "FunctionOutputs(0)=(ExpressionOutputId=F94A8BE2453A353D34A44A99EDF62D2D,Output=(OutputName=\"Result\"))"
+  ],
+  "MaterialExpressionMaterialFunctionCall_5": [
+    "MaterialFunction=\"/Script/Engine.MaterialFunction'/Game/UltraDynamicSky/Materials/Material_Functions/Scale_Radial_Gradient_Around_White.Scale_Radial_Gradient_Around_White'\"",
+    "FunctionInputs(0)=(ExpressionInputId=351133A148C40D0DCA409B95C8AE0E22,Input=(Expression=\"/Script/Engine.MaterialExpressionConstant'Shading_Gradients:MaterialExpressionConstant_8'\",InputName=\"New Scale\"))",
+    "FunctionInputs(1)=(ExpressionInputId=BDA69BBC4246F6F0026EFEA4972FC8A4,Input=(Expression=\"/Script/Engine.MaterialExpressionComponentMask'Shading_Gradients:MaterialExpressionComponentMask_2'\",InputName=\"In\"))",
+    "FunctionOutputs(0)=(ExpressionOutputId=F94A8BE2453A353D34A44A99EDF62D2D,Output=(OutputName=\"Result\"))"
+  ],
+  "MaterialExpressionMaterialFunctionCall_6": [
+    "MaterialFunction=\"/Script/Engine.MaterialFunction'/Game/UltraDynamicSky/Materials/Material_Functions/Moon_Centered_Gradient.Moon_Centered_Gradient'\"",
+    "FunctionOutputs(0)=(ExpressionOutputId=AD5C86EB4E0E243FD93EC281BE2B32BC,Output=(OutputName=\"Result\"))"
+  ],
+  "MaterialExpressionMaterialFunctionCall_7": [
+    "MaterialFunction=\"/Script/Engine.MaterialFunction'/Game/UltraDynamicSky/Materials/Material_Functions/Sun_Centered_Gradient.Sun_Centered_Gradient'\"",
+    "FunctionOutputs(0)=(ExpressionOutputId=B787B6444F2E76D716783AB5573FC1DB,Output=(OutputName=\"Result\"))"
+  ],
+  "MaterialExpressionMultiply_12": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMaterialFunctionCall'Shading_Gradients:MaterialExpressionMaterialFunctionCall_4'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionScalarParameter'Shading_Gradients:MaterialExpressionScalarParameter_0'\")"
+  ],
+  "MaterialExpressionMultiply_16": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Shading_Gradients:MaterialExpressionMultiply_2'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionScalarParameter'Shading_Gradients:MaterialExpressionScalarParameter_1'\")"
+  ],
+  "MaterialExpressionMultiply_2": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionPower'Shading_Gradients:MaterialExpressionPower_2'\")",
+    "ConstB=0.100000"
+  ],
+  "MaterialExpressionMultiply_39": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionPower'Shading_Gradients:MaterialExpressionPower_5'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Shading_Gradients:MaterialExpressionMultiply_4'\")",
+    "ConstB=0.300000"
+  ],
+  "MaterialExpressionMultiply_4": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionScalarParameter'Shading_Gradients:MaterialExpressionScalarParameter_14'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionConstant'Shading_Gradients:MaterialExpressionConstant_0'\")",
+    "ConstB=0.150000"
+  ],
+  "MaterialExpressionPower_2": [
+    "Base=(Expression=\"/Script/Engine.MaterialExpressionMaterialFunctionCall'Shading_Gradients:MaterialExpressionMaterialFunctionCall_10'\")",
+    "ConstExponent=15.000000"
+  ],
+  "MaterialExpressionPower_5": [
+    "Base=(Expression=\"/Script/Engine.MaterialExpressionMaterialFunctionCall'Shading_Gradients:MaterialExpressionMaterialFunctionCall_11'\")",
+    "ConstExponent=8.000000"
+  ],
+  "MaterialExpressionScalarParameter_0": [
+    "DefaultValue=1.000000",
+    "ParameterName=\"Sun Brightness\""
+  ],
+  "MaterialExpressionScalarParameter_1": [
+    "DefaultValue=1.000000",
+    "ParameterName=\"Sun Brightness\""
+  ],
+  "MaterialExpressionScalarParameter_13": [
+    "DefaultValue=0.100000",
+    "ParameterName=\"Sun Highlight Radius\""
+  ],
+  "MaterialExpressionScalarParameter_14": [
+    "DefaultValue=0.600000",
+    "ParameterName=\"Moon_Lit_Percent\""
+  ],
+  "MaterialExpressionStaticBool_0": [
+    "Value=True"
+  ],
+  "MaterialExpressionStaticSwitch_0": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionComponentMask'Shading_Gradients:MaterialExpressionComponentMask_5'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionMaterialFunctionCall'Shading_Gradients:MaterialExpressionMaterialFunctionCall_6'\")",
+    "Value=(Expression=\"/Script/Engine.MaterialExpressionFunctionInput'Shading_Gradients:MaterialExpressionFunctionInput_0'\")"
+  ],
+  "MaterialExpressionStaticSwitch_1": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionComponentMask'Shading_Gradients:MaterialExpressionComponentMask_4'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionMaterialFunctionCall'Shading_Gradients:MaterialExpressionMaterialFunctionCall_7'\")",
+    "Value=(Expression=\"/Script/Engine.MaterialExpressionFunctionInput'Shading_Gradients:MaterialExpressionFunctionInput_0'\")"
+  ],
+  "MaterialExpressionTextureCoordinate_0": [
+    "CoordinateIndex=2"
+  ],
+  "MaterialExpressionTextureCoordinate_1": [
+    "CoordinateIndex=2"
+  ],
+  "MaterialExpressionTextureCoordinate_3": [
+    "CoordinateIndex=2"
+  ],
+  "MaterialExpressionTextureCoordinate_4": [
+    "CoordinateIndex=2"
+  ]
+}

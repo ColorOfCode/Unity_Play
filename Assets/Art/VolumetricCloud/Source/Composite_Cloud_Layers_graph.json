@@ -1,0 +1,208 @@
+{
+  "MaterialExpressionComment_1": [
+    "SizeX=1060",
+    "SizeY=532",
+    "Text=\"Cloud Layer 2\"",
+    "CommentColor=(R=0.320916,G=0.532919,B=1.000000,A=1.000000)"
+  ],
+  "MaterialExpressionComment_2": [
+    "SizeX=1124",
+    "SizeY=480",
+    "Text=\"Cloud Layer 1\"",
+    "CommentColor=(R=0.261645,G=0.760417,B=0.283928,A=1.000000)"
+  ],
+  "MaterialExpressionComment_3": [
+    "SizeX=2704",
+    "SizeY=704",
+    "Text=\"Composite with Input\"",
+    "CommentColor=(R=1.000000,G=0.583480,B=0.380580,A=1.000000)"
+  ],
+  "MaterialExpressionComment_4": [
+    "SizeX=722",
+    "SizeY=365",
+    "Text=\"Mask Alpha\""
+  ],
+  "MaterialExpressionFunctionInput_0": [
+    "Id=CAE42F7343FD156B96E183A6985C8011"
+  ],
+  "MaterialExpressionFunctionOutput_5": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionLinearInterpolate'Composite_Cloud_Layers:MaterialExpressionLinearInterpolate_2'\")",
+    "bLastPreviewed=True",
+    "Id=114DC06046141B21D84F7AA575402CFE"
+  ],
+  "MaterialExpressionFunctionOutput_6": [
+    "OutputName=\"Mask Alpha\"",
+    "SortPriority=1",
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Composite_Cloud_Layers:MaterialExpressionMultiply_3'\")",
+    "Id=62EE279843486F1227FE38ADB3D8A4B3"
+  ],
+  "MaterialExpressionLinearInterpolate_1": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionLinearInterpolate'Composite_Cloud_Layers:MaterialExpressionLinearInterpolate_17'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Composite_Cloud_Layers:MaterialExpressionNamedRerouteUsage_4'\")",
+    "Alpha=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Composite_Cloud_Layers:MaterialExpressionNamedRerouteUsage_5'\")"
+  ],
+  "MaterialExpressionLinearInterpolate_17": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionReroute'Composite_Cloud_Layers:MaterialExpressionReroute_2'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Composite_Cloud_Layers:MaterialExpressionNamedRerouteUsage_2'\")",
+    "Alpha=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Composite_Cloud_Layers:MaterialExpressionNamedRerouteUsage_3'\")",
+    "ConstAlpha=1.000000"
+  ],
+  "MaterialExpressionLinearInterpolate_2": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionReroute'Composite_Cloud_Layers:MaterialExpressionReroute_3'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionLinearInterpolate'Composite_Cloud_Layers:MaterialExpressionLinearInterpolate_6'\")",
+    "Alpha=(Expression=\"/Script/Engine.MaterialExpressionScalarParameter'Composite_Cloud_Layers:MaterialExpressionScalarParameter_4'\")"
+  ],
+  "MaterialExpressionLinearInterpolate_6": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Composite_Cloud_Layers:MaterialExpressionMultiply_16'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionShadingPathSwitch'Composite_Cloud_Layers:MaterialExpressionShadingPathSwitch_1'\")",
+    "Alpha=(Expression=\"/Script/Engine.MaterialExpressionVertexColor'Composite_Cloud_Layers:MaterialExpressionVertexColor_2'\",OutputIndex=1,Mask=1,MaskR=1)"
+  ],
+  "MaterialExpressionMaterialFunctionCall_0": [
+    "MaterialFunction=\"/Script/Engine.MaterialFunction'/Game/UltraDynamicSky/Materials/Material_Functions/Scale_Intensity_Around_Sun.Scale_Intensity_Around_Sun'\"",
+    "FunctionOutputs(0)=(ExpressionOutputId=6F13AEB94B2ED3CAD3944DA5BD6370B0,Output=(OutputName=\"Result\"))"
+  ],
+  "MaterialExpressionMaterialFunctionCall_1": [
+    "MaterialFunction=\"/Script/Engine.MaterialFunction'/Game/UltraDynamicSky/Materials/Material_Functions/Scale_Intensity_Around_Sun.Scale_Intensity_Around_Sun'\"",
+    "FunctionOutputs(0)=(ExpressionOutputId=6F13AEB94B2ED3CAD3944DA5BD6370B0,Output=(OutputName=\"Result\"))"
+  ],
+  "MaterialExpressionMaterialFunctionCall_26": [
+    "MaterialFunction=\"/Script/Engine.MaterialFunction'/Game/UltraDynamicSky/Materials/Material_Functions/Cloud_Layer.Cloud_Layer'\"",
+    "FunctionInputs(0)=(ExpressionInputId=213FBAD04A264E6AB98EC9A214F47C04,Input=(Expression=\"/Script/Engine.MaterialExpressionStaticBool'Composite_Cloud_Layers:MaterialExpressionStaticBool_3'\",InputName=\"Cloud Layer 1\"))",
+    "FunctionOutputs(0)=(ExpressionOutputId=44491027499AA169A40360BED819F0B6,Output=(OutputName=\"Blend Alpha\"))",
+    "FunctionOutputs(1)=(ExpressionOutputId=DD27FD064B65BE70B7E3AAAC508AAD39,Output=(OutputName=\"Color\"))"
+  ],
+  "MaterialExpressionMaterialFunctionCall_27": [
+    "MaterialFunction=\"/Script/Engine.MaterialFunction'/Game/UltraDynamicSky/Materials/Material_Functions/Cloud_Layer.Cloud_Layer'\"",
+    "FunctionInputs(0)=(ExpressionInputId=213FBAD04A264E6AB98EC9A214F47C04,Input=(Expression=\"/Script/Engine.MaterialExpressionStaticBool'Composite_Cloud_Layers:MaterialExpressionStaticBool_2'\",InputName=\"Cloud Layer 1\"))",
+    "FunctionOutputs(0)=(ExpressionOutputId=44491027499AA169A40360BED819F0B6,Output=(OutputName=\"Blend Alpha\"))",
+    "FunctionOutputs(1)=(ExpressionOutputId=DD27FD064B65BE70B7E3AAAC508AAD39,Output=(OutputName=\"Color\"))"
+  ],
+  "MaterialExpressionMaterialFunctionCall_32": [
+    "MaterialFunction=\"/Script/Engine.MaterialFunction'/Game/UltraDynamicSky/Materials/Material_Functions/Base_Sky_Color.Base_Sky_Color'\"",
+    "FunctionOutputs(0)=(ExpressionOutputId=C439A1B6425C4A3CDB1B63B8581634AA,Output=(OutputName=\"Result\"))"
+  ],
+  "MaterialExpressionMaterialFunctionCall_33": [
+    "MaterialFunction=\"/Script/Engine.MaterialFunction'/Game/UltraDynamicSky/Materials/Material_Functions/Scale_Intensity_Around_Sun.Scale_Intensity_Around_Sun'\"",
+    "FunctionOutputs(0)=(ExpressionOutputId=6F13AEB94B2ED3CAD3944DA5BD6370B0,Output=(OutputName=\"Result\"))"
+  ],
+  "MaterialExpressionMax_0": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Composite_Cloud_Layers:MaterialExpressionNamedRerouteUsage_6'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Composite_Cloud_Layers:MaterialExpressionNamedRerouteUsage_7'\")"
+  ],
+  "MaterialExpressionMultiply_0": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMaterialFunctionCall'Composite_Cloud_Layers:MaterialExpressionMaterialFunctionCall_26'\",OutputIndex=1)",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Composite_Cloud_Layers:MaterialExpressionMultiply_2'\")"
+  ],
+  "MaterialExpressionMultiply_1": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Composite_Cloud_Layers:MaterialExpressionMultiply_4'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionMaterialFunctionCall'Composite_Cloud_Layers:MaterialExpressionMaterialFunctionCall_0'\")"
+  ],
+  "MaterialExpressionMultiply_16": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMaterialFunctionCall'Composite_Cloud_Layers:MaterialExpressionMaterialFunctionCall_32'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionMaterialFunctionCall'Composite_Cloud_Layers:MaterialExpressionMaterialFunctionCall_33'\")"
+  ],
+  "MaterialExpressionMultiply_2": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionVectorParameter'Composite_Cloud_Layers:MaterialExpressionVectorParameter_0'\",Mask=1,MaskR=1,MaskG=1,MaskB=1)",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionMaterialFunctionCall'Composite_Cloud_Layers:MaterialExpressionMaterialFunctionCall_1'\")"
+  ],
+  "MaterialExpressionMultiply_3": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMax'Composite_Cloud_Layers:MaterialExpressionMax_0'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionScalarParameter'Composite_Cloud_Layers:MaterialExpressionScalarParameter_0'\")"
+  ],
+  "MaterialExpressionMultiply_4": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMaterialFunctionCall'Composite_Cloud_Layers:MaterialExpressionMaterialFunctionCall_27'\",OutputIndex=1)",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionVectorParameter'Composite_Cloud_Layers:MaterialExpressionVectorParameter_1'\",Mask=1,MaskR=1,MaskG=1,MaskB=1)"
+  ],
+  "MaterialExpressionNamedRerouteDeclaration_2": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionMaterialFunctionCall'Composite_Cloud_Layers:MaterialExpressionMaterialFunctionCall_27'\")",
+    "Name=\"L1 Blend Alpha\"",
+    "NodeColor=(R=1.000000,G=0.000000,B=0.515625,A=1.000000)",
+    "VariableGuid=862DE0FB4194D034C7495DB6D2FEBF14"
+  ],
+  "MaterialExpressionNamedRerouteDeclaration_3": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Composite_Cloud_Layers:MaterialExpressionMultiply_1'\")",
+    "Name=\"L1 Color\"",
+    "NodeColor=(R=0.000000,G=0.835937,B=1.000000,A=1.000000)",
+    "VariableGuid=B931A4CD4CBE67C353E78A9277FCC088"
+  ],
+  "MaterialExpressionNamedRerouteDeclaration_4": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionMaterialFunctionCall'Composite_Cloud_Layers:MaterialExpressionMaterialFunctionCall_26'\")",
+    "Name=\"L2 Blend Alpha\"",
+    "NodeColor=(R=1.000000,G=0.843750,B=0.000000,A=1.000000)",
+    "VariableGuid=0B45726C4D513B6E94CF85B5608A0590"
+  ],
+  "MaterialExpressionNamedRerouteDeclaration_5": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Composite_Cloud_Layers:MaterialExpressionMultiply_0'\")",
+    "Name=\"L2 Color\"",
+    "NodeColor=(R=0.523438,G=0.000000,B=1.000000,A=1.000000)",
+    "VariableGuid=5A303AC84B176342C4B4038C847BE600"
+  ],
+  "MaterialExpressionNamedRerouteUsage_2": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Composite_Cloud_Layers:MaterialExpressionNamedRerouteDeclaration_3'\"",
+    "DeclarationGuid=B931A4CD4CBE67C353E78A9277FCC088"
+  ],
+  "MaterialExpressionNamedRerouteUsage_3": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Composite_Cloud_Layers:MaterialExpressionNamedRerouteDeclaration_2'\"",
+    "DeclarationGuid=862DE0FB4194D034C7495DB6D2FEBF14"
+  ],
+  "MaterialExpressionNamedRerouteUsage_4": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Composite_Cloud_Layers:MaterialExpressionNamedRerouteDeclaration_5'\"",
+    "DeclarationGuid=5A303AC84B176342C4B4038C847BE600"
+  ],
+  "MaterialExpressionNamedRerouteUsage_5": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Composite_Cloud_Layers:MaterialExpressionNamedRerouteDeclaration_4'\"",
+    "DeclarationGuid=0B45726C4D513B6E94CF85B5608A0590"
+  ],
+  "MaterialExpressionNamedRerouteUsage_6": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Composite_Cloud_Layers:MaterialExpressionNamedRerouteDeclaration_4'\"",
+    "DeclarationGuid=0B45726C4D513B6E94CF85B5608A0590"
+  ],
+  "MaterialExpressionNamedRerouteUsage_7": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Composite_Cloud_Layers:MaterialExpressionNamedRerouteDeclaration_2'\"",
+    "DeclarationGuid=862DE0FB4194D034C7495DB6D2FEBF14"
+  ],
+  "MaterialExpressionReroute_0": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionReroute'Composite_Cloud_Layers:MaterialExpressionReroute_1'\")"
+  ],
+  "MaterialExpressionReroute_1": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionLinearInterpolate'Composite_Cloud_Layers:MaterialExpressionLinearInterpolate_17'\")"
+  ],
+  "MaterialExpressionReroute_2": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionFunctionInput'Composite_Cloud_Layers:MaterialExpressionFunctionInput_0'\")"
+  ],
+  "MaterialExpressionReroute_3": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionReroute'Composite_Cloud_Layers:MaterialExpressionReroute_2'\")"
+  ],
+  "MaterialExpressionScalarParameter_0": [
+    "DefaultValue=1.000000",
+    "ParameterName=\"Cloud Opacity\""
+  ],
+  "MaterialExpressionScalarParameter_4": [
+    "DefaultValue=1.000000",
+    "ParameterName=\"Cloud Opacity\""
+  ],
+  "MaterialExpressionShadingPathSwitch_1": [
+    "Default=(Expression=\"/Script/Engine.MaterialExpressionStaticSwitchParameter'Composite_Cloud_Layers:MaterialExpressionStaticSwitchParameter_0'\")",
+    "Inputs(2)=(Expression=\"/Script/Engine.MaterialExpressionReroute'Composite_Cloud_Layers:MaterialExpressionReroute_0'\")"
+  ],
+  "MaterialExpressionStaticBool_2": [
+    "Value=True"
+  ],
+  "MaterialExpressionStaticBool_3": [],
+  "MaterialExpressionStaticSwitchParameter_0": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionLinearInterpolate'Composite_Cloud_Layers:MaterialExpressionLinearInterpolate_17'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionLinearInterpolate'Composite_Cloud_Layers:MaterialExpressionLinearInterpolate_1'\")",
+    "DefaultValue=True",
+    "ParameterName=\"One Cloud Layer\"",
+    "SortPriority=5"
+  ],
+  "MaterialExpressionVectorParameter_0": [
+    "DefaultValue=(R=1.000000,G=1.000000,B=1.000000,A=0.000000)",
+    "ParameterName=\"2D Cloud Tint\""
+  ],
+  "MaterialExpressionVectorParameter_1": [
+    "DefaultValue=(R=1.000000,G=1.000000,B=1.000000,A=0.000000)",
+    "ParameterName=\"2D Cloud Tint\""
+  ],
+  "MaterialExpressionVertexColor_2": []
+}

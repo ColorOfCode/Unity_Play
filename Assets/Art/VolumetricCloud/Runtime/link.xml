@@ -1,0 +1,5 @@
+<linker>
+  <assembly fullname="Unity.RenderPipelines.Universal.Runtime">
+    <type fullname="UnityEngine.Rendering.Universal.ScriptableRenderer" preserve="fields" />
+  </assembly>
+</linker>

@@ -1,0 +1,9 @@
+passed=True
+cloudPixels=206216/518400
+coverageChangedPixels=407993
+windChangedPixels=348338
+foregroundDepthError=0
+pinkPixels=0
+shaderSupported=True
+FormationVolume=256x256x128
+DetailNoise=64

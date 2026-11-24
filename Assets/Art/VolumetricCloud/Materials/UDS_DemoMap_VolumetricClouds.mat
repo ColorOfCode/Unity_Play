@@ -1,0 +1,48 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: UDS_DemoMap_VolumetricClouds
+  m_Shader: {fileID: 4800000, guid: 04375dd76e8549942a147f18cb3c693c, type: 3}
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _CloudPaint:
+        m_Texture: {fileID: 2800000, guid: a2168c3d9258ad342a45b181563f83f8, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _CloudProfile:
+        m_Texture: {fileID: 2800000, guid: 7a127552519f0bb4391fef30ee10b026, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DetailNoise:
+        m_Texture: {fileID: 11700000, guid: f08fa968a7ca3e745acf176f5ed12f87, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Formation:
+        m_Texture: {fileID: 11700000, guid: bcc4960176048b942b935120ce9ac603, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _LayerMap:
+        m_Texture: {fileID: 2800000, guid: 58a81ff65c1eded4aa357b2766b570d3, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _UDS_Clouds_B_Time: 0
+    m_Colors:
+    - _UDS_Clouds_Position: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []

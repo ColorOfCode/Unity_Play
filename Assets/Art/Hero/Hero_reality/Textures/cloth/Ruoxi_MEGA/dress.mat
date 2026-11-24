@@ -1,0 +1,256 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: dress
+  m_Shader: {fileID: 4800000, guid: 9e13e249fc264ae887e9853ac7d78f16, type: 3}
+  m_ValidKeywords:
+  - _SLIK_ALPHA_CLIP
+  - _SLIK_FLAKES
+  - _SLIK_HEIGHT
+  - _SLIK_NORMAL
+  m_InvalidKeywords:
+  - _SWITCHNORMALFACE_ON
+  m_LightmapFlags: 6
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 1
+  m_CustomRenderQueue: -1
+  stringTagMap:
+    MotionVector: User
+  disabledShaderPasses:
+  - MOTIONVECTORS
+  - TransparentBackface
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _AlphaMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _AmbientOcclusionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ClothDFG_LUT:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _DiffuseMap:
+        m_Texture: {fileID: 2800000, guid: 2f79d3c4ec73e9940b214dc76bbf0324, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _EmissionStrengthMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FlakeColor:
+        m_Texture: {fileID: 2800000, guid: 8b80f824f4b32974d808fb8d567e1a0f, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FlakeMask:
+        m_Texture: {fileID: 2800000, guid: 37e6f91f3efb0954cbdce254638862ea, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FlakesColorMap:
+        m_Texture: {fileID: 2800000, guid: 666d440da4fed8e40a04a4c1b3a5fa2b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _FuzzMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 20, y: 20}
+        m_Offset: {x: 0, y: 0}
+    - _GlossinessMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _HeightMap:
+        m_Texture: {fileID: 2800000, guid: 27e6ea364c80c164c8358af7cb315520, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _HighMap:
+        m_Texture: {fileID: 2800000, guid: 2f79d3c4ec73e9940b214dc76bbf0324, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MetallicMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _NormalMap:
+        m_Texture: {fileID: 2800000, guid: 1e7ba455f0f064a4e904c5884b5b99a0, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RoughnessMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _RoungnessMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SSSMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecularColorMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecularLobe1RoughnessMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecularLobe2RoughnessMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _SpecularStrengthMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ThicknessMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TopCoatBumpMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TopCoatNormalMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _TranslucencyColorMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _texcoord:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _uDTUSubDualLobeSpecular_a1880842a7097e8e9e5a33d253d94fb3_Texture2DA943A615_25987727:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_Lightmaps:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_LightmapsInd:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - unity_ShadowMasks:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - Boolean_31E42672: 1
+    - ROUGHNESS_IS_SMOOTHNESS: 0
+    - Vector1_15291870: 1
+    - Vector1_1D7F566A: 1
+    - Vector1_40B696F5: 1
+    - Vector1_4BB7D640: 0
+    - Vector1_644CECEF: 0
+    - _AOintensity: 1
+    - _Alpha: 1
+    - _AlphaClip: 1
+    - _AlphaClipThreshold: 0.5
+    - _AlphaClipshold: 0.5
+    - _AlphaCutoff: 0.5
+    - _Anisotropy: -0.542
+    - _Coat: 0
+    - _CullMode: 0
+    - _DiffuseMultiplier: 1
+    - _Dither: 0
+    - _DualLobeSpecularRatio: 0
+    - _DualLobeSpecularWeight: 0
+    - _EmissionExposureWeight: 1
+    - _EmissionStrength: 0
+    - _EnvRotate: 0
+    - _EnvRotation: 0
+    - _FlakeRandom: 10
+    - _FlakeRotate: 0.14
+    - _FlakeScale: 2000
+    - _FlakesAA: 0.25
+    - _FlakesIntensity: 0.467
+    - _FlakesIridescence: 1
+    - _FlakesIridescenceThickness: 0.4
+    - _FlakesRandom: 0
+    - _FlakesRange: 1
+    - _FlakesRoungness0: 0.05
+    - _FlakesRoungness1: 0.3
+    - _FlaksRoughness: 0.05
+    - _FlaksRoughness2: 0.3
+    - _Glossiness: 0
+    - _GlossyAnisotropy: 0
+    - _GlossyLayeredWeight: 0
+    - _Height: 1
+    - _HeightOffset: 0.25
+    - _High: 1
+    - _HighOffset: 0.5
+    - _IndexOfRefraction: 1.5
+    - _IndexOfRefractionWeight: 0
+    - _Metallic: 1
+    - _MinRoughness: 0.02
+    - _Normal: 1
+    - _NormalAniso: 0
+    - _QueueControl: 0
+    - _QueueOffset: 0
+    - _ReflectionRoughnessFloor: 0.1
+    - _Roughness: 0.4
+    - _SheenRoughness: 0.839
+    - _SilkDetailScale: 3000
+    - _SilkFabric: 0
+    - _Specular: 0.5
+    - _SpecularAA: 0.5
+    - _SpecularLobe1Roughness: 0
+    - _SpecularLobe2Roughness: 0
+    - _SpecularStrength: 1
+    - _SwitchNormalFace: 1
+    - _TopCoatBumpStrength: 0
+    - _TopCoatIOR: 1.5
+    - _TopCoatNormalStrength: 0
+    - _TopCoatRoughness: 0.5
+    - _TopCoatWeight: 0
+    - _TranslucencyWeight: 0
+    - _UseAlphaMap: 0
+    - _UseFlakes: 1
+    - _UseHeightMap: 1
+    - _UseMetallicMap: 0
+    - _UseNormalMap: 1
+    - _UseRoughnessMap: 0
+    m_Colors:
+    - _Diffuse: {r: 0.7075472, g: 0.20358667, b: 0.21309538, a: 1}
+    - _Emission: {r: 0, g: 0, b: 0, a: 1}
+    - _EmissionColor: {r: 1, g: 1, b: 1, a: 1}
+    - _FlakesColor: {r: 0.41509432, g: 0.09202562, b: 0.09202562, a: 0}
+    - _Offset: {r: 0, g: 0, b: 0, a: 0}
+    - _SheenColor: {r: 0, g: 0, b: 0, a: 0}
+    - _SpecularColor: {r: 0.23137255, g: 0.23137255, b: 0.23137255, a: 1}
+    - _Tiling: {r: 1, g: 1, b: 0, a: 0}
+    - _TopCoatColor: {r: 1, g: 1, b: 1, a: 0}
+    - _TranslucencyColor: {r: 0, g: 0, b: 0, a: 0}
+  m_BuildTextureStacks: []
+--- !u!114 &3270660205582157064
+MonoBehaviour:
+  m_ObjectHideFlags: 11
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d0353a89b1f911e48b9e16bdc9f2e058, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  version: 5

@@ -1,0 +1,252 @@
+{
+  "MaterialExpressionAdd_0": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionTextureCoordinate'Map_Cloud_Textures:MaterialExpressionTextureCoordinate_14'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionDivide'Map_Cloud_Textures:MaterialExpressionDivide_0'\")"
+  ],
+  "MaterialExpressionAdd_38": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Map_Cloud_Textures:MaterialExpressionNamedRerouteUsage_2'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionReroute'Map_Cloud_Textures:MaterialExpressionReroute_0'\")"
+  ],
+  "MaterialExpressionAdd_39": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Map_Cloud_Textures:MaterialExpressionNamedRerouteUsage_3'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionReroute'Map_Cloud_Textures:MaterialExpressionReroute_0'\")"
+  ],
+  "MaterialExpressionCollectionParameter_0": [
+    "Collection=\"/Script/Engine.MaterialParameterCollection'/Game/UltraDynamicSky/Materials/Material_Functions/UDS_VolumetricClouds_MPC.UDS_VolumetricClouds_MPC'\"",
+    "ParameterName=\"Clouds B Time\"",
+    "ParameterId=1576AF5B47829DA20BAF45B5D3A76F24"
+  ],
+  "MaterialExpressionCollectionParameter_1": [
+    "Collection=\"/Script/Engine.MaterialParameterCollection'/Game/UltraDynamicSky/Materials/Material_Functions/UDS_VolumetricClouds_MPC.UDS_VolumetricClouds_MPC'\"",
+    "ParameterName=\"Clouds B Speed\"",
+    "ParameterId=C25413D048A293A2D8D5C9BFF64BE09C"
+  ],
+  "MaterialExpressionCollectionParameter_2": [
+    "Collection=\"/Script/Engine.MaterialParameterCollection'/Game/UltraDynamicSky/Materials/Material_Functions/UDS_VolumetricClouds_MPC.UDS_VolumetricClouds_MPC'\"",
+    "ParameterName=\"Clouds Position\"",
+    "ParameterId=8A83161843DC7881FAF0C4A0D0DC0D57"
+  ],
+  "MaterialExpressionComment_0": [
+    "SizeX=1320",
+    "SizeY=636",
+    "Text=\"Main Clouds\"",
+    "CommentColor=(R=1.000000,G=0.520009,B=0.202529,A=1.000000)"
+  ],
+  "MaterialExpressionComment_1": [
+    "SizeX=1561",
+    "SizeY=570",
+    "Text=\"Shading Clouds\"",
+    "CommentColor=(R=0.335616,G=0.459478,B=1.000000,A=1.000000)"
+  ],
+  "MaterialExpressionComment_2": [
+    "SizeX=1892",
+    "SizeY=692",
+    "Text=\"Get Cloud UVs\"",
+    "CommentColor=(R=1.000000,G=0.333252,B=0.343199,A=1.000000)"
+  ],
+  "MaterialExpressionComment_3": [
+    "SizeX=1160",
+    "SizeY=424",
+    "Text=\"Shading Clouds Offset\""
+  ],
+  "MaterialExpressionComponentMask_0": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionCollectionParameter'Map_Cloud_Textures:MaterialExpressionCollectionParameter_2'\")",
+    "R=True",
+    "G=True"
+  ],
+  "MaterialExpressionComponentMask_3": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionVertexNormalWS'Map_Cloud_Textures:MaterialExpressionVertexNormalWS_0'\")",
+    "R=True",
+    "G=True"
+  ],
+  "MaterialExpressionComponentMask_5": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionVectorParameter'Map_Cloud_Textures:MaterialExpressionVectorParameter_1'\",Mask=1,MaskR=1,MaskG=1,MaskB=1)",
+    "R=True",
+    "G=True"
+  ],
+  "MaterialExpressionConstant_0": [
+    "R=3.000000"
+  ],
+  "MaterialExpressionConstant2Vector_0": [
+    "G=0.004000"
+  ],
+  "MaterialExpressionDivide_0": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionComponentMask'Map_Cloud_Textures:MaterialExpressionComponentMask_0'\")",
+    "ConstB=2443162.000000"
+  ],
+  "MaterialExpressionFunctionInput_10": [
+    "Preview=(Expression=\"/Script/Engine.MaterialExpressionStaticBool'Map_Cloud_Textures:MaterialExpressionStaticBool_0'\")",
+    "InputName=\"Cloud Layer 1\"",
+    "Id=08B48CEF44DC444D9D2E9393F736BD02",
+    "InputType=FunctionInput_StaticBool"
+  ],
+  "MaterialExpressionFunctionOutput_0": [
+    "OutputName=\"Main Clouds\"",
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Map_Cloud_Textures:MaterialExpressionMultiply_38'\")",
+    "bLastPreviewed=True",
+    "Id=20FD9BC244242F3EA595498A92751462"
+  ],
+  "MaterialExpressionFunctionOutput_1": [
+    "OutputName=\"Overcast Swirl\"",
+    "SortPriority=3",
+    "A=(Expression=\"/Script/Engine.MaterialExpressionTextureSampleParameter2D'Map_Cloud_Textures:MaterialExpressionTextureSampleParameter2D_5'\",OutputIndex=3,Mask=1,MaskB=1)",
+    "Id=2C519AFE424310C98BBF3FA102E72C67"
+  ],
+  "MaterialExpressionFunctionOutput_3": [
+    "OutputName=\"First Channel Only\"",
+    "SortPriority=4",
+    "A=(Expression=\"/Script/Engine.MaterialExpressionTextureSampleParameter2D'Map_Cloud_Textures:MaterialExpressionTextureSampleParameter2D_5'\",OutputIndex=2,Mask=1,MaskG=1)",
+    "Id=68BCE11046F0D39DF7CB14BFA9085A45"
+  ],
+  "MaterialExpressionFunctionOutput_4": [
+    "OutputName=\"Shading Clouds\"",
+    "SortPriority=2",
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Map_Cloud_Textures:MaterialExpressionMultiply_65'\")",
+    "Id=8A0DFF7A4A049B6F693ADF8BB813F7FE"
+  ],
+  "MaterialExpressionLength_0": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionSubtract'Map_Cloud_Textures:MaterialExpressionSubtract_0'\")"
+  ],
+  "MaterialExpressionMultiply_2": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Map_Cloud_Textures:MaterialExpressionMultiply_3'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionScalarParameter'Map_Cloud_Textures:MaterialExpressionScalarParameter_0'\")",
+    "ConstB=-0.028000"
+  ],
+  "MaterialExpressionMultiply_3": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionNormalize'Map_Cloud_Textures:MaterialExpressionNormalize_0'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionSaturate'Map_Cloud_Textures:MaterialExpressionSaturate_0'\")"
+  ],
+  "MaterialExpressionMultiply_38": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionTextureSampleParameter2D'Map_Cloud_Textures:MaterialExpressionTextureSampleParameter2D_5'\",OutputIndex=1,Mask=1,MaskR=1)",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionTextureSampleParameter2D'Map_Cloud_Textures:MaterialExpressionTextureSampleParameter2D_10'\",OutputIndex=2,Mask=1,MaskG=1)"
+  ],
+  "MaterialExpressionMultiply_4": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionStaticSwitch'Map_Cloud_Textures:MaterialExpressionStaticSwitch_0'\")",
+    "ConstB=0.350000"
+  ],
+  "MaterialExpressionMultiply_5": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionCollectionParameter'Map_Cloud_Textures:MaterialExpressionCollectionParameter_0'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionCollectionParameter'Map_Cloud_Textures:MaterialExpressionCollectionParameter_1'\")"
+  ],
+  "MaterialExpressionMultiply_65": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionTextureSampleParameter2D'Map_Cloud_Textures:MaterialExpressionTextureSampleParameter2D_13'\",OutputIndex=1,Mask=1,MaskR=1)",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionTextureSampleParameter2D'Map_Cloud_Textures:MaterialExpressionTextureSampleParameter2D_16'\",OutputIndex=2,Mask=1,MaskG=1)",
+    "Desc=\"These clouds are offset using the sun vector, to produce a shading effect\""
+  ],
+  "MaterialExpressionNamedRerouteDeclaration_0": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionStaticSwitch'Map_Cloud_Textures:MaterialExpressionStaticSwitch_1'\")",
+    "Name=\"Clouds A UV\"",
+    "NodeColor=(R=0.523438,G=0.000000,B=1.000000,A=1.000000)",
+    "VariableGuid=E93649404BC31A404BD0B9B0832843D5"
+  ],
+  "MaterialExpressionNamedRerouteDeclaration_1": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionStaticSwitch'Map_Cloud_Textures:MaterialExpressionStaticSwitch_2'\")",
+    "Name=\"Clouds B UV\"",
+    "NodeColor=(R=1.000000,G=0.352688,B=0.000000,A=1.000000)",
+    "VariableGuid=34C949A245796306FEB9EB9FFBA0EECE"
+  ],
+  "MaterialExpressionNamedRerouteDeclaration_2": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionFunctionInput'Map_Cloud_Textures:MaterialExpressionFunctionInput_10'\")",
+    "Name=\"Layer 1 Bool\"",
+    "NodeColor=(R=0.570312,G=0.000000,B=1.000000,A=1.000000)",
+    "VariableGuid=B0E746D1467CBCB5EB5ECB976D5923B7"
+  ],
+  "MaterialExpressionNamedRerouteUsage_0": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Map_Cloud_Textures:MaterialExpressionNamedRerouteDeclaration_2'\"",
+    "DeclarationGuid=B0E746D1467CBCB5EB5ECB976D5923B7"
+  ],
+  "MaterialExpressionNamedRerouteUsage_1": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Map_Cloud_Textures:MaterialExpressionNamedRerouteDeclaration_2'\"",
+    "DeclarationGuid=B0E746D1467CBCB5EB5ECB976D5923B7"
+  ],
+  "MaterialExpressionNamedRerouteUsage_2": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Map_Cloud_Textures:MaterialExpressionNamedRerouteDeclaration_0'\"",
+    "DeclarationGuid=E93649404BC31A404BD0B9B0832843D5"
+  ],
+  "MaterialExpressionNamedRerouteUsage_3": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Map_Cloud_Textures:MaterialExpressionNamedRerouteDeclaration_1'\"",
+    "DeclarationGuid=34C949A245796306FEB9EB9FFBA0EECE"
+  ],
+  "MaterialExpressionNamedRerouteUsage_4": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Map_Cloud_Textures:MaterialExpressionNamedRerouteDeclaration_2'\"",
+    "DeclarationGuid=B0E746D1467CBCB5EB5ECB976D5923B7"
+  ],
+  "MaterialExpressionNormalize_0": [
+    "VectorInput=(Expression=\"/Script/Engine.MaterialExpressionSubtract'Map_Cloud_Textures:MaterialExpressionSubtract_0'\")"
+  ],
+  "MaterialExpressionPanner_0": [
+    "Coordinate=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Map_Cloud_Textures:MaterialExpressionMultiply_4'\")",
+    "Time=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Map_Cloud_Textures:MaterialExpressionMultiply_5'\")",
+    "Speed=(Expression=\"/Script/Engine.MaterialExpressionConstant2Vector'Map_Cloud_Textures:MaterialExpressionConstant2Vector_0'\",Mask=1,MaskR=1,MaskG=1)"
+  ],
+  "MaterialExpressionReroute_0": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Map_Cloud_Textures:MaterialExpressionMultiply_2'\")"
+  ],
+  "MaterialExpressionSaturate_0": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionLength'Map_Cloud_Textures:MaterialExpressionLength_0'\")"
+  ],
+  "MaterialExpressionScalarParameter_0": [
+    "DefaultValue=-0.028000",
+    "ParameterName=\"2D Clouds Shading Offset\""
+  ],
+  "MaterialExpressionStaticBool_0": [
+    "Value=True"
+  ],
+  "MaterialExpressionStaticSwitch_0": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionTextureCoordinate'Map_Cloud_Textures:MaterialExpressionTextureCoordinate_14'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionAdd'Map_Cloud_Textures:MaterialExpressionAdd_0'\")",
+    "Value=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Map_Cloud_Textures:MaterialExpressionNamedRerouteUsage_0'\")"
+  ],
+  "MaterialExpressionStaticSwitch_1": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionStaticSwitch'Map_Cloud_Textures:MaterialExpressionStaticSwitch_0'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionPanner'Map_Cloud_Textures:MaterialExpressionPanner_0'\")",
+    "Value=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Map_Cloud_Textures:MaterialExpressionNamedRerouteUsage_1'\")"
+  ],
+  "MaterialExpressionStaticSwitch_2": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionPanner'Map_Cloud_Textures:MaterialExpressionPanner_0'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionStaticSwitch'Map_Cloud_Textures:MaterialExpressionStaticSwitch_0'\")",
+    "Value=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Map_Cloud_Textures:MaterialExpressionNamedRerouteUsage_4'\")"
+  ],
+  "MaterialExpressionSubtract_0": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionComponentMask'Map_Cloud_Textures:MaterialExpressionComponentMask_5'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionComponentMask'Map_Cloud_Textures:MaterialExpressionComponentMask_3'\")"
+  ],
+  "MaterialExpressionTextureCoordinate_14": [],
+  "MaterialExpressionTextureSampleParameter2D_10": [
+    "ParameterName=\"clouds_basetex\"",
+    "Coordinates=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Map_Cloud_Textures:MaterialExpressionNamedRerouteDeclaration_1'\")",
+    "SamplerSource=SSM_Wrap_WorldGroupSettings",
+    "AutomaticViewMipBias=False",
+    "Texture=\"/Script/Engine.Texture2D'/Game/UltraDynamicSky/Textures/Weather/ParticleClouds.ParticleClouds'\""
+  ],
+  "MaterialExpressionTextureSampleParameter2D_13": [
+    "ParameterName=\"clouds_basetex\"",
+    "Coordinates=(Expression=\"/Script/Engine.MaterialExpressionAdd'Map_Cloud_Textures:MaterialExpressionAdd_38'\")",
+    "MipValue=(Expression=\"/Script/Engine.MaterialExpressionConstant'Map_Cloud_Textures:MaterialExpressionConstant_0'\")",
+    "MipValueMode=TMVM_MipBias",
+    "SamplerSource=SSM_Wrap_WorldGroupSettings",
+    "AutomaticViewMipBias=False",
+    "Texture=\"/Script/Engine.Texture2D'/Game/UltraDynamicSky/Textures/Weather/ParticleClouds.ParticleClouds'\""
+  ],
+  "MaterialExpressionTextureSampleParameter2D_16": [
+    "ParameterName=\"clouds_basetex\"",
+    "Coordinates=(Expression=\"/Script/Engine.MaterialExpressionAdd'Map_Cloud_Textures:MaterialExpressionAdd_39'\")",
+    "MipValue=(Expression=\"/Script/Engine.MaterialExpressionConstant'Map_Cloud_Textures:MaterialExpressionConstant_0'\")",
+    "MipValueMode=TMVM_MipBias",
+    "SamplerSource=SSM_Wrap_WorldGroupSettings",
+    "AutomaticViewMipBias=False",
+    "Texture=\"/Script/Engine.Texture2D'/Game/UltraDynamicSky/Textures/Weather/ParticleClouds.ParticleClouds'\""
+  ],
+  "MaterialExpressionTextureSampleParameter2D_5": [
+    "ParameterName=\"clouds_basetex\"",
+    "Coordinates=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Map_Cloud_Textures:MaterialExpressionNamedRerouteDeclaration_0'\")",
+    "SamplerSource=SSM_Wrap_WorldGroupSettings",
+    "AutomaticViewMipBias=False",
+    "Texture=\"/Script/Engine.Texture2D'/Game/UltraDynamicSky/Textures/Weather/ParticleClouds.ParticleClouds'\""
+  ],
+  "MaterialExpressionVectorParameter_1": [
+    "DefaultValue=(R=0.000000,G=0.000000,B=1.000000,A=0.000000)",
+    "ParameterName=\"Shading Offset Vector\""
+  ],
+  "MaterialExpressionVertexNormalWS_0": []
+}

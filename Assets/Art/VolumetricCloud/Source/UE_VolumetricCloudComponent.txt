@@ -1,0 +1,16 @@
+Begin Object Class=/Script/Engine.VolumetricCloudComponent Name="VolumetricCloud" Archetype="/Script/Engine.VolumetricCloudComponent'/Game/UltraDynamicSky/Blueprints/Ultra_Dynamic_Sky.Ultra_Dynamic_Sky_C:VolumetricCloud_GEN_VARIABLE'" ExportPath="/Script/Engine.VolumetricCloudComponent'/Game/UltraDynamicSky/Maps/DemoMap.DemoMap:PersistentLevel.Ultra_Dynamic_Sky_0.VolumetricCloud'"
+   LayerBottomAltitude=0.600000
+   LayerHeight=0.700000
+   TracingStartMaxDistance=100.000000
+   Material="/Script/Engine.MaterialInstanceDynamic'DemoMap:PersistentLevel.Ultra_Dynamic_Sky_0.MID_Volumetric_Clouds_default_6348'"
+   ViewSampleCountScale=4.080000
+   ReflectionViewSampleCountScaleValue=2.000000
+   ShadowViewSampleCountScale=0.400000
+   ShadowReflectionViewSampleCountScaleValue=0.300000
+   ShadowTracingDistance=0.155857
+   AttachParent="SkyRoot"
+   bVisible=True
+   UCSSerializationIndex=0
+   bNetAddressable=True
+   CreationMethod=SimpleConstructionScript
+End Object

@@ -1,0 +1,255 @@
+{"items":[
+  {
+    "sourceName": "3D Erosion",
+    "shaderName": "_UDS_3D_Erosion",
+    "size": 1,
+    "value": [
+      1.2000000476837158,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "sourceName": "3D Erosion Power",
+    "shaderName": "_UDS_3D_Erosion_Power",
+    "size": 1,
+    "value": [
+      3.0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "sourceName": "3D Noise Scale",
+    "shaderName": "_UDS_3D_Noise_Scale",
+    "size": 4,
+    "value": [
+      120000.0,
+      120000.0,
+      69600.0,
+      1.0
+    ]
+  },
+  {
+    "sourceName": "Bottom Altitude",
+    "shaderName": "_UDS_Bottom_Altitude",
+    "size": 1,
+    "value": [
+      60090.0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "sourceName": "Cloud Density",
+    "shaderName": "_UDS_Cloud_Density",
+    "size": 1,
+    "value": [
+      1.3109999895095825,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "sourceName": "Clouds B Speed",
+    "shaderName": "_UDS_Clouds_B_Speed",
+    "size": 1,
+    "value": [
+      0.699999988079071,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "sourceName": "Clouds B Time",
+    "shaderName": "_UDS_Clouds_B_Time",
+    "size": 1,
+    "value": [
+      22.950952529907227,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "sourceName": "Clouds Mip Level",
+    "shaderName": "_UDS_Clouds_Mip_Level",
+    "size": 1,
+    "value": [
+      0.0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "sourceName": "Clouds Position",
+    "shaderName": "_UDS_Clouds_Position",
+    "size": 4,
+    "value": [
+      652056.125,
+      250.0,
+      -223231.53125,
+      1.0
+    ]
+  },
+  {
+    "sourceName": "Clouds Scale",
+    "shaderName": "_UDS_Clouds_Scale",
+    "size": 1,
+    "value": [
+      1200000.0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "sourceName": "Extinction Scale",
+    "shaderName": "_UDS_Extinction_Scale",
+    "size": 1,
+    "value": [
+      10.0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "sourceName": "Floor Variation Clear",
+    "shaderName": "_UDS_Floor_Variation_Clear",
+    "size": 1,
+    "value": [
+      0.07999999821186066,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "sourceName": "Floor Variation Cloudy",
+    "shaderName": "_UDS_Floor_Variation_Cloudy",
+    "size": 1,
+    "value": [
+      0.6399999856948853,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "sourceName": "HF Distortion",
+    "shaderName": "_UDS_HF_Distortion",
+    "size": 1,
+    "value": [
+      0.20999999344348907,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "sourceName": "HF Octave Zero Distance",
+    "shaderName": "_UDS_HF_Octave_Zero_Distance",
+    "size": 1,
+    "value": [
+      150000.0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "sourceName": "HF Octaves",
+    "shaderName": "_UDS_HF_Octaves",
+    "size": 1,
+    "value": [
+      2.0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "sourceName": "High Frequency Noise",
+    "shaderName": "_UDS_High_Frequency_Noise",
+    "size": 1,
+    "value": [
+      0.23999999463558197,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "sourceName": "Lerp to Simplified",
+    "shaderName": "_UDS_Lerp_to_Simplified",
+    "size": 1,
+    "value": [
+      0.0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "sourceName": "Macro Scale",
+    "shaderName": "_UDS_Macro_Scale",
+    "size": 1,
+    "value": [
+      1.7549999952316284,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "sourceName": "Macro Variation",
+    "shaderName": "_UDS_Macro_Variation",
+    "size": 1,
+    "value": [
+      0.1599999964237213,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "sourceName": "Minimum Erosion",
+    "shaderName": "_UDS_Minimum_Erosion",
+    "size": 1,
+    "value": [
+      0.0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "sourceName": "Top Altitude",
+    "shaderName": "_UDS_Top_Altitude",
+    "size": 1,
+    "value": [
+      130090.0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "sourceName": "Z Formation Shift",
+    "shaderName": "_UDS_Z_Formation_Shift",
+    "size": 1,
+    "value": [
+      0.0,
+      0,
+      0,
+      0
+    ]
+  }
+]}

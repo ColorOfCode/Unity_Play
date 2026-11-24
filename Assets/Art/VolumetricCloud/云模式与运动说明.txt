@@ -1,0 +1,41 @@
+Ultra Dynamic Sky → Unity：Volumetric Clouds + 2D Dynamic Clouds
+
+目标场景：G:\My project\Unity_Play\Assets\Art\VolumetricCloud\Scene VolumetricCloud.unity
+资源目录：G:\My project\Unity_Play\Assets\Art\VolumetricCloud
+兼容环境：Unity 2021.3.45f2c1 / URP 12.1.15 / DX11 普通透视相机。
+
+使用
+1. 选中场景里的 Ultra Dynamic Sky - Volumetric Clouds。
+2. Inspector 顶部 Sky Mode 下拉框或「体积云」「2D 动态云」按钮切换模式。
+3. Play 模式下，Game 画面左上角也有模式按钮及 Cloud Speed 滑条。
+4. 初始显示 2D Dynamic Clouds；共享运动初值按 UE 截图：Cloud Speed=0、Direction=180、Phase=0、Formation Change Speed=0.7。
+5. Cloud Speed 初值为 0，所以云保持静止；可先改为 0.35 观察运动。
+
+Cloud Movement（两种模式共用，切换不重置进度）
+- Cloud Speed：UE 的无量纲速度参数。0 停止自动平移和时间驱动的形态变化。
+- Cloud Direction：沿用 UE 朝向约定；Unity 中 0°为 +Z、90°为 +X、180°为 -Z、270°为 -X。
+- Cloud Phase：手动改变云的位置和形态相位；速度为 0 时也可调整。
+- Formation Change Speed：控制原始材质的 Clouds B Speed，即两层纹理相对变化／体积云 FormationVolume 的演变比例。
+- Animate：整体动画开关；Preview Cloud Movement In Editor：仅控制编辑器预览。
+- Randomize Cloud Formation On Run：运行时随机起始云形。Seed=0 每次重新随机，非零种子可复现。
+- Clouds Move With Time Of Day：可使用外部时钟输入同步运动；不会自动驱动太阳或创建昼夜系统。外部脚本通过 SetTimeOfDayHours 更新小时值，Time Of Day Movement Multiplier 调整同步强度。
+- 脚本接口：SetCloudMode、AdvanceCloudMovement、SetTimeOfDayHours。
+
+2D Dynamic Clouds
+迁入原始 clouds_diverse 2048² 云形纹理、CloudsTurbulence，以及 Shine_Intensity / Sun_Highlight_Intensity / Sun_Highlight_Radius 三条曲线。
+云 UV、密度分布、双层云组合、柔化、边缘与着色偏移等逻辑来自源材质图。
+Inspector 提供截图中的平铺、高度、单层开关、阴云纹理、云层／地平线柔化、透明度、太阳／月亮附近密度、高光、阴影偏移及曲线控制。
+2D Cloud Height 是天空透视参数，不是世界空间云层海拔；二维云不会变成可以穿行的三维体积。
+
+Unity 适配边界
+- 保留原始体积云密度公式与纹理；二维云使用源材质图的主要形状和混合逻辑。
+- UE 天空球的顶点渐变改为按视线高度解析计算；UE SkyAtmosphere 的云光照边界改用 Unity 方向光和可调亮／暗云色。阴云纹理强度做 Unity 对应适配。因此外观不保证逐像素一致。
+- 未迁入其他 Sky Mode、Cloud Wisps、天气系统、云绘制工具、地面云影、Niagara 光束或完整昼夜系统。
+- 仍不支持 XR、正交相机及反射探针云渲染。
+- 所有新增持久资源均位于指定文件夹；继续通过内存中的 URP Renderer Feature 注册，未修改全局 Graphics / Quality 管线设置。
+- 旧 windVelocity / evolutionSpeed 数据保留用于兼容旧场景；当前统一使用 Cloud Movement 面板。
+
+预制体：Prefabs/UDS_CloudModes.prefab；原 UDS_VolumetricClouds.prefab 已同步升级。
+验证入口：Tools > Volumetric Clouds > Validate Both Modes and Movement。
+Reports/cloud-modes-validation.txt 为验证结果；2D_*.png 与 Volume_*.png 为实际渲染对照。
+Source 中保留原始 DDS 数据、曲线采样和相关材质／运动蓝图节点记录。

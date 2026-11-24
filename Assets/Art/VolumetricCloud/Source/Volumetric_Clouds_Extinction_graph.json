@@ -1,0 +1,461 @@
+{
+  "MaterialExpressionAdd_0": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Volumetric_Clouds_Extinction:MaterialExpressionMultiply_15'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Volumetric_Clouds_Extinction:MaterialExpressionMultiply_20'\")"
+  ],
+  "MaterialExpressionAdd_6": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteUsage_43'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Volumetric_Clouds_Extinction:MaterialExpressionMultiply_29'\")"
+  ],
+  "MaterialExpressionAdd_7": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionFunctionInput'Volumetric_Clouds_Extinction:MaterialExpressionFunctionInput_0'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionComponentMask'Volumetric_Clouds_Extinction:MaterialExpressionComponentMask_5'\")"
+  ],
+  "MaterialExpressionAppendVector_2": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionDivide'Volumetric_Clouds_Extinction:MaterialExpressionDivide_1'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionOneMinus'Volumetric_Clouds_Extinction:MaterialExpressionOneMinus_1'\")"
+  ],
+  "MaterialExpressionCameraPositionWS_1": [],
+  "MaterialExpressionCollectionParameter_1": [
+    "Collection=\"/Script/Engine.MaterialParameterCollection'/Game/UltraDynamicSky/Materials/Material_Functions/UDS_VolumetricClouds_MPC.UDS_VolumetricClouds_MPC'\"",
+    "ParameterName=\"3D Noise Scale\"",
+    "ParameterId=8209477A4BC96EB608807EB80BDD37E8"
+  ],
+  "MaterialExpressionCollectionParameter_10": [
+    "Collection=\"/Script/Engine.MaterialParameterCollection'/Game/UltraDynamicSky/Materials/Material_Functions/UDS_VolumetricClouds_MPC.UDS_VolumetricClouds_MPC'\"",
+    "ParameterName=\"High Frequency Noise\"",
+    "ParameterId=F22A273449377D56E62591A474B3F6BD"
+  ],
+  "MaterialExpressionCollectionParameter_19": [
+    "Collection=\"/Script/Engine.MaterialParameterCollection'/Game/UltraDynamicSky/Materials/Material_Functions/UDS_VolumetricClouds_MPC.UDS_VolumetricClouds_MPC'\"",
+    "ParameterName=\"Clouds Position\"",
+    "ParameterId=8A83161843DC7881FAF0C4A0D0DC0D57"
+  ],
+  "MaterialExpressionCollectionParameter_3": [
+    "Collection=\"/Script/Engine.MaterialParameterCollection'/Game/UltraDynamicSky/Materials/Material_Functions/UDS_VolumetricClouds_MPC.UDS_VolumetricClouds_MPC'\"",
+    "ParameterName=\"HF Octave Zero Distance\"",
+    "ParameterId=1B7A03C241AE594243D30EBEAB0EB6AB"
+  ],
+  "MaterialExpressionCollectionParameter_4": [
+    "Collection=\"/Script/Engine.MaterialParameterCollection'/Game/UltraDynamicSky/Materials/Material_Functions/UDS_VolumetricClouds_MPC.UDS_VolumetricClouds_MPC'\"",
+    "ParameterName=\"HF Octaves\"",
+    "ParameterId=77C24D264040D48AA2662CBD1CC0CF06"
+  ],
+  "MaterialExpressionCollectionParameter_5": [
+    "Collection=\"/Script/Engine.MaterialParameterCollection'/Game/UltraDynamicSky/Materials/Material_Functions/UDS_VolumetricClouds_MPC.UDS_VolumetricClouds_MPC'\"",
+    "ParameterName=\"HF Distortion\"",
+    "ParameterId=B49BDE8D4DE8F5A1176B9DB7088F2785"
+  ],
+  "MaterialExpressionCollectionParameter_6": [
+    "Collection=\"/Script/Engine.MaterialParameterCollection'/Game/UltraDynamicSky/Materials/Material_Functions/UDS_VolumetricClouds_MPC.UDS_VolumetricClouds_MPC'\"",
+    "ParameterName=\"Lerp to Simplified\"",
+    "ParameterId=784B52FA423C0EE1C050A9ADCDD58405"
+  ],
+  "MaterialExpressionCollectionParameter_7": [
+    "Collection=\"/Script/Engine.MaterialParameterCollection'/Game/UltraDynamicSky/Materials/Material_Functions/UDS_VolumetricClouds_MPC.UDS_VolumetricClouds_MPC'\"",
+    "ParameterName=\"3D Erosion Power\"",
+    "ParameterId=85D4DB2A44598457C0AF7DAED090FC9A"
+  ],
+  "MaterialExpressionCollectionParameter_8": [
+    "Collection=\"/Script/Engine.MaterialParameterCollection'/Game/UltraDynamicSky/Materials/Material_Functions/UDS_VolumetricClouds_MPC.UDS_VolumetricClouds_MPC'\"",
+    "ParameterName=\"3D Erosion\"",
+    "ParameterId=1EBCEBFE40BD12657DC76FBEEC174988"
+  ],
+  "MaterialExpressionCollectionParameter_9": [
+    "Collection=\"/Script/Engine.MaterialParameterCollection'/Game/UltraDynamicSky/Materials/Material_Functions/UDS_VolumetricClouds_MPC.UDS_VolumetricClouds_MPC'\"",
+    "ParameterName=\"Minimum Erosion\"",
+    "ParameterId=AF3CEBA348AD9D802563F8B8C3BEEF3B"
+  ],
+  "MaterialExpressionComment_0": [
+    "SizeX=1468",
+    "SizeY=432",
+    "Text=\"Find Main Sample Position\""
+  ],
+  "MaterialExpressionComment_1": [
+    "SizeX=984",
+    "SizeY=244",
+    "Text=\"Altitude in Layer\""
+  ],
+  "MaterialExpressionComment_10": [
+    "SizeX=884",
+    "SizeY=584",
+    "Text=\"Scale Extinction\""
+  ],
+  "MaterialExpressionComment_11": [
+    "SizeX=1476",
+    "SizeY=516",
+    "Text=\"Add High Frequency to Base Cloud Shape\""
+  ],
+  "MaterialExpressionComment_2": [
+    "SizeX=896",
+    "SizeY=304",
+    "Text=\"Conservative Density Input\""
+  ],
+  "MaterialExpressionComment_3": [
+    "SizeX=775",
+    "SizeY=342",
+    "Text=\"Main 3D Noise Sample\""
+  ],
+  "MaterialExpressionComment_4": [
+    "SizeX=525",
+    "SizeY=230",
+    "Text=\"3D Noise Texture\""
+  ],
+  "MaterialExpressionComment_5": [
+    "SizeX=1968",
+    "SizeY=996",
+    "Text=\"High Frequency 3D Noise Texture\""
+  ],
+  "MaterialExpressionComment_6": [
+    "SizeX=2048",
+    "SizeY=600",
+    "Text=\"Base Cloud Shape - Apply 3D Erosion\""
+  ],
+  "MaterialExpressionComment_8": [
+    "SizeX=864",
+    "SizeY=312",
+    "Text=\"Allow High Frequency Input\""
+  ],
+  "MaterialExpressionComment_9": [
+    "SizeX=1576",
+    "SizeY=304",
+    "Text=\"Cloud Profile LUT texture\""
+  ],
+  "MaterialExpressionComponentMask_0": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionCollectionParameter'Volumetric_Clouds_Extinction:MaterialExpressionCollectionParameter_1'\")",
+    "R=True",
+    "G=True",
+    "B=True"
+  ],
+  "MaterialExpressionComponentMask_1": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteUsage_0'\")",
+    "A=True"
+  ],
+  "MaterialExpressionComponentMask_11": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteUsage_12'\")",
+    "R=True"
+  ],
+  "MaterialExpressionComponentMask_13": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteUsage_31'\")",
+    "B=True"
+  ],
+  "MaterialExpressionComponentMask_16": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteUsage_36'\")",
+    "G=True"
+  ],
+  "MaterialExpressionComponentMask_17": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteUsage_40'\")",
+    "B=True"
+  ],
+  "MaterialExpressionComponentMask_18": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteUsage_41'\")",
+    "B=True"
+  ],
+  "MaterialExpressionComponentMask_19": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteUsage_42'\")",
+    "G=True"
+  ],
+  "MaterialExpressionComponentMask_2": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionViewProperty'Volumetric_Clouds_Extinction:MaterialExpressionViewProperty_0'\")",
+    "G=True"
+  ],
+  "MaterialExpressionComponentMask_5": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionCollectionParameter'Volumetric_Clouds_Extinction:MaterialExpressionCollectionParameter_19'\")",
+    "R=True",
+    "G=True",
+    "B=True"
+  ],
+  "MaterialExpressionComponentMask_6": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteUsage_14'\")",
+    "R=True"
+  ],
+  "MaterialExpressionConstant_1": [
+    "R=0.500000"
+  ],
+  "MaterialExpressionCustom_0": [
+    "Code=\"float Result = 0.5;\\r\\nfloat Strength = 1;\\r\\n\\r\\nwhile (Octaves > 0.3) {\\r\\n\\r\\nResult += (Tex.SampleLevel(TexSampler,frac(UVW),0, 0).x - 0.55) * Strength * saturate(Octaves * 4);\\r\\n\\r\\nStrength *= 0.6;\\r\\n\\r\\nUVW *= 2;\\r\\n\\r\\nOctaves -= 1;\\r\\n}\\r\\n\\r\\nreturn Result;\"",
+    "OutputType=CMOT_Float1",
+    "Description=\"Sample HF Noise\"",
+    "Inputs(0)=(InputName=\"Tex\",Input=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteUsage_13'\"))",
+    "Inputs(1)=(InputName=\"UVW\",Input=(Expression=\"/Script/Engine.MaterialExpressionAdd'Volumetric_Clouds_Extinction:MaterialExpressionAdd_0'\"))",
+    "Inputs(2)=(InputName=\"Octaves\",Input=(Expression=\"/Script/Engine.MaterialExpressionMin'Volumetric_Clouds_Extinction:MaterialExpressionMin_0'\"))"
+  ],
+  "MaterialExpressionDistance_1": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionCameraPositionWS'Volumetric_Clouds_Extinction:MaterialExpressionCameraPositionWS_1'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionWorldPosition'Volumetric_Clouds_Extinction:MaterialExpressionWorldPosition_1'\")"
+  ],
+  "MaterialExpressionDivide_0": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionAdd'Volumetric_Clouds_Extinction:MaterialExpressionAdd_7'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionComponentMask'Volumetric_Clouds_Extinction:MaterialExpressionComponentMask_0'\")"
+  ],
+  "MaterialExpressionDivide_1": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionComponentMask'Volumetric_Clouds_Extinction:MaterialExpressionComponentMask_17'\")",
+    "ConstB=3.000000"
+  ],
+  "MaterialExpressionDivide_4": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionCollectionParameter'Volumetric_Clouds_Extinction:MaterialExpressionCollectionParameter_3'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionDistance'Volumetric_Clouds_Extinction:MaterialExpressionDistance_1'\")",
+    "ConstA=10.000000"
+  ],
+  "MaterialExpressionDivide_5": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionDivide'Volumetric_Clouds_Extinction:MaterialExpressionDivide_4'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionComponentMask'Volumetric_Clouds_Extinction:MaterialExpressionComponentMask_2'\")"
+  ],
+  "MaterialExpressionFunctionInput_0": [
+    "InputName=\"Sample Position\""
+  ],
+  "MaterialExpressionFunctionInput_2": [
+    "Preview=(Expression=\"/Script/Engine.MaterialExpressionVolumetricAdvancedMaterialInput'Volumetric_Clouds_Extinction:MaterialExpressionVolumetricAdvancedMaterialInput_0'\",OutputIndex=1)",
+    "InputName=\"Conservative Density\"",
+    "InputType=FunctionInput_Vector4",
+    "bUsePreviewValueAsDefault=True"
+  ],
+  "MaterialExpressionFunctionInput_3": [
+    "Preview=(Expression=\"/Script/Engine.MaterialExpressionStaticBool'Volumetric_Clouds_Extinction:MaterialExpressionStaticBool_0'\")",
+    "InputName=\"Allow High Frequency Layer\"",
+    "InputType=FunctionInput_StaticBool",
+    "bUsePreviewValueAsDefault=True"
+  ],
+  "MaterialExpressionFunctionOutput_0": [
+    "OutputName=\"Extinction\"",
+    "A=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Volumetric_Clouds_Extinction:MaterialExpressionMultiply_31'\")",
+    "bLastPreviewed=True"
+  ],
+  "MaterialExpressionFunctionOutput_1": [
+    "OutputName=\"Split Altitude\"",
+    "A=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteDeclaration_12'\")"
+  ],
+  "MaterialExpressionLinearInterpolate_3": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionComponentMask'Volumetric_Clouds_Extinction:MaterialExpressionComponentMask_11'\")",
+    "Alpha=(Expression=\"/Script/Engine.MaterialExpressionCollectionParameter'Volumetric_Clouds_Extinction:MaterialExpressionCollectionParameter_6'\")",
+    "ConstB=0.500000"
+  ],
+  "MaterialExpressionMax_0": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionComponentMask'Volumetric_Clouds_Extinction:MaterialExpressionComponentMask_18'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionCollectionParameter'Volumetric_Clouds_Extinction:MaterialExpressionCollectionParameter_9'\")"
+  ],
+  "MaterialExpressionMin_0": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionDivide'Volumetric_Clouds_Extinction:MaterialExpressionDivide_5'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionCollectionParameter'Volumetric_Clouds_Extinction:MaterialExpressionCollectionParameter_4'\")",
+    "ConstB=3.000000"
+  ],
+  "MaterialExpressionMultiply_1": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionCollectionParameter'Volumetric_Clouds_Extinction:MaterialExpressionCollectionParameter_8'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionMax'Volumetric_Clouds_Extinction:MaterialExpressionMax_0'\")"
+  ],
+  "MaterialExpressionMultiply_15": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteUsage_4'\")",
+    "ConstB=3.500000"
+  ],
+  "MaterialExpressionMultiply_20": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteUsage_10'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionCollectionParameter'Volumetric_Clouds_Extinction:MaterialExpressionCollectionParameter_5'\")"
+  ],
+  "MaterialExpressionMultiply_27": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionPower'Volumetric_Clouds_Extinction:MaterialExpressionPower_0'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Volumetric_Clouds_Extinction:MaterialExpressionMultiply_1'\")"
+  ],
+  "MaterialExpressionMultiply_28": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionCollectionParameter'Volumetric_Clouds_Extinction:MaterialExpressionCollectionParameter_10'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionComponentMask'Volumetric_Clouds_Extinction:MaterialExpressionComponentMask_13'\")"
+  ],
+  "MaterialExpressionMultiply_29": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionSubtract'Volumetric_Clouds_Extinction:MaterialExpressionSubtract_6'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Volumetric_Clouds_Extinction:MaterialExpressionMultiply_28'\")"
+  ],
+  "MaterialExpressionMultiply_31": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionStaticSwitch'Volumetric_Clouds_Extinction:MaterialExpressionStaticSwitch_0'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Volumetric_Clouds_Extinction:MaterialExpressionMultiply_34'\")"
+  ],
+  "MaterialExpressionMultiply_34": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionComponentMask'Volumetric_Clouds_Extinction:MaterialExpressionComponentMask_1'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionPower'Volumetric_Clouds_Extinction:MaterialExpressionPower_2'\")"
+  ],
+  "MaterialExpressionNamedRerouteDeclaration_0": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionFunctionInput'Volumetric_Clouds_Extinction:MaterialExpressionFunctionInput_2'\")",
+    "Name=\"Conservative Density\"",
+    "NodeColor=(R=0.000000,G=0.273437,B=1.000000,A=1.000000)",
+    "VariableGuid=20B419C84748B898F2CBF181BEE94377"
+  ],
+  "MaterialExpressionNamedRerouteDeclaration_1": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionDivide'Volumetric_Clouds_Extinction:MaterialExpressionDivide_0'\")",
+    "Name=\"Base 3D Noise Sample Position\"",
+    "NodeColor=(R=0.125000,G=1.000000,B=0.000000,A=1.000000)",
+    "VariableGuid=24CEDDCD4A4B55968FCEB6919995549F"
+  ],
+  "MaterialExpressionNamedRerouteDeclaration_10": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionSubtract'Volumetric_Clouds_Extinction:MaterialExpressionSubtract_3'\")",
+    "Name=\"Base Cloud Shape\"",
+    "NodeColor=(R=0.218750,G=0.000000,B=1.000000,A=1.000000)",
+    "VariableGuid=20D892164315B21C147E288DE8A83356"
+  ],
+  "MaterialExpressionNamedRerouteDeclaration_12": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionComponentMask'Volumetric_Clouds_Extinction:MaterialExpressionComponentMask_16'\")",
+    "Name=\"Floor Variation Level\"",
+    "NodeColor=(R=1.000000,G=0.773438,B=0.000000,A=1.000000)",
+    "VariableGuid=F2CCFAD046F92F2F1295B0904BF5FBF8"
+  ],
+  "MaterialExpressionNamedRerouteDeclaration_13": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionTextureSampleParameter2D'Volumetric_Clouds_Extinction:MaterialExpressionTextureSampleParameter2D_3'\",Mask=1,MaskR=1,MaskG=1,MaskB=1)",
+    "Name=\"Profile Texture\"",
+    "NodeColor=(R=0.101562,G=0.000000,B=1.000000,A=1.000000)",
+    "VariableGuid=83A043FF458A5B11CD897ABFD0FF7D8A"
+  ],
+  "MaterialExpressionNamedRerouteDeclaration_3": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionTextureSample'Volumetric_Clouds_Extinction:MaterialExpressionTextureSample_0'\",Mask=1,MaskR=1,MaskG=1,MaskB=1)",
+    "Name=\"Main Sample RGB\"",
+    "NodeColor=(R=0.000000,G=0.250000,B=1.000000,A=1.000000)",
+    "VariableGuid=9932C2C843585A17CD774D84FB80E7CE"
+  ],
+  "MaterialExpressionNamedRerouteDeclaration_4": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionCustom'Volumetric_Clouds_Extinction:MaterialExpressionCustom_0'\")",
+    "Name=\"High Frequency Sample R\"",
+    "NodeColor=(R=0.710937,G=1.000000,B=0.000000,A=1.000000)",
+    "VariableGuid=DD35486343B8C3217B24E1930CC329A3"
+  ],
+  "MaterialExpressionNamedRerouteDeclaration_5": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionTextureObjectParameter'Volumetric_Clouds_Extinction:MaterialExpressionTextureObjectParameter_3'\")",
+    "Name=\"Main Pass 3D Texture\"",
+    "NodeColor=(R=1.000000,G=0.000000,B=0.492187,A=1.000000)",
+    "VariableGuid=6C5C24E6437944D392342E86E2719358"
+  ],
+  "MaterialExpressionNamedRerouteDeclaration_7": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionFunctionInput'Volumetric_Clouds_Extinction:MaterialExpressionFunctionInput_3'\")",
+    "Name=\"Allow HF Noise Layer\"",
+    "NodeColor=(R=0.000000,G=1.000000,B=0.320313,A=1.000000)",
+    "VariableGuid=1BB31E494F0A0317BEBA57B54E47D35F"
+  ],
+  "MaterialExpressionNamedRerouteUsage_0": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteDeclaration_0'\"",
+    "DeclarationGuid=20B419C84748B898F2CBF181BEE94377"
+  ],
+  "MaterialExpressionNamedRerouteUsage_10": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteDeclaration_3'\"",
+    "DeclarationGuid=9932C2C843585A17CD774D84FB80E7CE"
+  ],
+  "MaterialExpressionNamedRerouteUsage_12": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteDeclaration_3'\"",
+    "DeclarationGuid=9932C2C843585A17CD774D84FB80E7CE"
+  ],
+  "MaterialExpressionNamedRerouteUsage_13": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteDeclaration_5'\"",
+    "DeclarationGuid=6C5C24E6437944D392342E86E2719358"
+  ],
+  "MaterialExpressionNamedRerouteUsage_14": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteDeclaration_0'\"",
+    "DeclarationGuid=20B419C84748B898F2CBF181BEE94377"
+  ],
+  "MaterialExpressionNamedRerouteUsage_15": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteDeclaration_5'\"",
+    "DeclarationGuid=6C5C24E6437944D392342E86E2719358"
+  ],
+  "MaterialExpressionNamedRerouteUsage_18": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteDeclaration_7'\"",
+    "DeclarationGuid=1BB31E494F0A0317BEBA57B54E47D35F"
+  ],
+  "MaterialExpressionNamedRerouteUsage_23": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteDeclaration_4'\"",
+    "DeclarationGuid=DD35486343B8C3217B24E1930CC329A3"
+  ],
+  "MaterialExpressionNamedRerouteUsage_27": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteDeclaration_10'\"",
+    "DeclarationGuid=20D892164315B21C147E288DE8A83356"
+  ],
+  "MaterialExpressionNamedRerouteUsage_31": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteDeclaration_3'\"",
+    "DeclarationGuid=9932C2C843585A17CD774D84FB80E7CE"
+  ],
+  "MaterialExpressionNamedRerouteUsage_36": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteDeclaration_0'\"",
+    "DeclarationGuid=20B419C84748B898F2CBF181BEE94377"
+  ],
+  "MaterialExpressionNamedRerouteUsage_37": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteDeclaration_12'\"",
+    "DeclarationGuid=F2CCFAD046F92F2F1295B0904BF5FBF8"
+  ],
+  "MaterialExpressionNamedRerouteUsage_4": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteDeclaration_1'\"",
+    "DeclarationGuid=24CEDDCD4A4B55968FCEB6919995549F"
+  ],
+  "MaterialExpressionNamedRerouteUsage_40": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteDeclaration_0'\"",
+    "DeclarationGuid=20B419C84748B898F2CBF181BEE94377"
+  ],
+  "MaterialExpressionNamedRerouteUsage_41": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteDeclaration_13'\"",
+    "DeclarationGuid=83A043FF458A5B11CD897ABFD0FF7D8A"
+  ],
+  "MaterialExpressionNamedRerouteUsage_42": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteDeclaration_13'\"",
+    "DeclarationGuid=83A043FF458A5B11CD897ABFD0FF7D8A"
+  ],
+  "MaterialExpressionNamedRerouteUsage_43": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteDeclaration_10'\"",
+    "DeclarationGuid=20D892164315B21C147E288DE8A83356"
+  ],
+  "MaterialExpressionNamedRerouteUsage_6": [
+    "Declaration=\"/Script/Engine.MaterialExpressionNamedRerouteDeclaration'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteDeclaration_1'\"",
+    "DeclarationGuid=24CEDDCD4A4B55968FCEB6919995549F"
+  ],
+  "MaterialExpressionOneMinus_1": [
+    "Input=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteUsage_37'\")"
+  ],
+  "MaterialExpressionPower_0": [
+    "Base=(Expression=\"/Script/Engine.MaterialExpressionStaticSwitchParameter'Volumetric_Clouds_Extinction:MaterialExpressionStaticSwitchParameter_4'\")",
+    "Exponent=(Expression=\"/Script/Engine.MaterialExpressionCollectionParameter'Volumetric_Clouds_Extinction:MaterialExpressionCollectionParameter_7'\")"
+  ],
+  "MaterialExpressionPower_2": [
+    "Base=(Expression=\"/Script/Engine.MaterialExpressionComponentMask'Volumetric_Clouds_Extinction:MaterialExpressionComponentMask_19'\")",
+    "ConstExponent=3.000000"
+  ],
+  "MaterialExpressionStaticBool_0": [
+    "Value=True"
+  ],
+  "MaterialExpressionStaticSwitch_0": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionStaticSwitchParameter'Volumetric_Clouds_Extinction:MaterialExpressionStaticSwitchParameter_3'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteUsage_27'\")",
+    "Value=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteUsage_18'\")"
+  ],
+  "MaterialExpressionStaticSwitchParameter_3": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteUsage_43'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionAdd'Volumetric_Clouds_Extinction:MaterialExpressionAdd_6'\")",
+    "ParameterName=\"Simplified Extinction\""
+  ],
+  "MaterialExpressionStaticSwitchParameter_4": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionConstant'Volumetric_Clouds_Extinction:MaterialExpressionConstant_1'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionLinearInterpolate'Volumetric_Clouds_Extinction:MaterialExpressionLinearInterpolate_3'\")",
+    "ParameterName=\"Simplified Extinction\""
+  ],
+  "MaterialExpressionSubtract_3": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionComponentMask'Volumetric_Clouds_Extinction:MaterialExpressionComponentMask_6'\")",
+    "B=(Expression=\"/Script/Engine.MaterialExpressionMultiply'Volumetric_Clouds_Extinction:MaterialExpressionMultiply_27'\")"
+  ],
+  "MaterialExpressionSubtract_6": [
+    "A=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteUsage_23'\")",
+    "ConstB=0.550000"
+  ],
+  "MaterialExpressionTextureObjectParameter_3": [
+    "ParameterName=\"3D_Texture\"",
+    "Texture=\"/Script/Engine.VolumeTexture'/Game/UltraDynamicSky/Textures/3D_Clouds/3D_Cells_32.3D_Cells_32'\"",
+    "SamplerType=SAMPLERTYPE_LinearColor"
+  ],
+  "MaterialExpressionTextureSample_0": [
+    "Coordinates=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteUsage_6'\")",
+    "TextureObject=(Expression=\"/Script/Engine.MaterialExpressionNamedRerouteUsage'Volumetric_Clouds_Extinction:MaterialExpressionNamedRerouteUsage_15'\")",
+    "MipValueMode=TMVM_MipLevel",
+    "SamplerSource=SSM_Wrap_WorldGroupSettings",
+    "AutomaticViewMipBias=False",
+    "Texture=\"/Script/Engine.VolumeTexture'/Game/UltraDynamicSky/Textures/3D_Clouds/3D_Cells_32.3D_Cells_32'\"",
+    "SamplerType=SAMPLERTYPE_LinearColor"
+  ],
+  "MaterialExpressionTextureSampleParameter2D_3": [
+    "ParameterName=\"Cloud_Profile\"",
+    "Coordinates=(Expression=\"/Script/Engine.MaterialExpressionAppendVector'Volumetric_Clouds_Extinction:MaterialExpressionAppendVector_2'\")",
+    "SamplerSource=SSM_Clamp_WorldGroupSettings",
+    "Texture=\"/Script/Engine.Texture2D'/Game/UltraDynamicSky/Textures/Volumetric_Clouds/Cloud_Profile.Cloud_Profile'\"",
+    "SamplerType=SAMPLERTYPE_LinearColor"
+  ],
+  "MaterialExpressionViewProperty_0": [],
+  "MaterialExpressionVolumetricAdvancedMaterialInput_0": [],
+  "MaterialExpressionWorldPosition_1": []
+}

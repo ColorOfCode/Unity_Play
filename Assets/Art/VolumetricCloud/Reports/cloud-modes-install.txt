@@ -1,0 +1,4 @@
+2D Dynamic Clouds + shared Cloud Movement
+Scene=Assets/Art/VolumetricCloud/Scene VolumetricCloud.unity
+Preserved existing camera, sun, volume density, lighting and quality settings.
+Initial shared movement matches supplied UE settings: speed=0, direction=180, phase=0, formation=0.7.
