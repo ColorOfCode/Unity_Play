@@ -8,6 +8,8 @@ namespace ObscuredByClouds.Gameplay
     {
         [InspectorName("允许遮挡渐变"), Tooltip("场景摆放和 Terrain 绘制共用此开关；取消勾选或停用本组件均不参与。")]
         public bool allowFade = true;
+        [InspectorName("启动时预热遮挡渐变"), Tooltip("仅在允许遮挡渐变时生效。提前准备材质、网格检测和渲染状态；Terrain 树同时预备可复用的替代模型。会增加少量启动开销，以减少首次遮挡时的卡顿。")]
+        public bool prewarmOcclusion;
         [InspectorName("指定渲染器（留空包含全部 LOD）"), Tooltip("留空处理本物体下的 MeshRenderer；有独立配置组件的子模型由子模型自己管理。")]
         public Renderer[] renderers = new Renderer[0];
         [Serializable]
@@ -49,7 +51,7 @@ namespace ObscuredByClouds.Gameplay
         {
             unchecked
             {
-                int signature=(enabled?17:31)*397+(allowFade?1:0);
+                int signature=((enabled?17:31)*397+(allowFade?1:0))*397+(prewarmOcclusion?1:0);
                 if(renderers!=null)foreach(var renderer in renderers)signature=signature*397+(renderer?renderer.GetInstanceID():0);
                 if(materialBindings!=null)foreach(var binding in materialBindings)if(binding!=null)
                 {

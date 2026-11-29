@@ -1308,6 +1308,7 @@ MonoBehaviour:
   NightAmbientBrightness: 0.15
   ControlFog: 1
   DayFogColor: {r: 0.49995545, g: 0.83981943, b: 0.9905658, a: 1}
+  GlobalFogStrength: 1
   GlobalAmbientLightStrength: 0.7
   AmbientLightByTimeline:
     serializedVersion: 2
@@ -1523,6 +1524,11 @@ MonoBehaviour:
     m_RotationOrder: 4
   UpdateEnvironment: 1
   EnvironmentUpdateInterval: 2
+  fogBaselineInitialized: 1
+  baselineFogEnabled: 1
+  baselineFogDensity: 0.001
+  baselineFogStart: 58
+  baselineFogEnd: 250
 --- !u!4 &219556036472003456
 Transform:
   m_ObjectHideFlags: 0

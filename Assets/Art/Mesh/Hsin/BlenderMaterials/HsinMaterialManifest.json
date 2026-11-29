@@ -1,0 +1,10234 @@
+{
+ "materials": [
+  {
+   "name": "Hsin.Clothes_Line",
+   "shader": "Hsin/Blender/Body Line",
+   "params": [
+    {
+     "property": "_OutlineColor",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ]
+    }
+   ],
+   "textures": [],
+   "uvnames": [],
+   "line": true,
+   "mode": "line",
+   "defaultUV": 0
+  },
+  {
+   "name": "Hsin.Xin.Bangs",
+   "shader": "Hsin/Blender/Shared Hair 01",
+   "hash": "ee37311f6a1b",
+   "params": [
+    {
+     "property": "_P0",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.006/Hue"
+    },
+    {
+     "property": "_P1",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.006/Saturation"
+    },
+    {
+     "property": "_P2",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.006/Value"
+    },
+    {
+     "property": "_P3",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.006/Factor"
+    },
+    {
+     "property": "_P4",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Hue"
+    },
+    {
+     "property": "_P5",
+     "value": [
+      1.25,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Saturation"
+    },
+    {
+     "property": "_P6",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Value"
+    },
+    {
+     "property": "_P7",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Factor"
+    },
+    {
+     "property": "_P8",
+     "value": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+     ],
+     "label": "漫射 BSDF.004/Color"
+    },
+    {
+     "property": "_P9",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "漫射 BSDF.004/Roughness"
+    },
+    {
+     "property": "_P10",
+     "value": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P11",
+     "value": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P12",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Invert Color/Factor"
+    },
+    {
+     "property": "_P13",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine Color/Blue"
+    },
+    {
+     "property": "_P14",
+     "value": [
+      0.75,
+      0,
+      0,
+      0
+     ],
+     "label": "Group/Strength"
+    },
+    {
+     "property": "_P15",
+     "value": [
+      0.2181817591190338,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P16",
+     "value": [
+      0.33409079909324646,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P17",
+     "value": [
+      0.3454543948173523,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P18",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P19",
+     "value": [
+      0.4999997615814209,
+      0.4999997615814209,
+      0.4999997615814209,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P20",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P21",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value/Hue"
+    },
+    {
+     "property": "_P22",
+     "value": [
+      1.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value/Saturation"
+    },
+    {
+     "property": "_P23",
+     "value": [
+      1.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value/Value"
+    },
+    {
+     "property": "_P24",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value/Factor"
+    },
+    {
+     "property": "_P25",
+     "value": [
+      3.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Brightness/Contrast/Brightness"
+    },
+    {
+     "property": "_P26",
+     "value": [
+      1.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Brightness/Contrast/Contrast"
+    },
+    {
+     "property": "_P27",
+     "value": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P28",
+     "value": [
+      0.009999999776482582,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P29",
+     "value": [
+      0.9900000095367432,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P30",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P31",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P32",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Specular BSDF/Base Color"
+    },
+    {
+     "property": "_P33",
+     "value": [
+      0.25,
+      0.25,
+      0.25,
+      1.0
+     ],
+     "label": "Specular BSDF/Specular"
+    },
+    {
+     "property": "_P34",
+     "value": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P35",
+     "value": [
+      0.009999999776482582,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P36",
+     "value": [
+      0.9900000095367432,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P37",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P38",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P39",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Specular BSDF/Emissive Color"
+    },
+    {
+     "property": "_P40",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Specular BSDF/Transparency"
+    },
+    {
+     "property": "_P41",
+     "value": [
+      0.05000000074505806,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P42",
+     "value": [
+      0.550000011920929,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P43",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P44",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P45",
+     "value": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    },
+    {
+     "property": "_P46",
+     "value": [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P47",
+     "value": [
+      0.009999999776482582,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P48",
+     "value": [
+      0.9900000095367432,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P49",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P50",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P51",
+     "value": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    },
+    {
+     "property": "_P52",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine Color/Blue"
+    },
+    {
+     "property": "_P53",
+     "value": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    },
+    {
+     "property": "_P54",
+     "value": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P55",
+     "value": [
+      0.009999999776482582,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P56",
+     "value": [
+      0.9900000095367432,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P57",
+     "value": [
+      0.3499999940395355,
+      0.3499999940395355,
+      0.3499999940395355,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P58",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    }
+   ],
+   "textures": [
+    {
+     "property": "_Tex0",
+     "image": {
+      "name": "T_R2T1XinMd10011Bangs_D.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Bangs_D.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Bangs_D.png",
+      "colorspace": "sRGB",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Linear",
+     "label": "图像纹理.008",
+     "asset": "Assets/Art/Mesh/Hsin/textures/T_R2T1XinMd10011Bangs_D.png"
+    },
+    {
+     "property": "_Tex1",
+     "image": {
+      "name": "T_R2T1XinMd10011Bangs_HN.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Bangs_HN.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Bangs_HN.png",
+      "colorspace": "Non-Color",
+      "size": [
+       256,
+       256
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.005",
+     "asset": "Assets/Art/Mesh/Hsin/BlenderMaterials/Textures/T_R2T1XinMd10011Bangs_HN_Linear.png"
+    },
+    {
+     "property": "_Tex2",
+     "image": {
+      "name": "T_R2T1XinMd10011Bangs_HM.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Bangs_HM.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Bangs_HM.png",
+      "colorspace": "Non-Color",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.009",
+     "asset": "Assets/Art/Mesh/Hsin/BlenderMaterials/Textures/T_R2T1XinMd10011Bangs_HM_Linear.png"
+    },
+    {
+     "property": "_Tex3",
+     "image": {
+      "name": "T_R2T1XinMd10011Bangs_FTM.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Bangs_FTM.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Bangs_FTM.png",
+      "colorspace": "Non-Color",
+      "size": [
+       512,
+       512
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.006",
+     "asset": "Assets/Art/Mesh/Hsin/BlenderMaterials/Textures/T_R2T1XinMd10011Bangs_FTM_Linear.png"
+    }
+   ],
+   "uvnames": [],
+   "approx": [],
+   "blend": "BLENDED",
+   "cull": false,
+   "mode": "transparent",
+   "defaultUV": 0
+  },
+  {
+   "name": "Hsin.Xin.Cloth",
+   "shader": "Hsin/Blender/Shared Cloth 02",
+   "hash": "0ab327dd5cba",
+   "params": [
+    {
+     "property": "_P0",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Hue"
+    },
+    {
+     "property": "_P1",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Saturation"
+    },
+    {
+     "property": "_P2",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Value"
+    },
+    {
+     "property": "_P3",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Factor"
+    },
+    {
+     "property": "_P4",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Hue"
+    },
+    {
+     "property": "_P5",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Saturation"
+    },
+    {
+     "property": "_P6",
+     "value": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Value"
+    },
+    {
+     "property": "_P7",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Factor"
+    },
+    {
+     "property": "_P8",
+     "value": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+     ],
+     "label": "Diffuse BSDF/Color"
+    },
+    {
+     "property": "_P9",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Diffuse BSDF/Roughness"
+    },
+    {
+     "property": "_P10",
+     "value": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P11",
+     "value": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P12",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Invert Color/Factor"
+    },
+    {
+     "property": "_P13",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine Color/Blue"
+    },
+    {
+     "property": "_P14",
+     "value": [
+      0.75,
+      0,
+      0,
+      0
+     ],
+     "label": "Group/Strength"
+    },
+    {
+     "property": "_P15",
+     "value": [
+      0.2181817591190338,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P16",
+     "value": [
+      0.33409079909324646,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P17",
+     "value": [
+      0.3454543948173523,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P18",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P19",
+     "value": [
+      0.4999997615814209,
+      0.4999997615814209,
+      0.4999997615814209,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P20",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P21",
+     "value": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "label": "Texture alpha channel"
+    },
+    {
+     "property": "_P22",
+     "value": [
+      0.009999999776482582,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P23",
+     "value": [
+      0.9900000095367432,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P24",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P25",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P26",
+     "value": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+     ],
+     "label": "Diffuse BSDF.001/Color"
+    },
+    {
+     "property": "_P27",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Diffuse BSDF.001/Roughness"
+    },
+    {
+     "property": "_P28",
+     "value": [
+      0.2181817591190338,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P29",
+     "value": [
+      0.3454543948173523,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P30",
+     "value": [
+      0.5,
+      0.5,
+      0.5,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P31",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P32",
+     "value": [
+      0.5,
+      0.5,
+      0.5,
+      0
+     ],
+     "label": "Vector Math/Vector"
+    },
+    {
+     "property": "_P33",
+     "value": [
+      0.5,
+      0.5,
+      0.5,
+      0
+     ],
+     "label": "Vector Math/Vector"
+    },
+    {
+     "property": "_P34",
+     "value": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P35",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P36",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P37",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P38",
+     "value": [
+      0.4000000059604645,
+      0.4000000059604645,
+      0.4000000059604645,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P39",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Hight_Light/Base Color"
+    },
+    {
+     "property": "_P40",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Hue"
+    },
+    {
+     "property": "_P41",
+     "value": [
+      1.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Saturation"
+    },
+    {
+     "property": "_P42",
+     "value": [
+      1.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Value"
+    },
+    {
+     "property": "_P43",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Factor"
+    },
+    {
+     "property": "_P44",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Brightness/Contrast.001/Brightness"
+    },
+    {
+     "property": "_P45",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Brightness/Contrast.001/Contrast"
+    },
+    {
+     "property": "_P46",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Specular BSDF/Base Color"
+    },
+    {
+     "property": "_P47",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Specular BSDF/Specular"
+    },
+    {
+     "property": "_P48",
+     "value": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "label": "Texture alpha channel"
+    },
+    {
+     "property": "_P49",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Specular BSDF/Emissive Color"
+    },
+    {
+     "property": "_P50",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Specular BSDF/Transparency"
+    },
+    {
+     "property": "_P51",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hight_Light/X"
+    },
+    {
+     "property": "_P52",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hight_Light/Y"
+    },
+    {
+     "property": "_P53",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hight_Light/Z"
+    },
+    {
+     "property": "_P54",
+     "value": [
+      0.05000000074505806,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P55",
+     "value": [
+      0.949999988079071,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P56",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P57",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P58",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P59",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P60",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P61",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P62",
+     "value": [
+      0.10000000149011612,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    },
+    {
+     "property": "_P63",
+     "value": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "label": "Texture alpha channel"
+    },
+    {
+     "property": "_P64",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P65",
+     "value": [
+      0.9898989796638489,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P66",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P67",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P68",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine Color/Blue"
+    },
+    {
+     "property": "_P69",
+     "value": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    }
+   ],
+   "textures": [
+    {
+     "property": "_Tex0",
+     "image": {
+      "name": "T_R2T1XinMd10011Cloth_D.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Cloth_D.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Cloth_D.png",
+      "colorspace": "sRGB",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.015",
+     "asset": "Assets/Art/Mesh/Hsin/textures/T_R2T1XinMd10011Cloth_D.png"
+    },
+    {
+     "property": "_Tex1",
+     "image": {
+      "name": "T_R2T1XinMd10011Cloth_N.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Cloth_N.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Cloth_N.png",
+      "colorspace": "Non-Color",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.014",
+     "asset": "Assets/Art/Mesh/Hsin/BlenderMaterials/Textures/T_R2T1XinMd10011Cloth_N_Linear.png"
+    },
+    {
+     "property": "_Tex2",
+     "image": {
+      "name": "T_MC_premake13_D.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_MC_premake13_D.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_MC_premake13_D.png",
+      "colorspace": "sRGB",
+      "size": [
+       512,
+       512
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Linear",
+     "label": "Image Texture.001",
+     "asset": "Assets/Art/Mesh/Hsin/textures/T_MC_premake13_D.png"
+    },
+    {
+     "property": "_Tex3",
+     "image": {
+      "name": "T_R2T1XinMd10011Cloth_FTM.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Cloth_FTM.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Cloth_FTM.png",
+      "colorspace": "Non-Color",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.016",
+     "asset": "Assets/Art/Mesh/Hsin/BlenderMaterials/Textures/T_R2T1XinMd10011Cloth_FTM_Linear.png"
+    }
+   ],
+   "uvnames": [],
+   "approx": [],
+   "blend": "DITHERED",
+   "cull": false,
+   "mode": "cutout",
+   "defaultUV": 0
+  },
+  {
+   "name": "Hsin.Xin.Down",
+   "shader": "Hsin/Blender/Shared Cloth 03",
+   "hash": "22742ddf956f",
+   "params": [
+    {
+     "property": "_P0",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Hue"
+    },
+    {
+     "property": "_P1",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Saturation"
+    },
+    {
+     "property": "_P2",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Value"
+    },
+    {
+     "property": "_P3",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Factor"
+    },
+    {
+     "property": "_P4",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Hue"
+    },
+    {
+     "property": "_P5",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Saturation"
+    },
+    {
+     "property": "_P6",
+     "value": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Value"
+    },
+    {
+     "property": "_P7",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Factor"
+    },
+    {
+     "property": "_P8",
+     "value": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+     ],
+     "label": "Diffuse BSDF/Color"
+    },
+    {
+     "property": "_P9",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Diffuse BSDF/Roughness"
+    },
+    {
+     "property": "_P10",
+     "value": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P11",
+     "value": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P12",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Invert Color/Factor"
+    },
+    {
+     "property": "_P13",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine Color/Blue"
+    },
+    {
+     "property": "_P14",
+     "value": [
+      0.75,
+      0,
+      0,
+      0
+     ],
+     "label": "Group/Strength"
+    },
+    {
+     "property": "_P15",
+     "value": [
+      0.2181817591190338,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P16",
+     "value": [
+      0.33409079909324646,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P17",
+     "value": [
+      0.3454543948173523,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P18",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P19",
+     "value": [
+      0.4999997615814209,
+      0.4999997615814209,
+      0.4999997615814209,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P20",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P21",
+     "value": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "label": "Texture alpha channel"
+    },
+    {
+     "property": "_P22",
+     "value": [
+      0.009999999776482582,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P23",
+     "value": [
+      0.9900000095367432,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P24",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P25",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P26",
+     "value": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+     ],
+     "label": "Diffuse BSDF.001/Color"
+    },
+    {
+     "property": "_P27",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Diffuse BSDF.001/Roughness"
+    },
+    {
+     "property": "_P28",
+     "value": [
+      0.2181817591190338,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P29",
+     "value": [
+      0.3454543948173523,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P30",
+     "value": [
+      0.5,
+      0.5,
+      0.5,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P31",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P32",
+     "value": [
+      0.5,
+      0.5,
+      0.5,
+      0
+     ],
+     "label": "Vector Math/Vector"
+    },
+    {
+     "property": "_P33",
+     "value": [
+      0.5,
+      0.5,
+      0.5,
+      0
+     ],
+     "label": "Vector Math/Vector"
+    },
+    {
+     "property": "_P34",
+     "value": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P35",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P36",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P37",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P38",
+     "value": [
+      0.4000000059604645,
+      0.4000000059604645,
+      0.4000000059604645,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P39",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Hight_Light/Base Color"
+    },
+    {
+     "property": "_P40",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Hue"
+    },
+    {
+     "property": "_P41",
+     "value": [
+      1.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Saturation"
+    },
+    {
+     "property": "_P42",
+     "value": [
+      1.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Value"
+    },
+    {
+     "property": "_P43",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Factor"
+    },
+    {
+     "property": "_P44",
+     "value": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ],
+     "label": "Brightness/Contrast.001/Brightness"
+    },
+    {
+     "property": "_P45",
+     "value": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ],
+     "label": "Brightness/Contrast.001/Contrast"
+    },
+    {
+     "property": "_P46",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Specular BSDF/Base Color"
+    },
+    {
+     "property": "_P47",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Specular BSDF/Specular"
+    },
+    {
+     "property": "_P48",
+     "value": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "label": "Texture alpha channel"
+    },
+    {
+     "property": "_P49",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Specular BSDF/Emissive Color"
+    },
+    {
+     "property": "_P50",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Specular BSDF/Transparency"
+    },
+    {
+     "property": "_P51",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hight_Light/X"
+    },
+    {
+     "property": "_P52",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hight_Light/Y"
+    },
+    {
+     "property": "_P53",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hight_Light/Z"
+    },
+    {
+     "property": "_P54",
+     "value": [
+      0.05000000074505806,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P55",
+     "value": [
+      0.949999988079071,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P56",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P57",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P58",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P59",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P60",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P61",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P62",
+     "value": [
+      0.10000000149011612,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    },
+    {
+     "property": "_P63",
+     "value": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "label": "Texture alpha channel"
+    },
+    {
+     "property": "_P64",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P65",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P66",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P67",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P68",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine Color/Blue"
+    },
+    {
+     "property": "_P69",
+     "value": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    },
+    {
+     "property": "_P70",
+     "value": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P71",
+     "value": [
+      0.10000000149011612,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P72",
+     "value": [
+      0.8999999761581421,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P73",
+     "value": [
+      0.5,
+      0.5,
+      0.5,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P74",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    }
+   ],
+   "textures": [
+    {
+     "property": "_Tex0",
+     "image": {
+      "name": "T_R2T1XinMd10011Down_D.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Down_D.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Down_D.png",
+      "colorspace": "sRGB",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.015",
+     "asset": "Assets/Art/Mesh/Hsin/textures/T_R2T1XinMd10011Down_D.png"
+    },
+    {
+     "property": "_Tex1",
+     "image": {
+      "name": "T_R2T1XinMd10011Down_N.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Down_N.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Down_N.png",
+      "colorspace": "Non-Color",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.014",
+     "asset": "Assets/Art/Mesh/Hsin/BlenderMaterials/Textures/T_R2T1XinMd10011Down_N_Linear.png"
+    },
+    {
+     "property": "_Tex2",
+     "image": {
+      "name": "T_MC_premake13_D.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_MC_premake13_D.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_MC_premake13_D.png",
+      "colorspace": "sRGB",
+      "size": [
+       512,
+       512
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Linear",
+     "label": "Image Texture.001",
+     "asset": "Assets/Art/Mesh/Hsin/textures/T_MC_premake13_D.png"
+    },
+    {
+     "property": "_Tex3",
+     "image": {
+      "name": "T_R2T1XinMd10011Down_FTM.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Down_FTM.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Down_FTM.png",
+      "colorspace": "Non-Color",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.016",
+     "asset": "Assets/Art/Mesh/Hsin/BlenderMaterials/Textures/T_R2T1XinMd10011Down_FTM_Linear.png"
+    },
+    {
+     "property": "_Tex4",
+     "image": {
+      "name": "T_R2T1XinMd10011Down_FTM.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Down_FTM.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Down_FTM.png",
+      "colorspace": "Non-Color",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.017",
+     "asset": "Assets/Art/Mesh/Hsin/BlenderMaterials/Textures/T_R2T1XinMd10011Down_FTM_Linear.png"
+    }
+   ],
+   "uvnames": [],
+   "approx": [],
+   "blend": "DITHERED",
+   "cull": false,
+   "mode": "cutout",
+   "defaultUV": 0
+  },
+  {
+   "name": "Hsin.Xin.Down_Alpha",
+   "shader": "Hsin/Blender/Shared Cloth 03",
+   "hash": "22742ddf956f",
+   "params": [
+    {
+     "property": "_P0",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Hue"
+    },
+    {
+     "property": "_P1",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Saturation"
+    },
+    {
+     "property": "_P2",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Value"
+    },
+    {
+     "property": "_P3",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Factor"
+    },
+    {
+     "property": "_P4",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Hue"
+    },
+    {
+     "property": "_P5",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Saturation"
+    },
+    {
+     "property": "_P6",
+     "value": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Value"
+    },
+    {
+     "property": "_P7",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Factor"
+    },
+    {
+     "property": "_P8",
+     "value": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+     ],
+     "label": "Diffuse BSDF/Color"
+    },
+    {
+     "property": "_P9",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Diffuse BSDF/Roughness"
+    },
+    {
+     "property": "_P10",
+     "value": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P11",
+     "value": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P12",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Invert Color/Factor"
+    },
+    {
+     "property": "_P13",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine Color/Blue"
+    },
+    {
+     "property": "_P14",
+     "value": [
+      0.75,
+      0,
+      0,
+      0
+     ],
+     "label": "Group/Strength"
+    },
+    {
+     "property": "_P15",
+     "value": [
+      0.2181817591190338,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P16",
+     "value": [
+      0.33409079909324646,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P17",
+     "value": [
+      0.3454543948173523,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P18",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P19",
+     "value": [
+      0.4999997615814209,
+      0.4999997615814209,
+      0.4999997615814209,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P20",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P21",
+     "value": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "label": "Texture alpha channel"
+    },
+    {
+     "property": "_P22",
+     "value": [
+      0.009999999776482582,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P23",
+     "value": [
+      0.9900000095367432,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P24",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P25",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P26",
+     "value": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+     ],
+     "label": "Diffuse BSDF.001/Color"
+    },
+    {
+     "property": "_P27",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Diffuse BSDF.001/Roughness"
+    },
+    {
+     "property": "_P28",
+     "value": [
+      0.2181817591190338,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P29",
+     "value": [
+      0.3454543948173523,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P30",
+     "value": [
+      0.5,
+      0.5,
+      0.5,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P31",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P32",
+     "value": [
+      0.5,
+      0.5,
+      0.5,
+      0
+     ],
+     "label": "Vector Math/Vector"
+    },
+    {
+     "property": "_P33",
+     "value": [
+      0.5,
+      0.5,
+      0.5,
+      0
+     ],
+     "label": "Vector Math/Vector"
+    },
+    {
+     "property": "_P34",
+     "value": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P35",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P36",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P37",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P38",
+     "value": [
+      0.4000000059604645,
+      0.4000000059604645,
+      0.4000000059604645,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P39",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Hight_Light/Base Color"
+    },
+    {
+     "property": "_P40",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Hue"
+    },
+    {
+     "property": "_P41",
+     "value": [
+      1.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Saturation"
+    },
+    {
+     "property": "_P42",
+     "value": [
+      1.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Value"
+    },
+    {
+     "property": "_P43",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Factor"
+    },
+    {
+     "property": "_P44",
+     "value": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ],
+     "label": "Brightness/Contrast.001/Brightness"
+    },
+    {
+     "property": "_P45",
+     "value": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ],
+     "label": "Brightness/Contrast.001/Contrast"
+    },
+    {
+     "property": "_P46",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Specular BSDF/Base Color"
+    },
+    {
+     "property": "_P47",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Specular BSDF/Specular"
+    },
+    {
+     "property": "_P48",
+     "value": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "label": "Texture alpha channel"
+    },
+    {
+     "property": "_P49",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Specular BSDF/Emissive Color"
+    },
+    {
+     "property": "_P50",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Specular BSDF/Transparency"
+    },
+    {
+     "property": "_P51",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hight_Light/X"
+    },
+    {
+     "property": "_P52",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hight_Light/Y"
+    },
+    {
+     "property": "_P53",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hight_Light/Z"
+    },
+    {
+     "property": "_P54",
+     "value": [
+      0.05000000074505806,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P55",
+     "value": [
+      0.949999988079071,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P56",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P57",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P58",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P59",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P60",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P61",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P62",
+     "value": [
+      0.10000000149011612,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    },
+    {
+     "property": "_P63",
+     "value": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "label": "Texture alpha channel"
+    },
+    {
+     "property": "_P64",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P65",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P66",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P67",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P68",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine Color/Blue"
+    },
+    {
+     "property": "_P69",
+     "value": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    },
+    {
+     "property": "_P70",
+     "value": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "label": "Texture alpha channel"
+    },
+    {
+     "property": "_P71",
+     "value": [
+      0.10000000149011612,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P72",
+     "value": [
+      0.8999999761581421,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P73",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P74",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    }
+   ],
+   "textures": [
+    {
+     "property": "_Tex0",
+     "image": {
+      "name": "T_R2T1XinMd10011Down_D.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Down_D.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Down_D.png",
+      "colorspace": "sRGB",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.015",
+     "asset": "Assets/Art/Mesh/Hsin/textures/T_R2T1XinMd10011Down_D.png"
+    },
+    {
+     "property": "_Tex1",
+     "image": {
+      "name": "T_R2T1XinMd10011Down_N.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Down_N.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Down_N.png",
+      "colorspace": "Non-Color",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.014",
+     "asset": "Assets/Art/Mesh/Hsin/BlenderMaterials/Textures/T_R2T1XinMd10011Down_N_Linear.png"
+    },
+    {
+     "property": "_Tex2",
+     "image": {
+      "name": "T_MC_premake13_D.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_MC_premake13_D.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_MC_premake13_D.png",
+      "colorspace": "sRGB",
+      "size": [
+       512,
+       512
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Linear",
+     "label": "Image Texture.001",
+     "asset": "Assets/Art/Mesh/Hsin/textures/T_MC_premake13_D.png"
+    },
+    {
+     "property": "_Tex3",
+     "image": {
+      "name": "T_R2T1XinMd10011Down_FTM.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Down_FTM.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Down_FTM.png",
+      "colorspace": "Non-Color",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.016",
+     "asset": "Assets/Art/Mesh/Hsin/BlenderMaterials/Textures/T_R2T1XinMd10011Down_FTM_Linear.png"
+    },
+    {
+     "property": "_Tex4",
+     "image": {
+      "name": "T_R2T1XinMd10011Down_D_2x_Alpha.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\H-DOWN-4x-MASK-A.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\H-DOWN-4x-MASK-A.png",
+      "colorspace": "sRGB",
+      "size": [
+       4096,
+       4096
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.010",
+     "asset": "Assets/Art/Mesh/Hsin/textures/H-DOWN-4x-MASK-A.png"
+    }
+   ],
+   "uvnames": [],
+   "approx": [],
+   "blend": "DITHERED",
+   "cull": false,
+   "mode": "transparent",
+   "defaultUV": 0
+  },
+  {
+   "name": "Hsin.Xin.EyeWhites",
+   "shader": "Hsin/Blender/Shared Eyes 04",
+   "hash": "87ed808c05c2",
+   "params": [
+    {
+     "property": "_P0",
+     "value": [
+      1.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Emission/Strength"
+    }
+   ],
+   "textures": [
+    {
+     "property": "_Tex0",
+     "image": {
+      "name": "T_R2T1XinMd10011Eye_D.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Eye_D.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Eye_D.png",
+      "colorspace": "sRGB",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Linear",
+     "label": "图像纹理.006",
+     "asset": "Assets/Art/Mesh/Hsin/textures/T_R2T1XinMd10011Eye_D.png"
+    }
+   ],
+   "uvnames": [],
+   "approx": [],
+   "blend": "DITHERED",
+   "cull": false,
+   "mode": "opaque",
+   "defaultUV": 0
+  },
+  {
+   "name": "Hsin.Xin.Eyes",
+   "shader": "Hsin/Blender/Shared Eyes 05",
+   "hash": "979539183360",
+   "params": [
+    {
+     "property": "_P0",
+     "value": [
+      1.0,
+      0.5733991861343384,
+      0.014757251366972923,
+      1.0
+     ],
+     "label": "Lynx.Wingding_Eyes.001/Star.Color"
+    },
+    {
+     "property": "_P1",
+     "value": [
+      0,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    },
+    {
+     "property": "_P2",
+     "value": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "label": "Texture alpha channel"
+    },
+    {
+     "property": "_P3",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Math.003/Value"
+    },
+    {
+     "property": "_P4",
+     "value": [
+      1.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Emission.002/Strength"
+    },
+    {
+     "property": "_P5",
+     "value": [
+      0.20000000298023224,
+      0,
+      0,
+      0
+     ],
+     "label": "Glass BSDF.002/Roughness"
+    },
+    {
+     "property": "_P6",
+     "value": [
+      1.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Glass BSDF.002/IOR"
+    }
+   ],
+   "textures": [
+    {
+     "property": "_Tex0",
+     "image": {
+      "name": "T_R2T1XinMd10011Eye_D.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Eye_D.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Eye_D.png",
+      "colorspace": "sRGB",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Linear",
+     "label": "图像纹理.006",
+     "asset": "Assets/Art/Mesh/Hsin/textures/T_R2T1XinMd10011Eye_D.png"
+    },
+    {
+     "property": "_Tex1",
+     "image": {
+      "name": "oo1.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\oo1.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\oo1.png",
+      "colorspace": "sRGB",
+      "size": [
+       1024,
+       1024
+      ],
+      "alpha_mode": "STRAIGHT"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Linear",
+     "label": "图像纹理.006",
+     "asset": "Assets/Art/Mesh/Hsin/textures/oo1.png"
+    }
+   ],
+   "uvnames": [
+    "UV0"
+   ],
+   "approx": [],
+   "blend": "DITHERED",
+   "cull": false,
+   "mode": "opaque",
+   "defaultUV": 0
+  },
+  {
+   "name": "Hsin.Xin.Faces",
+   "shader": "Hsin/Blender/Shared Face 06",
+   "hash": "1b2aeebd24aa",
+   "params": [
+    {
+     "property": "_P0",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "混合.027/B"
+    },
+    {
+     "property": "_P1",
+     "value": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    },
+    {
+     "property": "_P2",
+     "value": [
+      0.597201943397522,
+      0.3070509731769562,
+      0.30192840099334717,
+      1.0
+     ],
+     "label": "混合.028/B"
+    },
+    {
+     "property": "_P3",
+     "value": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    },
+    {
+     "property": "_P4",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "混合.026/A"
+    },
+    {
+     "property": "_P5",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      0
+     ],
+     "label": "Mapping/Location"
+    },
+    {
+     "property": "_P6",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      0
+     ],
+     "label": "Mapping/Rotation"
+    },
+    {
+     "property": "_P7",
+     "value": [
+      -1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine XYZ.001/X"
+    },
+    {
+     "property": "_P8",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine XYZ.001/Y"
+    },
+    {
+     "property": "_P9",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine XYZ.001/Z"
+    },
+    {
+     "property": "_P10",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine XYZ/X"
+    },
+    {
+     "property": "_P11",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine XYZ/Y"
+    },
+    {
+     "property": "_P12",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine XYZ/Z"
+    },
+    {
+     "property": "_P13",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Math.001/Value"
+    },
+    {
+     "property": "_P14",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Math.001/Value"
+    },
+    {
+     "property": "_P15",
+     "value": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "label": "Texture alpha channel"
+    },
+    {
+     "property": "_P16",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Math/Value"
+    },
+    {
+     "property": "_P17",
+     "value": [
+      0.4399999976158142,
+      0,
+      0,
+      0
+     ],
+     "label": "Math/Value"
+    },
+    {
+     "property": "_P18",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Math.002/Value"
+    },
+    {
+     "property": "_P19",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Invert Color.004/Factor"
+    },
+    {
+     "property": "_P20",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "混合.005/A"
+    },
+    {
+     "property": "_P21",
+     "value": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+     ],
+     "label": "Diffuse BSDF/Color"
+    },
+    {
+     "property": "_P22",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Diffuse BSDF/Roughness"
+    },
+    {
+     "property": "_P23",
+     "value": [
+      0.05000000074505806,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P24",
+     "value": [
+      0.15000000596046448,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P25",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P26",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P27",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      0
+     ],
+     "label": "映射.004/Location"
+    },
+    {
+     "property": "_P28",
+     "value": [
+      0.0,
+      0.9634217023849487,
+      0.8133233785629272,
+      0
+     ],
+     "label": "映射.004/Rotation"
+    },
+    {
+     "property": "_P29",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      0
+     ],
+     "label": "映射.004/Scale"
+    },
+    {
+     "property": "_P30",
+     "value": [
+      0.1681823879480362,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P31",
+     "value": [
+      0.41818177700042725,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P32",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P33",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P34",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value/Hue"
+    },
+    {
+     "property": "_P35",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value/Saturation"
+    },
+    {
+     "property": "_P36",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value/Value"
+    },
+    {
+     "property": "_P37",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value/Factor"
+    },
+    {
+     "property": "_P38",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Hue"
+    },
+    {
+     "property": "_P39",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Saturation"
+    },
+    {
+     "property": "_P40",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Value"
+    },
+    {
+     "property": "_P41",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Factor"
+    },
+    {
+     "property": "_P42",
+     "value": [
+      0.5,
+      0.5,
+      0.0,
+      0
+     ],
+     "label": "Mapping/Location"
+    },
+    {
+     "property": "_P43",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine XYZ/X"
+    },
+    {
+     "property": "_P44",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine XYZ/Y"
+    },
+    {
+     "property": "_P45",
+     "value": [
+      -0.11999999731779099,
+      0,
+      0,
+      0
+     ],
+     "label": "Cissia.Edge_Light/边缘光方位"
+    },
+    {
+     "property": "_P46",
+     "value": [
+      0.49000000953674316,
+      0.49000000953674316,
+      1.0,
+      0
+     ],
+     "label": "Mapping/Scale"
+    },
+    {
+     "property": "_P47",
+     "value": [
+      -0.15000000596046448,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    },
+    {
+     "property": "_P48",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Math.003/Value"
+    },
+    {
+     "property": "_P49",
+     "value": [
+      0.7750000059604645,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    },
+    {
+     "property": "_P50",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Math.002/Value"
+    },
+    {
+     "property": "_P51",
+     "value": [
+      2.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Fresnel/IOR"
+    },
+    {
+     "property": "_P52",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Math/Value"
+    },
+    {
+     "property": "_P53",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P54",
+     "value": [
+      0.10000000149011612,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P55",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P56",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P57",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Cissia.Edge_Light/边缘光颜色"
+    },
+    {
+     "property": "_P58",
+     "value": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    },
+    {
+     "property": "_P59",
+     "value": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    }
+   ],
+   "textures": [
+    {
+     "property": "_Tex0",
+     "image": {
+      "name": "T_R2T1XinMd10011Face_D.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Face_D.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Face_D.png",
+      "colorspace": "sRGB",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Linear",
+     "label": "图像纹理.005",
+     "asset": "Assets/Art/Mesh/Hsin/textures/T_R2T1XinMd10011Face_D.png"
+    },
+    {
+     "property": "_Tex1",
+     "image": {
+      "name": "T_FemaleMFace01_SDF.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_FemaleMFace01_SDF.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_FemaleMFace01_SDF.png",
+      "colorspace": "sRGB",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "STRAIGHT"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Linear",
+     "label": "图像纹理.001",
+     "asset": "Assets/Art/Mesh/Hsin/textures/T_FemaleMFace01_SDF.png"
+    },
+    {
+     "property": "_Tex2",
+     "image": {
+      "name": "T_R2T1XinMd10011Face_HET.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Face_HET.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Face_HET.png",
+      "colorspace": "Non-Color",
+      "size": [
+       256,
+       256
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.011",
+     "asset": "Assets/Art/Mesh/Hsin/BlenderMaterials/Textures/T_R2T1XinMd10011Face_HET_Linear.png"
+    },
+    {
+     "property": "_Tex3",
+     "image": {
+      "name": "matcap_trans.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\matcap_trans.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\matcap_trans.png",
+      "colorspace": "sRGB",
+      "size": [
+       1920,
+       1920
+      ],
+      "alpha_mode": "STRAIGHT"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Linear",
+     "label": "Image Texture.001",
+     "asset": "Assets/Art/Mesh/Hsin/textures/matcap_trans.png"
+    }
+   ],
+   "uvnames": [
+    "UV0"
+   ],
+   "approx": [],
+   "blend": "DITHERED",
+   "cull": false,
+   "mode": "opaque",
+   "defaultUV": 0
+  },
+  {
+   "name": "Hsin.Xin.Hairs_Line",
+   "shader": "Hsin/Blender/Body Line",
+   "params": [
+    {
+     "property": "_OutlineColor",
+     "value": [
+      0.21585622429847717,
+      0.25818297266960144,
+      0.3419203758239746,
+      1.0
+     ]
+    }
+   ],
+   "textures": [],
+   "uvnames": [],
+   "line": true,
+   "mode": "line",
+   "defaultUV": 0
+  },
+  {
+   "name": "Hsin.Xin.Hiar",
+   "shader": "Hsin/Blender/Shared Hair 07",
+   "hash": "48df0a9d5651",
+   "params": [
+    {
+     "property": "_P0",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.006/Hue"
+    },
+    {
+     "property": "_P1",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.006/Saturation"
+    },
+    {
+     "property": "_P2",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.006/Value"
+    },
+    {
+     "property": "_P3",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.006/Factor"
+    },
+    {
+     "property": "_P4",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Hue"
+    },
+    {
+     "property": "_P5",
+     "value": [
+      1.25,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Saturation"
+    },
+    {
+     "property": "_P6",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Value"
+    },
+    {
+     "property": "_P7",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Factor"
+    },
+    {
+     "property": "_P8",
+     "value": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+     ],
+     "label": "漫射 BSDF.004/Color"
+    },
+    {
+     "property": "_P9",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "漫射 BSDF.004/Roughness"
+    },
+    {
+     "property": "_P10",
+     "value": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P11",
+     "value": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P12",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Invert Color/Factor"
+    },
+    {
+     "property": "_P13",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine Color/Blue"
+    },
+    {
+     "property": "_P14",
+     "value": [
+      0.75,
+      0,
+      0,
+      0
+     ],
+     "label": "Group/Strength"
+    },
+    {
+     "property": "_P15",
+     "value": [
+      0.2181817591190338,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P16",
+     "value": [
+      0.33409079909324646,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P17",
+     "value": [
+      0.3454543948173523,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P18",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P19",
+     "value": [
+      0.4999997615814209,
+      0.4999997615814209,
+      0.4999997615814209,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P20",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P21",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value/Hue"
+    },
+    {
+     "property": "_P22",
+     "value": [
+      1.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value/Saturation"
+    },
+    {
+     "property": "_P23",
+     "value": [
+      1.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value/Value"
+    },
+    {
+     "property": "_P24",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value/Factor"
+    },
+    {
+     "property": "_P25",
+     "value": [
+      3.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Brightness/Contrast/Brightness"
+    },
+    {
+     "property": "_P26",
+     "value": [
+      1.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Brightness/Contrast/Contrast"
+    },
+    {
+     "property": "_P27",
+     "value": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P28",
+     "value": [
+      0.009999999776482582,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P29",
+     "value": [
+      0.9900000095367432,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P30",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P31",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P32",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Specular BSDF/Base Color"
+    },
+    {
+     "property": "_P33",
+     "value": [
+      0.25,
+      0.25,
+      0.25,
+      1.0
+     ],
+     "label": "Specular BSDF/Specular"
+    },
+    {
+     "property": "_P34",
+     "value": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P35",
+     "value": [
+      0.009999999776482582,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P36",
+     "value": [
+      0.9900000095367432,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P37",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P38",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P39",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Specular BSDF/Emissive Color"
+    },
+    {
+     "property": "_P40",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Specular BSDF/Transparency"
+    },
+    {
+     "property": "_P41",
+     "value": [
+      0.05000000074505806,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P42",
+     "value": [
+      0.550000011920929,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P43",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P44",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P45",
+     "value": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    },
+    {
+     "property": "_P46",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine Color/Blue"
+    },
+    {
+     "property": "_P47",
+     "value": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    }
+   ],
+   "textures": [
+    {
+     "property": "_Tex0",
+     "image": {
+      "name": "T_R2T1XinMd10011Hair_D.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Hair_D.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Hair_D.png",
+      "colorspace": "sRGB",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Linear",
+     "label": "图像纹理.008",
+     "asset": "Assets/Art/Mesh/Hsin/textures/T_R2T1XinMd10011Hair_D.png"
+    },
+    {
+     "property": "_Tex1",
+     "image": {
+      "name": "T_R2T1XinMd10011Hair_HN.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Hair_HN.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Hair_HN.png",
+      "colorspace": "Non-Color",
+      "size": [
+       256,
+       256
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.005",
+     "asset": "Assets/Art/Mesh/Hsin/BlenderMaterials/Textures/T_R2T1XinMd10011Hair_HN_Linear.png"
+    },
+    {
+     "property": "_Tex2",
+     "image": {
+      "name": "T_R2T1XinMd10011Hair_HM.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Hair_HM.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Hair_HM.png",
+      "colorspace": "Non-Color",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.009",
+     "asset": "Assets/Art/Mesh/Hsin/BlenderMaterials/Textures/T_R2T1XinMd10011Hair_HM_Linear.png"
+    }
+   ],
+   "uvnames": [],
+   "approx": [],
+   "blend": "DITHERED",
+   "cull": false,
+   "mode": "opaque",
+   "defaultUV": 0
+  },
+  {
+   "name": "Hsin.Xin.Tail",
+   "shader": "Hsin/Blender/Shared Tail 08",
+   "hash": "46615cf5da02",
+   "params": [
+    {
+     "property": "_P0",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Hue"
+    },
+    {
+     "property": "_P1",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Saturation"
+    },
+    {
+     "property": "_P2",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Value"
+    },
+    {
+     "property": "_P3",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Factor"
+    },
+    {
+     "property": "_P4",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Hue"
+    },
+    {
+     "property": "_P5",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Saturation"
+    },
+    {
+     "property": "_P6",
+     "value": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Value"
+    },
+    {
+     "property": "_P7",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Factor"
+    },
+    {
+     "property": "_P8",
+     "value": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+     ],
+     "label": "Diffuse BSDF/Color"
+    },
+    {
+     "property": "_P9",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Diffuse BSDF/Roughness"
+    },
+    {
+     "property": "_P10",
+     "value": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P11",
+     "value": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P12",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Invert Color/Factor"
+    },
+    {
+     "property": "_P13",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine Color/Blue"
+    },
+    {
+     "property": "_P14",
+     "value": [
+      0.75,
+      0,
+      0,
+      0
+     ],
+     "label": "Group/Strength"
+    },
+    {
+     "property": "_P15",
+     "value": [
+      0.2181817591190338,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P16",
+     "value": [
+      0.33409079909324646,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P17",
+     "value": [
+      0.3454543948173523,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P18",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P19",
+     "value": [
+      0.4999997615814209,
+      0.4999997615814209,
+      0.4999997615814209,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P20",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P21",
+     "value": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "label": "Texture alpha channel"
+    },
+    {
+     "property": "_P22",
+     "value": [
+      0.009999999776482582,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P23",
+     "value": [
+      0.9900000095367432,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P24",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P25",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P26",
+     "value": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+     ],
+     "label": "Diffuse BSDF.001/Color"
+    },
+    {
+     "property": "_P27",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Diffuse BSDF.001/Roughness"
+    },
+    {
+     "property": "_P28",
+     "value": [
+      0.2181817591190338,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P29",
+     "value": [
+      0.3454543948173523,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P30",
+     "value": [
+      0.5,
+      0.5,
+      0.5,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P31",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P32",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine Color/Blue"
+    },
+    {
+     "property": "_P33",
+     "value": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    },
+    {
+     "property": "_P34",
+     "value": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P35",
+     "value": [
+      0.009999999776482582,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P36",
+     "value": [
+      0.9100000262260437,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P37",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P38",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    }
+   ],
+   "textures": [
+    {
+     "property": "_Tex0",
+     "image": {
+      "name": "T_R2T1XinMd10011Tail_D.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Tail_D.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Tail_D.png",
+      "colorspace": "sRGB",
+      "size": [
+       1024,
+       1024
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.017",
+     "asset": "Assets/Art/Mesh/Hsin/textures/T_R2T1XinMd10011Tail_D.png"
+    },
+    {
+     "property": "_Tex1",
+     "image": {
+      "name": "T_R2T1XinMd10011Tail_N.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Tail_N.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Tail_N.png",
+      "colorspace": "Non-Color",
+      "size": [
+       1024,
+       1024
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.016",
+     "asset": "Assets/Art/Mesh/Hsin/BlenderMaterials/Textures/T_R2T1XinMd10011Tail_N_Linear.png"
+    },
+    {
+     "property": "_Tex2",
+     "image": {
+      "name": "T_R2T1XinMd10011Tail_ID.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Tail_ID.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Tail_ID.png",
+      "colorspace": "Non-Color",
+      "size": [
+       512,
+       512
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.018",
+     "asset": "Assets/Art/Mesh/Hsin/BlenderMaterials/Textures/T_R2T1XinMd10011Tail_ID_Linear.png"
+    }
+   ],
+   "uvnames": [],
+   "approx": [],
+   "blend": "DITHERED",
+   "cull": false,
+   "mode": "cutout",
+   "defaultUV": 0
+  },
+  {
+   "name": "Hsin.Xin.Tattoo.Chest",
+   "shader": "Hsin/Blender/Shared Cloth 03",
+   "hash": "22742ddf956f",
+   "params": [
+    {
+     "property": "_P0",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Hue"
+    },
+    {
+     "property": "_P1",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Saturation"
+    },
+    {
+     "property": "_P2",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Value"
+    },
+    {
+     "property": "_P3",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Factor"
+    },
+    {
+     "property": "_P4",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Hue"
+    },
+    {
+     "property": "_P5",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Saturation"
+    },
+    {
+     "property": "_P6",
+     "value": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Value"
+    },
+    {
+     "property": "_P7",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Factor"
+    },
+    {
+     "property": "_P8",
+     "value": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+     ],
+     "label": "Diffuse BSDF/Color"
+    },
+    {
+     "property": "_P9",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Diffuse BSDF/Roughness"
+    },
+    {
+     "property": "_P10",
+     "value": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P11",
+     "value": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P12",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Invert Color/Factor"
+    },
+    {
+     "property": "_P13",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine Color/Blue"
+    },
+    {
+     "property": "_P14",
+     "value": [
+      0.75,
+      0,
+      0,
+      0
+     ],
+     "label": "Group/Strength"
+    },
+    {
+     "property": "_P15",
+     "value": [
+      0.2181817591190338,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P16",
+     "value": [
+      0.33409079909324646,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P17",
+     "value": [
+      0.3454543948173523,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P18",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P19",
+     "value": [
+      0.4999997615814209,
+      0.4999997615814209,
+      0.4999997615814209,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P20",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P21",
+     "value": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "label": "Texture alpha channel"
+    },
+    {
+     "property": "_P22",
+     "value": [
+      0.009999999776482582,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P23",
+     "value": [
+      0.9900000095367432,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P24",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P25",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P26",
+     "value": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+     ],
+     "label": "Diffuse BSDF.001/Color"
+    },
+    {
+     "property": "_P27",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Diffuse BSDF.001/Roughness"
+    },
+    {
+     "property": "_P28",
+     "value": [
+      0.2181817591190338,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P29",
+     "value": [
+      0.3454543948173523,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P30",
+     "value": [
+      0.5,
+      0.5,
+      0.5,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P31",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P32",
+     "value": [
+      0.5,
+      0.5,
+      0.5,
+      0
+     ],
+     "label": "Vector Math/Vector"
+    },
+    {
+     "property": "_P33",
+     "value": [
+      0.5,
+      0.5,
+      0.5,
+      0
+     ],
+     "label": "Vector Math/Vector"
+    },
+    {
+     "property": "_P34",
+     "value": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P35",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P36",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P37",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P38",
+     "value": [
+      0.4000000059604645,
+      0.4000000059604645,
+      0.4000000059604645,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P39",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Hight_Light/Base Color"
+    },
+    {
+     "property": "_P40",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Hue"
+    },
+    {
+     "property": "_P41",
+     "value": [
+      1.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Saturation"
+    },
+    {
+     "property": "_P42",
+     "value": [
+      1.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Value"
+    },
+    {
+     "property": "_P43",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Factor"
+    },
+    {
+     "property": "_P44",
+     "value": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ],
+     "label": "Brightness/Contrast.001/Brightness"
+    },
+    {
+     "property": "_P45",
+     "value": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ],
+     "label": "Brightness/Contrast.001/Contrast"
+    },
+    {
+     "property": "_P46",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Specular BSDF/Base Color"
+    },
+    {
+     "property": "_P47",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Specular BSDF/Specular"
+    },
+    {
+     "property": "_P48",
+     "value": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "label": "Texture alpha channel"
+    },
+    {
+     "property": "_P49",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Specular BSDF/Emissive Color"
+    },
+    {
+     "property": "_P50",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Specular BSDF/Transparency"
+    },
+    {
+     "property": "_P51",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hight_Light/X"
+    },
+    {
+     "property": "_P52",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hight_Light/Y"
+    },
+    {
+     "property": "_P53",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hight_Light/Z"
+    },
+    {
+     "property": "_P54",
+     "value": [
+      0.05000000074505806,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P55",
+     "value": [
+      0.949999988079071,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P56",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P57",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P58",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P59",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P60",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P61",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P62",
+     "value": [
+      0.10000000149011612,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    },
+    {
+     "property": "_P63",
+     "value": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "label": "Texture alpha channel"
+    },
+    {
+     "property": "_P64",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P65",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P66",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P67",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P68",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine Color/Blue"
+    },
+    {
+     "property": "_P69",
+     "value": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    },
+    {
+     "property": "_P70",
+     "value": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P71",
+     "value": [
+      0.30000001192092896,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P72",
+     "value": [
+      0.32499998807907104,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P73",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P74",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    }
+   ],
+   "textures": [
+    {
+     "property": "_Tex0",
+     "image": {
+      "name": "T_R2T1XinMd10011Up_D_2X.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Up_D_2X.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Up_D_2X.png",
+      "colorspace": "sRGB",
+      "size": [
+       4096,
+       4096
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.013",
+     "asset": "Assets/Art/Mesh/Hsin/textures/T_R2T1XinMd10011Up_D_2X.png"
+    },
+    {
+     "property": "_Tex1",
+     "image": {
+      "name": "T_R2T1XinMd10011Up_N.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Up_N.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Up_N.png",
+      "colorspace": "Non-Color",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.012",
+     "asset": "Assets/Art/Mesh/Hsin/BlenderMaterials/Textures/T_R2T1XinMd10011Up_N_Linear.png"
+    },
+    {
+     "property": "_Tex2",
+     "image": {
+      "name": "T_MC_premake13_D.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_MC_premake13_D.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_MC_premake13_D.png",
+      "colorspace": "sRGB",
+      "size": [
+       512,
+       512
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Linear",
+     "label": "Image Texture.001",
+     "asset": "Assets/Art/Mesh/Hsin/textures/T_MC_premake13_D.png"
+    },
+    {
+     "property": "_Tex3",
+     "image": {
+      "name": "T_R2T1XinMd10011Up_FTM.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Up_FTM.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Up_FTM.png",
+      "colorspace": "Non-Color",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.014",
+     "asset": "Assets/Art/Mesh/Hsin/BlenderMaterials/Textures/T_R2T1XinMd10011Up_FTM_Linear.png"
+    },
+    {
+     "property": "_Tex4",
+     "image": {
+      "name": "T_R2T1XinMd10011Up_FTM.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Up_FTM.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Up_FTM.png",
+      "colorspace": "Non-Color",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.004",
+     "asset": "Assets/Art/Mesh/Hsin/BlenderMaterials/Textures/T_R2T1XinMd10011Up_FTM_Linear.png"
+    }
+   ],
+   "uvnames": [],
+   "approx": [],
+   "blend": "BLENDED",
+   "cull": false,
+   "mode": "transparent",
+   "defaultUV": 2
+  },
+  {
+   "name": "Hsin.Xin.Tattoo.Hand",
+   "shader": "Hsin/Blender/Shared Tattoo 09",
+   "hash": "94ced4f972b0",
+   "params": [
+    {
+     "property": "_P0",
+     "value": [
+      0.44999998807907104,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P1",
+     "value": [
+      0.550000011920929,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P2",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P3",
+     "value": [
+      0.6866995096206665,
+      0.15592679381370544,
+      0.15592679381370544,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P4",
+     "value": [
+      0.8879234194755554,
+      0.7732911705970764,
+      0.7732911705970764,
+      1.0
+     ],
+     "label": "混合.007/B"
+    },
+    {
+     "property": "_P5",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "环境光遮蔽 (AO)/Color"
+    },
+    {
+     "property": "_P6",
+     "value": [
+      0.6454543471336365,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P7",
+     "value": [
+      0.7363638877868652,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P8",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P9",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P10",
+     "value": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+     ],
+     "label": "漫射 BSDF.001/Color"
+    },
+    {
+     "property": "_P11",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "漫射 BSDF.001/Roughness"
+    },
+    {
+     "property": "_P12",
+     "value": [
+      0.35454514622688293,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P13",
+     "value": [
+      0.4295452833175659,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P14",
+     "value": [
+      0.4318183362483978,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P15",
+     "value": [
+      0.6000000238418579,
+      0.3361227214336395,
+      0.33000001311302185,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P16",
+     "value": [
+      1.0,
+      0.7728933095932007,
+      0.795292317867279,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P17",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P18",
+     "value": [
+      0.43636369705200195,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P19",
+     "value": [
+      0.4545464515686035,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P20",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P21",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P22",
+     "value": [
+      0.09999999403953552,
+      0,
+      0,
+      0
+     ],
+     "label": "亮度 / 对比度/Brightness"
+    },
+    {
+     "property": "_P23",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "亮度 / 对比度/Contrast"
+    },
+    {
+     "property": "_P24",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "层权重/Blend"
+    },
+    {
+     "property": "_P25",
+     "value": [
+      0.3818187713623047,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P26",
+     "value": [
+      0.40909096598625183,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P27",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P28",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P29",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.001/Hue"
+    },
+    {
+     "property": "_P30",
+     "value": [
+      0.6000000238418579,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.001/Saturation"
+    },
+    {
+     "property": "_P31",
+     "value": [
+      1.399999976158142,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.001/Value"
+    },
+    {
+     "property": "_P32",
+     "value": [
+      0.6000000238418579,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.001/Factor"
+    },
+    {
+     "property": "_P33",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "高光 BSDF/Base Color"
+    },
+    {
+     "property": "_P34",
+     "value": [
+      0.3499999940395355,
+      0.3499999940395355,
+      0.3499999940395355,
+      1.0
+     ],
+     "label": "高光 BSDF/Specular"
+    },
+    {
+     "property": "_P35",
+     "value": [
+      0.41499999165534973,
+      0,
+      0,
+      0
+     ],
+     "label": "高光 BSDF/Roughness"
+    },
+    {
+     "property": "_P36",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "高光 BSDF/Emissive Color"
+    },
+    {
+     "property": "_P37",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "高光 BSDF/Transparency"
+    },
+    {
+     "property": "_P38",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      0
+     ],
+     "label": "Mapping.001/Location"
+    },
+    {
+     "property": "_P39",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      0
+     ],
+     "label": "Mapping.001/Rotation"
+    },
+    {
+     "property": "_P40",
+     "value": [
+      3.5,
+      3.5,
+      3.5,
+      0
+     ],
+     "label": "Mapping.001/Scale"
+    },
+    {
+     "property": "_P41",
+     "value": [
+      1000.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Noise Texture.001/Scale"
+    },
+    {
+     "property": "_P42",
+     "value": [
+      0.125,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P43",
+     "value": [
+      0.7350000143051147,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P44",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P45",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P46",
+     "value": [
+      0.20000000298023224,
+      0,
+      0,
+      0
+     ],
+     "label": "Bump/Strength"
+    },
+    {
+     "property": "_P47",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Bump/Distance"
+    },
+    {
+     "property": "_P48",
+     "value": [
+      0.20000000298023224,
+      0,
+      0,
+      0
+     ],
+     "label": "Bump.002/Strength"
+    },
+    {
+     "property": "_P49",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Bump.002/Distance"
+    },
+    {
+     "property": "_P50",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    },
+    {
+     "property": "_P51",
+     "value": [
+      0.017500000074505806,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P52",
+     "value": [
+      0.41749998927116394,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P53",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P54",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P55",
+     "value": [
+      0.44999998807907104,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P56",
+     "value": [
+      0.550000011920929,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P57",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P58",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    }
+   ],
+   "textures": [
+    {
+     "property": "_Tex0",
+     "image": {
+      "name": "Hsin.Xin.Tattoo.Hand_Mask",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\Body-bake-hand-2_Alpha.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\Body-bake-hand-2_Alpha.png",
+      "colorspace": "Non-Color",
+      "size": [
+       4096,
+       4096
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.002",
+     "asset": "Assets/Art/Mesh/Hsin/BlenderMaterials/Textures/Body-bake-hand-2_Alpha_Linear.png"
+    },
+    {
+     "property": "_Tex1",
+     "image": {
+      "name": "02_ZZZ_B.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\02_ZZZ_B.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\02_ZZZ_B.png",
+      "colorspace": "sRGB",
+      "size": [
+       4096,
+       4096
+      ],
+      "alpha_mode": "STRAIGHT"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "Image Texture",
+     "asset": "Assets/Art/Mesh/Hsin/textures/02_ZZZ_B.png"
+    },
+    {
+     "property": "_Tex2",
+     "image": {
+      "name": "Hsin.Xin.Tattoo.Hand_Mask",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\Body-bake-hand-2_Alpha.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\Body-bake-hand-2_Alpha.png",
+      "colorspace": "Non-Color",
+      "size": [
+       4096,
+       4096
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.003",
+     "asset": "Assets/Art/Mesh/Hsin/BlenderMaterials/Textures/Body-bake-hand-2_Alpha_Linear.png"
+    }
+   ],
+   "uvnames": [],
+   "approx": [],
+   "blend": "BLENDED",
+   "cull": false,
+   "mode": "transparent",
+   "defaultUV": 0
+  },
+  {
+   "name": "Hsin.Xin.Tattoo.Leg",
+   "shader": "Hsin/Blender/Shared Tattoo 10",
+   "hash": "ff053138e58d",
+   "params": [
+    {
+     "property": "_P0",
+     "value": [
+      0.8879234194755554,
+      0.7732911705970764,
+      0.7732911705970764,
+      1.0
+     ],
+     "label": "混合.007/B"
+    },
+    {
+     "property": "_P1",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "环境光遮蔽 (AO)/Color"
+    },
+    {
+     "property": "_P2",
+     "value": [
+      0.6454543471336365,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P3",
+     "value": [
+      0.7363638877868652,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P4",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P5",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P6",
+     "value": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+     ],
+     "label": "漫射 BSDF.001/Color"
+    },
+    {
+     "property": "_P7",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "漫射 BSDF.001/Roughness"
+    },
+    {
+     "property": "_P8",
+     "value": [
+      0.35454514622688293,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P9",
+     "value": [
+      0.4295452833175659,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P10",
+     "value": [
+      0.4318183362483978,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P11",
+     "value": [
+      0.6000000238418579,
+      0.3361227214336395,
+      0.33000001311302185,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P12",
+     "value": [
+      1.0,
+      0.7728933095932007,
+      0.795292317867279,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P13",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P14",
+     "value": [
+      0.43636369705200195,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P15",
+     "value": [
+      0.4545464515686035,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P16",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P17",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P18",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "亮度 / 对比度/Color"
+    },
+    {
+     "property": "_P19",
+     "value": [
+      0.09999999403953552,
+      0,
+      0,
+      0
+     ],
+     "label": "亮度 / 对比度/Brightness"
+    },
+    {
+     "property": "_P20",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "亮度 / 对比度/Contrast"
+    },
+    {
+     "property": "_P21",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "层权重/Blend"
+    },
+    {
+     "property": "_P22",
+     "value": [
+      0.3818187713623047,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P23",
+     "value": [
+      0.40909096598625183,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P24",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P25",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P26",
+     "value": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "label": "Texture alpha channel"
+    },
+    {
+     "property": "_P27",
+     "value": [
+      0.44999998807907104,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P28",
+     "value": [
+      0.550000011920929,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P29",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P30",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    }
+   ],
+   "textures": [
+    {
+     "property": "_Tex0",
+     "image": {
+      "name": "Hsin.ShenXin.Tattoo.Leg.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\hsin-bake-leg-1.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\hsin-bake-leg-1.png",
+      "colorspace": "sRGB",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Linear",
+     "label": "图像纹理.004",
+     "asset": "Assets/Art/Mesh/Hsin/textures/hsin-bake-leg-1.png"
+    },
+    {
+     "property": "_Tex1",
+     "image": {
+      "name": "Hsin.ShenXin.Tattoo.Leg.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\hsin-bake-leg-1.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\hsin-bake-leg-1.png",
+      "colorspace": "sRGB",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.001",
+     "asset": "Assets/Art/Mesh/Hsin/textures/hsin-bake-leg-1.png"
+    }
+   ],
+   "uvnames": [],
+   "approx": [],
+   "blend": "DITHERED",
+   "cull": false,
+   "mode": "transparent",
+   "defaultUV": 0
+  },
+  {
+   "name": "Hsin.Xin.Up",
+   "shader": "Hsin/Blender/Shared Cloth 02",
+   "hash": "0ab327dd5cba",
+   "params": [
+    {
+     "property": "_P0",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Hue"
+    },
+    {
+     "property": "_P1",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Saturation"
+    },
+    {
+     "property": "_P2",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Value"
+    },
+    {
+     "property": "_P3",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.019/Factor"
+    },
+    {
+     "property": "_P4",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Hue"
+    },
+    {
+     "property": "_P5",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Saturation"
+    },
+    {
+     "property": "_P6",
+     "value": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Value"
+    },
+    {
+     "property": "_P7",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "色相/饱和度/明度.007/Factor"
+    },
+    {
+     "property": "_P8",
+     "value": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+     ],
+     "label": "Diffuse BSDF/Color"
+    },
+    {
+     "property": "_P9",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Diffuse BSDF/Roughness"
+    },
+    {
+     "property": "_P10",
+     "value": [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P11",
+     "value": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P12",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Invert Color/Factor"
+    },
+    {
+     "property": "_P13",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine Color/Blue"
+    },
+    {
+     "property": "_P14",
+     "value": [
+      0.75,
+      0,
+      0,
+      0
+     ],
+     "label": "Group/Strength"
+    },
+    {
+     "property": "_P15",
+     "value": [
+      0.2181817591190338,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P16",
+     "value": [
+      0.33409079909324646,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P17",
+     "value": [
+      0.3454543948173523,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P18",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P19",
+     "value": [
+      0.4999997615814209,
+      0.4999997615814209,
+      0.4999997615814209,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P20",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P21",
+     "value": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "label": "Texture alpha channel"
+    },
+    {
+     "property": "_P22",
+     "value": [
+      0.009999999776482582,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P23",
+     "value": [
+      0.9900000095367432,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P24",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P25",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P26",
+     "value": [
+      0.800000011920929,
+      0.800000011920929,
+      0.800000011920929,
+      1.0
+     ],
+     "label": "Diffuse BSDF.001/Color"
+    },
+    {
+     "property": "_P27",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Diffuse BSDF.001/Roughness"
+    },
+    {
+     "property": "_P28",
+     "value": [
+      0.2181817591190338,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P29",
+     "value": [
+      0.3454543948173523,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P30",
+     "value": [
+      0.5,
+      0.5,
+      0.5,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P31",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P32",
+     "value": [
+      0.5,
+      0.5,
+      0.5,
+      0
+     ],
+     "label": "Vector Math/Vector"
+    },
+    {
+     "property": "_P33",
+     "value": [
+      0.5,
+      0.5,
+      0.5,
+      0
+     ],
+     "label": "Vector Math/Vector"
+    },
+    {
+     "property": "_P34",
+     "value": [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+     ],
+     "label": "Color channel"
+    },
+    {
+     "property": "_P35",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P36",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P37",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P38",
+     "value": [
+      0.4000000059604645,
+      0.4000000059604645,
+      0.4000000059604645,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P39",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Hight_Light/Base Color"
+    },
+    {
+     "property": "_P40",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Hue"
+    },
+    {
+     "property": "_P41",
+     "value": [
+      1.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Saturation"
+    },
+    {
+     "property": "_P42",
+     "value": [
+      1.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Value"
+    },
+    {
+     "property": "_P43",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hue/Saturation/Value.001/Factor"
+    },
+    {
+     "property": "_P44",
+     "value": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ],
+     "label": "Brightness/Contrast.001/Brightness"
+    },
+    {
+     "property": "_P45",
+     "value": [
+      0.4000000059604645,
+      0,
+      0,
+      0
+     ],
+     "label": "Brightness/Contrast.001/Contrast"
+    },
+    {
+     "property": "_P46",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Specular BSDF/Base Color"
+    },
+    {
+     "property": "_P47",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Specular BSDF/Specular"
+    },
+    {
+     "property": "_P48",
+     "value": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "label": "Texture alpha channel"
+    },
+    {
+     "property": "_P49",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Specular BSDF/Emissive Color"
+    },
+    {
+     "property": "_P50",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Specular BSDF/Transparency"
+    },
+    {
+     "property": "_P51",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hight_Light/X"
+    },
+    {
+     "property": "_P52",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hight_Light/Y"
+    },
+    {
+     "property": "_P53",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Hight_Light/Z"
+    },
+    {
+     "property": "_P54",
+     "value": [
+      0.05000000074505806,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P55",
+     "value": [
+      0.949999988079071,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P56",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P57",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P58",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P59",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P60",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P61",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P62",
+     "value": [
+      0.10000000149011612,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    },
+    {
+     "property": "_P63",
+     "value": [
+      0,
+      0,
+      0,
+      1
+     ],
+     "label": "Texture alpha channel"
+    },
+    {
+     "property": "_P64",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P65",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Ramp position"
+    },
+    {
+     "property": "_P66",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P67",
+     "value": [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+     ],
+     "label": "Ramp color"
+    },
+    {
+     "property": "_P68",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Combine Color/Blue"
+    },
+    {
+     "property": "_P69",
+     "value": [
+      1,
+      0,
+      0,
+      0
+     ],
+     "label": ""
+    }
+   ],
+   "textures": [
+    {
+     "property": "_Tex0",
+     "image": {
+      "name": "T_R2T1XinMd10011Up_D.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Up_D.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Up_D.png",
+      "colorspace": "sRGB",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.012",
+     "asset": "Assets/Art/Mesh/Hsin/textures/T_R2T1XinMd10011Up_D.png"
+    },
+    {
+     "property": "_Tex1",
+     "image": {
+      "name": "T_R2T1XinMd10011Up_N.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Up_N.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Up_N.png",
+      "colorspace": "Non-Color",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.011",
+     "asset": "Assets/Art/Mesh/Hsin/BlenderMaterials/Textures/T_R2T1XinMd10011Up_N_Linear.png"
+    },
+    {
+     "property": "_Tex2",
+     "image": {
+      "name": "T_MC_premake13_D.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_MC_premake13_D.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_MC_premake13_D.png",
+      "colorspace": "sRGB",
+      "size": [
+       512,
+       512
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Linear",
+     "label": "Image Texture.001",
+     "asset": "Assets/Art/Mesh/Hsin/textures/T_MC_premake13_D.png"
+    },
+    {
+     "property": "_Tex3",
+     "image": {
+      "name": "T_R2T1XinMd10011Up_FTM.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Up_FTM.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\T_R2T1XinMd10011Up_FTM.png",
+      "colorspace": "Non-Color",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "CHANNEL_PACKED"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Cubic",
+     "label": "图像纹理.013",
+     "asset": "Assets/Art/Mesh/Hsin/BlenderMaterials/Textures/T_R2T1XinMd10011Up_FTM_Linear.png"
+    }
+   ],
+   "uvnames": [],
+   "approx": [],
+   "blend": "DITHERED",
+   "cull": false,
+   "mode": "cutout",
+   "defaultUV": 0
+  },
+  {
+   "name": "P29.YiXuan-grey",
+   "shader": "Hsin/Blender/Shared Stocking 11",
+   "hash": "59b8b843cc4f",
+   "params": [
+    {
+     "property": "_P0",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "原理化 BSDF/Metallic"
+    },
+    {
+     "property": "_P1",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "原理化 BSDF/Roughness"
+    },
+    {
+     "property": "_P2",
+     "value": [
+      1.5,
+      0,
+      0,
+      0
+     ],
+     "label": "原理化 BSDF/IOR"
+    },
+    {
+     "property": "_P3",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "原理化 BSDF/Alpha"
+    },
+    {
+     "property": "_P4",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "原理化 BSDF/Specular IOR Level"
+    },
+    {
+     "property": "_P5",
+     "value": [
+      1.0,
+      1.0,
+      1.0,
+      1.0
+     ],
+     "label": "原理化 BSDF/Emission Color"
+    },
+    {
+     "property": "_P6",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "原理化 BSDF/Emission Strength"
+    },
+    {
+     "property": "_P7",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "原理化 BSDF/Coat Weight"
+    },
+    {
+     "property": "_P8",
+     "value": [
+      0.0,
+      0,
+      0,
+      0
+     ],
+     "label": "原理化 BSDF/Sheen Weight"
+    },
+    {
+     "property": "_P9",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Math.002/Value"
+    },
+    {
+     "property": "_P10",
+     "value": [
+      1.0,
+      0,
+      0,
+      0
+     ],
+     "label": "Math.003/Value"
+    },
+    {
+     "property": "_P11",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Math.003/Value"
+    },
+    {
+     "property": "_P12",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Math.001/Value"
+    },
+    {
+     "property": "_P13",
+     "value": [
+      0.5,
+      0,
+      0,
+      0
+     ],
+     "label": "Math/Value"
+    }
+   ],
+   "textures": [
+    {
+     "property": "_Tex0",
+     "image": {
+      "name": "bake-yixuan-0",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\bake-yixuan-0.tga",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\bake-yixuan-0.tga",
+      "colorspace": "sRGB",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "STRAIGHT"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Linear",
+     "label": "图像纹理.003",
+     "asset": "Assets/Art/Mesh/Hsin/textures/bake-yixuan-0.tga"
+    },
+    {
+     "property": "_Tex1",
+     "image": {
+      "name": "hh-ars-0003.png.001",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\hh-ars-0003.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\hh-ars-0003.png",
+      "colorspace": "sRGB",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "STRAIGHT"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Linear",
+     "label": "图像纹理.004",
+     "asset": "Assets/Art/Mesh/Hsin/textures/hh-ars-0003.png"
+    },
+    {
+     "property": "_Tex2",
+     "image": {
+      "name": "fs-coco-破洞减去.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\fs-coco-破洞减去.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\fs-coco-破洞减去.png",
+      "colorspace": "sRGB",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "STRAIGHT"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Linear",
+     "label": "图像纹理.010",
+     "asset": "Assets/Art/Mesh/Hsin/textures/fs-coco-破洞减去.png"
+    },
+    {
+     "property": "_Tex3",
+     "image": {
+      "name": "fs-coco-破洞.png",
+      "path": "//..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\fs-coco-破洞.png",
+      "absolute": "G:\\blender\\二次元角色\\..\\..\\资产\\模型\\Blender【鸣潮】角色模型合集\\鸣潮_心月狐\\1\\textures\\fs-coco-破洞.png",
+      "colorspace": "sRGB",
+      "size": [
+       2048,
+       2048
+      ],
+      "alpha_mode": "STRAIGHT"
+     },
+     "extension": "REPEAT",
+     "interpolation": "Linear",
+     "label": "图像纹理.001",
+     "asset": "Assets/Art/Mesh/Hsin/textures/fs-coco-破洞.png"
+    }
+   ],
+   "uvnames": [],
+   "approx": [],
+   "blend": "BLENDED",
+   "cull": true,
+   "mode": "cutout",
+   "defaultUV": 0
+  }
+ ],
+ "objects": [
+  {
+   "name": "Hsin.Xin.Arm_Acc",
+   "collections": [
+    "Hsin.Xin.Clothe_Arms"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    0.9999999403953552,
+    0.9999999403953552,
+    0.9999999403953552
+   ],
+   "dimensions": [
+    0.3248598277568817,
+    0.2077527642250061,
+    0.13569296896457672
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Down",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 1244
+   },
+   "modifiers": [
+    {
+     "name": "rig",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "line",
+     "type": "SOLIDIFY",
+     "thickness": 0.00039999998989515007,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Arm_Fur",
+   "collections": [
+    "Hsin.Xin.Clothe_Furs"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    0.9999999403953552,
+    0.9999999403953552,
+    0.9999999403953552
+   ],
+   "dimensions": [
+    0.5055059790611267,
+    0.2881045341491699,
+    0.18270982801914215
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Arm_Fur.01",
+    "Hsin.Xin.Arm_Fur.02"
+   ],
+   "polygons": {
+    "0": 1432,
+    "1": 862
+   },
+   "modifiers": [
+    {
+     "name": "rig",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Bangs",
+   "collections": [
+    "Hsin.Xin.Hiars"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.3370354473590851,
+    0.21282081305980682,
+    0.27748197317123413
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Bangs",
+    "Hsin.Xin.Hairs_Line"
+   ],
+   "polygons": {
+    "0": 8037
+   },
+   "modifiers": [
+    {
+     "name": "R2T1XinMd10011_LOD0_Skeleton",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "Outline",
+     "type": "SOLIDIFY",
+     "thickness": 0.0005000000237487257,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Body",
+   "collections": [
+    "Hsin.Xin.Body"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.6097255349159241,
+    0.5062844753265381,
+    1.4369457960128784
+   ],
+   "uv": [
+    {
+     "name": "UVMap",
+     "active_render": true
+    },
+    {
+     "name": "UV0",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Body",
+    "Hsin.Xin.Nails",
+    "Hsin.Body_Line"
+   ],
+   "polygons": {
+    "0": 12736,
+    "1": 978
+   },
+   "modifiers": [
+    {
+     "name": "Rig",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    },
+    {
+     "name": "Outline",
+     "type": "SOLIDIFY",
+     "thickness": 0.0005000000237487257,
+     "offset": 1.0,
+     "material_offset": 10,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Chest_Acc",
+   "collections": [
+    "Hsin.Xin.Clothe_Up"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.0983119010925293,
+    0.16916830837726593,
+    0.47676563262939453
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Down",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 3853
+   },
+   "modifiers": [
+    {
+     "name": "R2T1XinMd10011_LOD0_Skeleton",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "line",
+     "type": "SOLIDIFY",
+     "thickness": 0.00039999998989515007,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Collar",
+   "collections": [
+    "Hsin.Xin.Clothe_Accs"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    0.9999999403953552,
+    0.9999999403953552,
+    0.9999999403953552
+   ],
+   "dimensions": [
+    0.08128715306520462,
+    0.08114629983901978,
+    0.03669643774628639
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Down",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 912
+   },
+   "modifiers": [
+    {
+     "name": "rig",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "line",
+     "type": "SOLIDIFY",
+     "thickness": 0.00039999998989515007,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Ear",
+   "collections": [
+    "Hsin.Xin.Ears"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.20642711222171783,
+    0.13669542968273163,
+    0.2342326045036316
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Cloth",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 2542
+   },
+   "modifiers": [
+    {
+     "name": "R2T1XinMd10011_LOD0_Skeleton",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "Outline",
+     "type": "SOLIDIFY",
+     "thickness": 0.00039999998989515007,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Ear_Fur",
+   "collections": [
+    "Hsin.Xin.Ears"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.22852236032485962,
+    0.09130124747753143,
+    0.10404970496892929
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Arm_Fur.01"
+   ],
+   "polygons": {
+    "0": 704
+   },
+   "modifiers": [
+    {
+     "name": "R2T1XinMd10011_LOD0_Skeleton",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Faces",
+   "collections": [
+    "Hsin.Xin.Faces"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.1272265613079071,
+    0.07371475547552109,
+    0.14673784375190735
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": false
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    },
+    {
+     "name": "UV_Neck_For_Body",
+     "active_render": true
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Faces",
+    "Hsin.Xin.Eyes",
+    "Hsin.Xin.EyeWhites",
+    "Hsin.Xin.Body",
+    "Hsin.Body_Line"
+   ],
+   "polygons": {
+    "0": 5642,
+    "3": 94,
+    "2": 164,
+    "1": 312
+   },
+   "modifiers": [
+    {
+     "name": "R2T1XinMd10011_LOD0_Skeleton",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "Facial SDF Lighting Calculation",
+     "type": "NODES"
+    },
+    {
+     "name": "Mask_Tongue",
+     "type": "MASK",
+     "vertex_group": "Mask_Tongue"
+    },
+    {
+     "name": "line",
+     "type": "SOLIDIFY",
+     "thickness": 0.0005000000237487257,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": "face"
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Hair_Acc",
+   "collections": [
+    "Hsin.Xin.Hair_Accs"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.09320776164531708,
+    0.059642888605594635,
+    0.07509948313236237
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Cloth",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 384
+   },
+   "modifiers": [
+    {
+     "name": "R2T1XinMd10011_LOD0_Skeleton",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "Outline",
+     "type": "SOLIDIFY",
+     "thickness": 0.00039999998989515007,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Hair_Acc.Ear",
+   "collections": [
+    "Hsin.Xin.Hair_Accs"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.1728517860174179,
+    0.05586211010813713,
+    0.15314021706581116
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Down",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 1696
+   },
+   "modifiers": [
+    {
+     "name": "R2T1XinMd10011_LOD0_Skeleton",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "line",
+     "type": "SOLIDIFY",
+     "thickness": 0.00039999998989515007,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Hair_Acc.Point",
+   "collections": [
+    "Hsin.Xin.Hair_Accs"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.19280631840229034,
+    0.13154564797878265,
+    0.07867398113012314
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Down",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 360
+   },
+   "modifiers": [
+    {
+     "name": "R2T1XinMd10011_LOD0_Skeleton",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "line",
+     "type": "SOLIDIFY",
+     "thickness": 0.00039999998989515007,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Hair_Acc.Top",
+   "collections": [
+    "Hsin.Xin.Hair_Accs"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.03876734524965286,
+    0.019982634112238884,
+    0.030384905636310577
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Down",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 538
+   },
+   "modifiers": [
+    {
+     "name": "R2T1XinMd10011_LOD0_Skeleton",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "line",
+     "type": "SOLIDIFY",
+     "thickness": 0.00039999998989515007,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Hair_Flower.A",
+   "collections": [
+    "Hsin.Xin.Hair_Flowers"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.0165846087038517,
+    0.025698529556393623,
+    0.029643423855304718
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Down",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 328
+   },
+   "modifiers": [
+    {
+     "name": "R2T1XinMd10011_LOD0_Skeleton",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "line",
+     "type": "SOLIDIFY",
+     "thickness": 0.00039999998989515007,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Hair_Flower.B",
+   "collections": [
+    "Hsin.Xin.Hair_Flowers"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.04890219494700432,
+    0.06123844534158707,
+    0.0684061199426651
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Down",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 460
+   },
+   "modifiers": [
+    {
+     "name": "R2T1XinMd10011_LOD0_Skeleton",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "line",
+     "type": "SOLIDIFY",
+     "thickness": 0.00039999998989515007,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Hair_Flower.C.01",
+   "collections": [
+    "Hsin.Xin.Hair_Flowers"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.02336381934583187,
+    0.01019758265465498,
+    0.02330649457871914
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Down",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 280
+   },
+   "modifiers": [
+    {
+     "name": "R2T1XinMd10011_LOD0_Skeleton",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "line",
+     "type": "SOLIDIFY",
+     "thickness": 0.00039999998989515007,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Hair_Flower.C.02",
+   "collections": [
+    "Hsin.Xin.Hair_Flowers"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.022117869928479195,
+    0.020081637427210808,
+    0.02822602540254593
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Down",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 280
+   },
+   "modifiers": [
+    {
+     "name": "R2T1XinMd10011_LOD0_Skeleton",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "line",
+     "type": "SOLIDIFY",
+     "thickness": 0.00039999998989515007,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Hair_Pendant",
+   "collections": [
+    "Hsin.Xin.Hair_Pendant"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.20816943049430847,
+    0.035862408578395844,
+    0.1562928408384323
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Down",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 2468
+   },
+   "modifiers": [
+    {
+     "name": "R2T1XinMd10011_LOD0_Skeleton",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "line",
+     "type": "SOLIDIFY",
+     "thickness": 0.00039999998989515007,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Heel",
+   "collections": [
+    "Hsin.Xin.Clothe_Low"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    0.9999998807907104,
+    0.9999998807907104,
+    0.9999998807907104
+   ],
+   "dimensions": [
+    0.10693676769733429,
+    0.3406064510345459,
+    0.2503383457660675
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Down",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 3382
+   },
+   "modifiers": [
+    {
+     "name": "rig",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "line",
+     "type": "SOLIDIFY",
+     "thickness": 0.00039999998989515007,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Hiar",
+   "collections": [
+    "Hsin.Xin.Hiars"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.24078518152236938,
+    0.6183481812477112,
+    0.7538750767707825
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Hiar",
+    "Hsin.Xin.Hairs_Line"
+   ],
+   "polygons": {
+    "0": 9025
+   },
+   "modifiers": [
+    {
+     "name": "R2T1XinMd10011_LOD0_Skeleton",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "Outline",
+     "type": "SOLIDIFY",
+     "thickness": 0.0005000000237487257,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Pants",
+   "collections": [
+    "Hsin.Xin.Clothe_Low"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    0.9999999403953552,
+    0.9999999403953552,
+    0.9999999403953552
+   ],
+   "dimensions": [
+    0.31102004647254944,
+    0.20540988445281982,
+    0.32936713099479675
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Down_Alpha"
+   ],
+   "polygons": {
+    "0": 689
+   },
+   "modifiers": [
+    {
+     "name": "rig",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Pantyhose",
+   "collections": [
+    "Hsin.Xin.Pantyhose"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.3097110092639923,
+    0.38807788491249084,
+    1.0882726907730103
+   ],
+   "uv": [
+    {
+     "name": "UVMap",
+     "active_render": true
+    },
+    {
+     "name": "UV0",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Pantyhose.Main",
+    "Hsin.Xin.Pantyhose.Body_Line",
+    "Hsin.Xin.Pantyhose.Foot_Line",
+    "P01.Cat",
+    "P02.Mar7th_Cat",
+    "P03.Rabbit_Dark",
+    "P04.Firefly_White",
+    "P05.Evelyn_Flesh",
+    "P06.City_Mix",
+    "P07.Seed_Grey",
+    "P08.Dab_Herta",
+    "P09.Pela_Grey",
+    "P10.Liliko_Black",
+    "P11.Lynae_Leg",
+    "P12.Chisa_Leg",
+    "P13.Vivian_Style",
+    "P14.BlackSwan_Purple",
+    "P15.White_Coco_3",
+    "P16.White_Coco_6",
+    "P17.White_Coco_8",
+    "P18.White_Coco_9",
+    "P19.Rabbit_White",
+    "P20.Yixuan_Mix",
+    "P21.Yunli_Style",
+    "P22.Qingyi_Green",
+    "P23.Cat_Dark",
+    "P24.Dialyn_White",
+    "P25.Truvia",
+    "P26.Moe",
+    "P27.Remielle",
+    "P28.Endmin_Dab",
+    "P29.YiXuan-grey",
+    "P30.Ray-flesh",
+    "P31.mod-a-white",
+    "P32.Odette-white",
+    "PLine.Mix",
+    "PLine.Black",
+    "PLine.Flesh",
+    "PLine.White"
+   ],
+   "polygons": {
+    "0": 4218,
+    "1": 2940,
+    "2": 952
+   },
+   "modifiers": [
+    {
+     "name": "GeometryNodes",
+     "type": "NODES"
+    },
+    {
+     "name": "Rig",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Ring",
+   "collections": [
+    "Hsin.Xin.Clothe_Accs"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    0.9999999403953552,
+    0.9999999403953552,
+    0.9999999403953552
+   ],
+   "dimensions": [
+    0.015590997412800789,
+    0.007165693677961826,
+    0.014818670228123665
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Up",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 80
+   },
+   "modifiers": [
+    {
+     "name": "rig",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "line",
+     "type": "SOLIDIFY",
+     "thickness": 9.999999747378752e-05,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Skirt.Inner",
+   "collections": [
+    "Hsin.Xin.Clothe_Up"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    0.9999998211860657,
+    0.9999998211860657,
+    0.9999998211860657
+   ],
+   "dimensions": [
+    0.42227882146835327,
+    0.30767449736595154,
+    1.0455119609832764
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Up",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 10539
+   },
+   "modifiers": [
+    {
+     "name": "rig",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "line",
+     "type": "SOLIDIFY",
+     "thickness": 0.00039999998989515007,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Skirt.Outside",
+   "collections": [
+    "Hsin.Xin.Clothe_Up"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    0.9999998211860657,
+    0.9999998211860657,
+    0.9999998211860657
+   ],
+   "dimensions": [
+    1.0808937549591064,
+    0.44502297043800354,
+    1.2002795934677124
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Cloth",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 10436
+   },
+   "modifiers": [
+    {
+     "name": "rig",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "line",
+     "type": "SOLIDIFY",
+     "thickness": 0.00039999998989515007,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Skirt_Acc",
+   "collections": [
+    "Hsin.Xin.Clothe_Up"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    0.9999998211860657,
+    0.9999998211860657,
+    0.9999998211860657
+   ],
+   "dimensions": [
+    0.7216084599494934,
+    0.3479354679584503,
+    0.9860941171646118
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Down",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 5796
+   },
+   "modifiers": [
+    {
+     "name": "rig",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "line",
+     "type": "SOLIDIFY",
+     "thickness": 0.00039999998989515007,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Sleeve",
+   "collections": [
+    "Hsin.Xin.Clothe_Arms"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    0.9999999403953552,
+    0.9999999403953552,
+    0.9999999403953552
+   ],
+   "dimensions": [
+    0.6809260249137878,
+    0.6219841837882996,
+    0.4763129949569702
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Cloth",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 7848
+   },
+   "modifiers": [
+    {
+     "name": "rig",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "line",
+     "type": "SOLIDIFY",
+     "thickness": 0.00039999998989515007,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Sleeve_Acc.01",
+   "collections": [
+    "Hsin.Xin.Clothe_Furs"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    0.9999999403953552,
+    0.9999999403953552,
+    0.9999999403953552
+   ],
+   "dimensions": [
+    0.3289996385574341,
+    0.16698601841926575,
+    0.10407508909702301
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Cloth",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 292
+   },
+   "modifiers": [
+    {
+     "name": "rig",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "line",
+     "type": "SOLIDIFY",
+     "thickness": 0.00039999998989515007,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Sleeve_Acc.02",
+   "collections": [
+    "Hsin.Xin.Clothe_Furs"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    0.9999999403953552,
+    0.9999999403953552,
+    0.9999999403953552
+   ],
+   "dimensions": [
+    0.6429680585861206,
+    0.3394661545753479,
+    0.178077831864357
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Cloth",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 2040
+   },
+   "modifiers": [
+    {
+     "name": "rig",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "line",
+     "type": "SOLIDIFY",
+     "thickness": 0.00039999998989515007,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Sleeve_Acc.03",
+   "collections": [
+    "Hsin.Xin.Clothe_Furs"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    0.9999999403953552,
+    0.9999999403953552,
+    0.9999999403953552
+   ],
+   "dimensions": [
+    0.9330402612686157,
+    0.720406174659729,
+    0.48592448234558105
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Tail",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 4326
+   },
+   "modifiers": [
+    {
+     "name": "rig",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "line",
+     "type": "SOLIDIFY",
+     "thickness": 0.00039999998989515007,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Tail",
+   "collections": [
+    "Hsin.Xin.Tail"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.39003464579582214,
+    0.8610568642616272,
+    0.6981170177459717
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Tail",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 5378
+   },
+   "modifiers": [
+    {
+     "name": "R2T1XinMd10011_LOD0_Skeleton",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Tail_Acc",
+   "collections": [
+    "Hsin.Xin.Tail"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.3542468547821045,
+    0.264330118894577,
+    0.3651617765426636
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Cloth",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 720
+   },
+   "modifiers": [
+    {
+     "name": "R2T1XinMd10011_LOD0_Skeleton",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "line",
+     "type": "SOLIDIFY",
+     "thickness": 0.00039999998989515007,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Tattoo.Chest",
+   "collections": [
+    "Hsin.Xin.Tattoo"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.08402832597494125,
+    0.1512252688407898,
+    0.12036101520061493
+   ],
+   "uv": [
+    {
+     "name": "UVMap",
+     "active_render": false
+    },
+    {
+     "name": "UV0",
+     "active_render": false
+    },
+    {
+     "name": "UV_Tatoo.01",
+     "active_render": true
+    },
+    {
+     "name": "UV_Tatoo.02",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Tattoo.Chest"
+   ],
+   "polygons": {
+    "0": 182
+   },
+   "modifiers": [
+    {
+     "name": "Rig",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Tattoo.Hand",
+   "collections": [
+    "Hsin.Xin.Tattoo"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.06247946619987488,
+    0.14849913120269775,
+    0.11113110929727554
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UVMap",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Tattoo.Hand"
+   ],
+   "polygons": {
+    "0": 228
+   },
+   "modifiers": [
+    {
+     "name": "Rig",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Tattoo.Leg",
+   "collections": [
+    "Hsin.Xin.Tattoo"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.17296244204044342,
+    0.3448794484138489,
+    0.5185807943344116
+   ],
+   "uv": [
+    {
+     "name": "UVMap",
+     "active_render": true
+    },
+    {
+     "name": "UV0",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Tattoo.Leg"
+   ],
+   "polygons": {
+    "0": 1620
+   },
+   "modifiers": [
+    {
+     "name": "Rig",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Tongue",
+   "collections": [
+    "Hsin.Xin.Faces"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "dimensions": [
+    0.02420154958963394,
+    0.033933985978364944,
+    0.009737133979797363
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    }
+   ],
+   "materials": [
+    "Hsin.Tongue",
+    "Hsin.Body_Line"
+   ],
+   "polygons": {
+    "0": 220
+   },
+   "modifiers": [
+    {
+     "name": "Rig",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "Subdivision",
+     "type": "SUBSURF"
+    },
+    {
+     "name": "Line",
+     "type": "SOLIDIFY",
+     "thickness": 0.0006000000284984708,
+     "offset": 1.0,
+     "material_offset": 8,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  },
+  {
+   "name": "Hsin.Xin.Wristband",
+   "collections": [
+    "Hsin.Xin.Clothe_Accs"
+   ],
+   "visible": true,
+   "hide_render": false,
+   "scale": [
+    0.9999998807907104,
+    0.9999998807907104,
+    0.9999998807907104
+   ],
+   "dimensions": [
+    0.0429350771009922,
+    0.040890831500291824,
+    0.025457266718149185
+   ],
+   "uv": [
+    {
+     "name": "UV0",
+     "active_render": true
+    },
+    {
+     "name": "UV1",
+     "active_render": false
+    },
+    {
+     "name": "UV2",
+     "active_render": false
+    },
+    {
+     "name": "UV3",
+     "active_render": false
+    }
+   ],
+   "materials": [
+    "Hsin.Xin.Cloth",
+    "Hsin.Clothes_Line"
+   ],
+   "polygons": {
+    "0": 280
+   },
+   "modifiers": [
+    {
+     "name": "rig",
+     "type": "ARMATURE",
+     "vertex_group": ""
+    },
+    {
+     "name": "line",
+     "type": "SOLIDIFY",
+     "thickness": 0.00039999998989515007,
+     "offset": 1.0,
+     "material_offset": 4,
+     "use_flip_normals": true,
+     "use_rim": false,
+     "vertex_group": ""
+    }
+   ]
+  }
+ ],
+ "errors": [],
+ "textureImports": [
+  {
+   "name": "T_R2T1XinMd10011Bangs_HN_Linear.png",
+   "linear": true,
+   "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\textures\\T_R2T1XinMd10011Bangs_HN.png"
+  },
+  {
+   "name": "T_R2T1XinMd10011Bangs_HM_Linear.png",
+   "linear": true,
+   "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\textures\\T_R2T1XinMd10011Bangs_HM.png"
+  },
+  {
+   "name": "T_R2T1XinMd10011Bangs_FTM_Linear.png",
+   "linear": true,
+   "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\textures\\T_R2T1XinMd10011Bangs_FTM.png"
+  },
+  {
+   "name": "T_R2T1XinMd10011Cloth_N_Linear.png",
+   "linear": true,
+   "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\textures\\T_R2T1XinMd10011Cloth_N.png"
+  },
+  {
+   "name": "T_R2T1XinMd10011Cloth_FTM_Linear.png",
+   "linear": true,
+   "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\textures\\T_R2T1XinMd10011Cloth_FTM.png"
+  },
+  {
+   "name": "T_R2T1XinMd10011Down_N_Linear.png",
+   "linear": true,
+   "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\textures\\T_R2T1XinMd10011Down_N.png"
+  },
+  {
+   "name": "T_R2T1XinMd10011Down_FTM_Linear.png",
+   "linear": true,
+   "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\textures\\T_R2T1XinMd10011Down_FTM.png"
+  },
+  {
+   "name": "T_R2T1XinMd10011Face_HET_Linear.png",
+   "linear": true,
+   "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\textures\\T_R2T1XinMd10011Face_HET.png"
+  },
+  {
+   "name": "T_R2T1XinMd10011Hair_HN_Linear.png",
+   "linear": true,
+   "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\textures\\T_R2T1XinMd10011Hair_HN.png"
+  },
+  {
+   "name": "T_R2T1XinMd10011Hair_HM_Linear.png",
+   "linear": true,
+   "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\textures\\T_R2T1XinMd10011Hair_HM.png"
+  },
+  {
+   "name": "T_R2T1XinMd10011Tail_N_Linear.png",
+   "linear": true,
+   "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\textures\\T_R2T1XinMd10011Tail_N.png"
+  },
+  {
+   "name": "T_R2T1XinMd10011Tail_ID_Linear.png",
+   "linear": true,
+   "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\textures\\T_R2T1XinMd10011Tail_ID.png"
+  },
+  {
+   "name": "T_R2T1XinMd10011Up_N_Linear.png",
+   "linear": true,
+   "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\textures\\T_R2T1XinMd10011Up_N.png"
+  },
+  {
+   "name": "T_R2T1XinMd10011Up_FTM_Linear.png",
+   "linear": true,
+   "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\textures\\T_R2T1XinMd10011Up_FTM.png"
+  },
+  {
+   "name": "Body-bake-hand-2_Alpha_Linear.png",
+   "linear": true,
+   "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\textures\\Body-bake-hand-2_Alpha.png"
+  }
+ ]
+}

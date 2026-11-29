@@ -1,0 +1,21 @@
+passed=True
+Height_80 waterWorldHeightFixed=True
+Height_80 cloudWorldHeightFixed=True
+Height_900 waterWorldHeightFixed=True
+Height_900 cloudWorldHeightFixed=True
+Height_3000 waterWorldHeightFixed=True
+Height_3000 cloudWorldHeightFixed=True
+Height_5000 waterWorldHeightFixed=True
+Height_5000 cloudWorldHeightFixed=True
+offsetCloudPixels=72177
+topDownCloudPixels=100451
+Clouds composite over sea from above=True
+fogChangedPixels=28416
+Cloud fog affects distant pixels=True
+Opaque foreground depth preserved=True
+Cloud shader errors zero=True
+Water shader errors zero=True
+Final Play/Stop lifecycle=True
+Final Console errors=0 warnings=0
+Original VolumetricCloud folder changed files=0
+One-click day/night regression=True

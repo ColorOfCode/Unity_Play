@@ -1,0 +1,5 @@
+Installed dedicated TimeOfDay volumetric cloud instance and shader variant.
+Source=Assets/Art/VolumetricCloud/Scene VolumetricCloud.unity
+Source cloud scripts, shaders, materials, scene and prefabs unchanged.
+Existing TimeOfDay curves, lights, fog, camera and water retained.
+Updated inactive one-click template and existing-controller upgrade path.

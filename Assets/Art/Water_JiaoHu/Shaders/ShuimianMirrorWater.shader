@@ -291,6 +291,7 @@ Shader "Shuimian/Mirror Water URP"
 
 			// @Hack: Work around to unity_CameraToWorld._13_23_33 not being set correctly in URP 7.4+
 			float3 _CameraForward;
+			float _ObcTodVolumeCloudsEnabled;
 
 			#include "Assets/Crest/Crest/Shaders/ShaderLibrary/Common.hlsl"
 
@@ -746,6 +747,10 @@ Shader "Shuimian/Mirror Water URP"
 						// Also converge before each camera's far plane, including Scene view.
 						float viewDepth = -TransformWorldToView(input.positionWS_fogFactor.xyz).z;
 						haze = max(haze, smoothstep(_ProjectionParams.z * .65, _ProjectionParams.z * .95, viewDepth));
+						// In the volume-cloud environment sky convergence belongs near the horizon.
+						// Camera altitude alone must not fade the entire downward-facing ocean to sky.
+						if (_ObcTodVolumeCloudsEnabled > .5)
+							haze *= 1-smoothstep(.035,.24,abs(ray.y));
 						col = lerp(col, skyColor, haze);
 					}
 					else col = MixFog(col, input.positionWS_fogFactor.w);

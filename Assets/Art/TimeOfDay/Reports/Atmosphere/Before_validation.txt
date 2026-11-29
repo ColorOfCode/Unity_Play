@@ -1,0 +1,13 @@
+passed=True
+Height_80 waterWorldHeightFixed=True
+Height_80 cloudWorldHeightFixed=True
+Height_900 waterWorldHeightFixed=True
+Height_900 cloudWorldHeightFixed=True
+Height_3000 waterWorldHeightFixed=True
+Height_3000 cloudWorldHeightFixed=True
+Height_5000 waterWorldHeightFixed=True
+Height_5000 cloudWorldHeightFixed=True
+topDownCloudPixels=0
+Opaque foreground depth preserved=True
+Cloud shader errors zero=True
+Water shader errors zero=True

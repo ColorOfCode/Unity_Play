@@ -1,0 +1,36 @@
+TimeOfDay 昼夜体积云接入说明
+
+目标场景：G:\My project\Unity_Play\Assets\Art\TimeOfDay\TimeOfDay Scene.unity
+
+使用
+1. 选中场景中的 TimeOfDay，调整原有 Timeline 查看昼夜变化。
+2. Clouds Background Color：保持原来的太阳高度渐变采样方式，现控制体积云的颜色。
+3. Clouds Background Brightness：保持原来的太阳高度曲线采样方式，现控制体积云亮度。横轴 -1～1 为太阳高度，不是 0～24 小时。
+4. 亮度 0 表示云为黑色，但仍保留云层遮挡与密度；若要无云，请将云实例的 Cloud Coverage 设为 0。
+5. TimeOfDay 子对象 TimeOfDay_VolumetricClouds 上可调整原体积云的高度、密度、质量和 Cloud Movement。模式由昼夜脚本固定为 Volumetric Clouds。
+   这个子对象的 UDS 参数组件保持禁用是正常状态：TimeOfDay 自己负责渲染与运动，只读取原云组件的数据，不需要勾选它。
+6. 运动参数复制自源场景；Cloud Speed 为 0 时不自动移动，可调至 0.35 观察。可选 Clouds Move With Time Of Day 使用现有 Timeline 驱动云相位。
+7. 原主相机、水面、Timeline=15、Progress Time 开关、昼夜颜色曲线、主光、环境光、雾和反射设置均保留。主相机原本位于水面下方，Game 视图以水下画面为主；验收图使用临时相机观察天空，不修改原主相机。
+
+一键搭建
+菜单：Tools > 场景环境搭建 > 昼夜变换_PBR搭建。
+新搭建的昼夜环境自带体积云。已有旧 TimeOfDay 但尚未配置体积云时，会补齐体积云，保留已有昼夜参数。已配置的场景不会重复生成。
+原有撤销／重做仍可恢复完整昼夜与云层层级。
+
+实现与资源
+- TimeOfDay.cs 与 TimeOfDay.VolumetricClouds.cs 负责昼夜接入及颜色／亮度控制。
+- TimeOfDayCloudRendererFeature.cs 由 TimeOfDay 创建和释放，不使用原云脚本的全局渲染实例。
+- 体积云实例、独立材质与 TimeOfDay 专用着色器放在 Assets/Art/TimeOfDay 下。
+- 复用原 VolumetricCloud 的密度逻辑、纹理和未改动的运行脚本。
+- 原 VolumetricCloud 目录的脚本、着色器、材质、预制体、场景均未修改。
+- 关闭 T_Background 的静态云遮罩；原有星空和闪烁通道保留。水面的程序天空入口同步不再显示旧静态云。
+- 仍沿用原体积云的普通透视 URP 渲染范围；未新增反射探针、正交或 XR 体积云渲染。
+
+验证
+午夜、清晨、正午、傍晚的曲线采样与静态云关闭检查通过。
+体积云颜色、亮度实际渲染变化与前景遮挡检查通过。
+云色调整未改变主光、雾、环境光和环境反射数值。
+一键搭建、重复调用、Undo、Redo 检查通过；专用着色器编译错误为 0。
+实际进入 Play、开启 Progress Time、观察傍晚转夜间并退出 Play 的检查通过；最终 Console 错误与警告均为 0。
+项目中验证入口：Tools > 场景环境搭建 > 验证昼夜体积云。
+报告：Assets/Art/TimeOfDay/Reports/validation.txt。

@@ -1,0 +1,123 @@
+Shader "Hsin/Blender/Shared Eyes 04"
+{
+Properties{
+[MainColor] _Tint ("Overall Tint", Color) = (1,1,1,1)
+_LightGain ("Light Response", Range(0,2)) = 1
+_SrcBlend ("Source Blend", Float) = 1
+_DstBlend ("Destination Blend", Float) = 0
+_ZWrite ("Write Depth", Float) = 1
+_Cull ("Cull Mode", Float) = 0
+_AlphaClip ("Alpha Clip", Float) = 0
+_Cutoff ("Alpha Cutoff", Range(0,1)) = 0.1
+[HideInInspector] _DefaultUV ("Default UV Channel", Float) = 0
+[HideInInspector] _BoundsMin ("Bounds Min", Vector) = (0,0,0,0)
+[HideInInspector] _BoundsSize ("Bounds Size", Vector) = (1,1,1,0)
+[HideInInspector] _HeadForward ("Head Forward", Vector) = (0,0,1,0)
+[HideInInspector] _HeadRight ("Head Right", Vector) = (1,0,0,0)
+[HideInInspector] _P0("Node _P0",Vector)=(1.5,0,0,0)
+_Tex0("T_R2T1XinMd10011Eye_D.png",2D)="white"{}
+}
+SubShader{Tags{"RenderPipeline"="UniversalPipeline" "RenderType"="Opaque" "Queue"="Geometry"}
+HLSLINCLUDE
+#include "HsinNodeRuntime.hlsl"
+CBUFFER_START(UnityPerMaterial)
+float4 _Tint,_BoundsMin,_BoundsSize,_HeadForward,_HeadRight;
+float _LightGain,_SrcBlend,_DstBlend,_ZWrite,_Cull,_AlphaClip,_Cutoff,_DefaultUV;
+float4 _P0;
+CBUFFER_END
+TEXTURE2D(_Tex0);
+
+HSVaryings HSVert(HSAttributes v){HSVaryings o=(HSVaryings)0;UNITY_SETUP_INSTANCE_ID(v);UNITY_TRANSFER_INSTANCE_ID(v,o);UNITY_INITIALIZE_VERTEX_OUTPUT_STEREO(o);VertexPositionInputs p=GetVertexPositionInputs(v.positionOS.xyz);o.positionCS=p.positionCS;o.posWS=p.positionWS;o.posOS=v.positionOS.xyz;o.N=TransformObjectToWorldNormal(v.normalOS);o.T=half4(TransformObjectToWorldDir(v.tangentOS.xyz),v.tangentOS.w*GetOddNegativeScale());o.uv01=float4(v.uv0,v.uv1);o.uv23=float4(v.uv2,v.uv3);o.uv4=v.uv4;o.color=v.color;o.fog=ComputeFogFactor(p.positionCS.z);return o;}
+HSContext HSCtx(HSVaryings i,bool front){HSContext c=(HSContext)0;c.uv0=i.uv01.xy;c.uv1=i.uv01.zw;c.uv2=i.uv23.xy;c.uv3=i.uv23.zw;c.uv4=i.uv4;c.posWS=i.posWS;c.posOS=i.posOS;c.N=normalize(i.N)*(front?1:-1);c.geoN=c.N;c.T=normalize(i.T.xyz);c.B=cross(c.N,c.T)*i.T.w;c.V=GetWorldSpaceNormalizeViewDir(c.posWS);c.L=normalize(_MainLightPosition.xyz);c.viewRay=mul((float3x3)UNITY_MATRIX_V,-c.V);c.generated=(i.posOS-_BoundsMin.xyz)/HSNonZero3(_BoundsSize.xyz);c.color=i.color;c.backface=front?0:1;c.screenUV=GetNormalizedScreenSpaceUV(i.positionCS);c.ao=1;c.localShadow=HsinHairLocalShadow(c.posWS,c.geoN);
+#if defined(_SCREEN_SPACE_OCCLUSION)
+c.ao=GetScreenSpaceAmbientOcclusion(c.screenUV).indirectAmbientOcclusion;
+#endif
+return c;}
+float3 _LightDirection,_LightPosition;
+HSVaryings HSShadowVert(HSAttributes v){HSVaryings o=HSVert(v);float3 ld=_LightDirection;
+#if defined(_CASTING_PUNCTUAL_LIGHT_SHADOW)
+ld=normalize(_LightPosition-o.posWS);
+#endif
+o.positionCS=TransformWorldToHClip(ApplyShadowBias(o.posWS,normalize(o.N),ld));
+#if UNITY_REVERSED_Z
+o.positionCS.z=min(o.positionCS.z,UNITY_NEAR_CLIP_VALUE);
+#else
+o.positionCS.z=max(o.positionCS.z,UNITY_NEAR_CLIP_VALUE);
+#endif
+return o;}
+
+#ifndef HSIsShadow
+#define HSIsShadow 0.0
+#endif
+#include "Graph_87ed808c05c2.hlsl"
+
+half4 HSFrag(HSVaryings i,bool front:SV_IsFrontFace):SV_Target{UNITY_SETUP_INSTANCE_ID(i);UNITY_SETUP_STEREO_EYE_INDEX_POST_VERTEX(i);float4 s=HSGraph(HSCtx(i,front));if(_AlphaClip>0.5)clip(s.a-_Cutoff);else clip(s.a-0.0001);float3 color=s.rgb/max(s.a,0.0001)*_Tint.rgb*_LightGain;return half4(MixFog(color,i.fog),saturate(s.a*_Tint.a));}
+half4 HSDepth(HSVaryings i,bool front:SV_IsFrontFace):SV_Target{float4 s=HSGraph(HSCtx(i,front));clip(s.a-max(_Cutoff,0.01));return 0;}
+half4 HSNormals(HSVaryings i,bool front:SV_IsFrontFace):SV_Target{float4 s=HSGraph(HSCtx(i,front));clip(s.a-max(_Cutoff,0.01));float3 n=normalize(i.N)*(front?1:-1);
+#if defined(_GBUFFER_NORMALS_OCT)
+return half4(PackFloat2To888(saturate(PackNormalOctQuadEncode(n)*0.5+0.5)),0);
+#else
+return half4(n,0);
+#endif
+}
+
+HSVaryings HSCharacterShadowVert(HSAttributes v){HSVaryings o=HSVert(v);o.positionCS=mul(_HsinHairLocalRasterVP,float4(o.posWS,1));return o;}
+float4 HSCharacterShadowFrag(HSVaryings i,bool front:SV_IsFrontFace):SV_Target{
+ float alpha=saturate(HSGraph(HSCtx(i,front)).a*_Tint.a);
+ if(_AlphaClip>.5)clip(alpha-max(_Cutoff,.01));else clip(alpha-.01);
+ // Stable light-space coverage for transparent hair/tattoos, matching transparent shadows.
+ if(_AlphaClip<.5 && alpha<.999){float2 p=floor(i.positionCS.xy);float threshold=frac(52.9829189*frac(dot(p,float2(.06711056,.00583715))));clip(alpha-threshold);}
+ float depth=dot(_HsinHairLocalRasterDepthPlane,float4(i.posWS,1));
+ // Slope-scale caster offset uses the actual rasterized surface, independent of artist-edited toon normals.
+ depth+=4.0*max(abs(ddx(depth)),abs(ddy(depth)));depth=saturate(depth);return float4(depth,lerp(depth,1.0,_HsinCharacterCasterIsFace),0,0);
+}
+
+ENDHLSL
+
+Pass{Name "CharacterLocalShadow" Tags{"LightMode"="HsinCharacterLocalShadow"} Cull Off ZWrite Off ZTest Always Blend One One BlendOp Min ColorMask RG
+HLSLPROGRAM
+#pragma target 4.5
+#pragma vertex HSCharacterShadowVert
+#pragma fragment HSCharacterShadowFrag
+#pragma multi_compile_instancing
+ENDHLSL}
+
+Pass{Name "Forward" Tags{"LightMode"="UniversalForwardOnly"} Cull[_Cull] ZWrite[_ZWrite] Blend[_SrcBlend][_DstBlend]
+HLSLPROGRAM
+#pragma target 4.5
+#pragma vertex HSVert
+#pragma fragment HSFrag
+#pragma multi_compile_instancing
+#pragma multi_compile_fog
+#pragma multi_compile _ _MAIN_LIGHT_SHADOWS _MAIN_LIGHT_SHADOWS_CASCADE _MAIN_LIGHT_SHADOWS_SCREEN
+#pragma multi_compile _ _ADDITIONAL_LIGHTS_VERTEX _ADDITIONAL_LIGHTS
+#pragma multi_compile_fragment _ _ADDITIONAL_LIGHT_SHADOWS
+#pragma multi_compile_fragment _ _SHADOWS_SOFT
+#pragma multi_compile_fragment _ _SCREEN_SPACE_OCCLUSION
+#pragma multi_compile_fragment _ _REFLECTION_PROBE_BLENDING
+#pragma multi_compile_fragment _ _REFLECTION_PROBE_BOX_PROJECTION
+ENDHLSL}
+Pass{Name "ShadowCaster" Tags{"LightMode"="ShadowCaster"} Cull[_Cull] ZWrite On ColorMask 0
+HLSLPROGRAM
+#pragma target 4.5
+#pragma vertex HSShadowVert
+#pragma fragment HSDepth
+#pragma multi_compile_instancing
+#pragma multi_compile_vertex _ _CASTING_PUNCTUAL_LIGHT_SHADOW
+ENDHLSL}
+Pass{Name "DepthOnly" Tags{"LightMode"="DepthOnly"} Cull[_Cull] ZWrite On ColorMask 0
+HLSLPROGRAM
+#pragma target 4.5
+#pragma vertex HSVert
+#pragma fragment HSDepth
+#pragma multi_compile_instancing
+ENDHLSL}
+Pass{Name "DepthNormals" Tags{"LightMode"="DepthNormals"} Cull[_Cull] ZWrite On
+HLSLPROGRAM
+#pragma target 4.5
+#pragma vertex HSVert
+#pragma fragment HSNormals
+#pragma multi_compile_instancing
+#pragma multi_compile_fragment _ _GBUFFER_NORMALS_OCT
+ENDHLSL}
+}FallBack Off}

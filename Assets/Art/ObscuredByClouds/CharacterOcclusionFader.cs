@@ -98,7 +98,8 @@ namespace ObscuredByClouds.Gameplay
             return (shader.FindPropertyIndex("_OcclusionOpacity")>=0&&(states||custom))||
                 (states&&shader.FindPropertyIndex("_Surface")>=0&&shader.FindPropertyIndex("_BaseColor")>=0);
         }
-        void OnEnable(){view=GetComponent<Camera>();nextDiscovery=nextCheck=0;}
+        void OnEnable(){view=GetComponent<Camera>();nextDiscovery=nextCheck=0;StartOcclusionPrewarm();}
+        void Start(){ResolveTarget();RefreshObjects();nextDiscovery=Time.unscaledTime+Mathf.Max(.2f,discoveryInterval);}
         void OnValidate(){restoreCoverage=Mathf.Min(restoreCoverage,triggerCoverage);characterHeight=Mathf.Max(0,characterHeight);characterWidth=Mathf.Max(0,characterWidth);}
         void LateUpdate()
         {
@@ -160,11 +161,12 @@ namespace ObscuredByClouds.Gameplay
             {
                 bool same=existing.renderers.Length==group.renderers.Length&&existing.configurationSignature==group.configurationSignature;
                 for(int i=0;same&&i<group.renderers.Length;i++)same=existing.renderers[i]==group.renderers[i];
-                if(same)return;
+                if(same){PrewarmGroup(existing);return;}
                 group.opacity=existing.opacity;group.wanted=existing.wanted;Release(existing);
                 groups[root]=group;
             }
             else groups.Add(root,group);
+            PrewarmGroup(group);
         }
         [ContextMenu("重新扫描遮挡模型")]
         public void RefreshObjects()
@@ -403,6 +405,7 @@ namespace ObscuredByClouds.Gameplay
         {foreach(var group in AllFadeGroups()){group.wanted=false;group.opacity=1;group.clearSince=-1;Restore(group);if(group.terrainTree!=null)RestoreTreeVisual(group);}CurrentCoverage=0;IsOccluded=false;blockedSince=clearSince=-1;FadedObjectCount=0;}
         void OnDisable()
         {
+            StopOcclusionPrewarm();
             ResetVisibility();foreach(var group in groups.Values)Release(group);groups.Clear();geometries.Clear();
             ReleaseTerrainTrees();
             Scene previousScene=queryScene;queryScene=default;

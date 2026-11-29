@@ -29,6 +29,7 @@ Shader "ObscuredByClouds/Permanent Fog Of War"
             HLSLPROGRAM
             #pragma vertex vert
             #pragma fragment frag
+            #pragma multi_compile_fog
             #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
             #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/DeclareDepthTexture.hlsl"
             TEXTURE2D(_NoiseTex); SAMPLER(sampler_NoiseTex);
@@ -41,11 +42,12 @@ Shader "ObscuredByClouds/Permanent Fog Of War"
             float4 _MapBounds;
             float _FogTime;
             struct Attributes { float4 positionOS : POSITION; };
-            struct Varyings { float4 positionCS : SV_POSITION; float3 positionWS : TEXCOORD0; };
+            struct Varyings { float4 positionCS : SV_POSITION; float3 positionWS : TEXCOORD0; half fogFactor : TEXCOORD1; };
             Varyings vert(Attributes v)
             {
                 Varyings o; o.positionWS = TransformObjectToWorld(v.positionOS.xyz);
-                o.positionCS = TransformWorldToHClip(o.positionWS); return o;
+                o.positionCS = TransformWorldToHClip(o.positionWS);
+                o.fogFactor = ComputeFogFactor(o.positionCS.z); return o;
             }
             half4 frag(Varyings input) : SV_Target
             {
@@ -75,6 +77,7 @@ Shader "ObscuredByClouds/Permanent Fog Of War"
                 float b = SAMPLE_TEXTURE2D(_NoiseTex,sampler_NoiseTex,uv*_LayerScale+_FlowB.xy*_FogTime+0.37).r;
                 float n = saturate(((a+b)*0.5-0.5)*_NoiseContrast+0.5+_NoiseBrightness);
                 half3 color = lerp(_ShadowColor.rgb,_CloudColor.rgb,smoothstep(0,1,n));
+                color = MixFog(color,input.fogFactor);
                 return half4(color,(1-explored)*heightVisibility*_Opacity);
             }
             ENDHLSL

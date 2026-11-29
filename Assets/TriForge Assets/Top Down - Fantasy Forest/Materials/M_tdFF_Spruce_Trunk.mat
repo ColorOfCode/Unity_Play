@@ -112,13 +112,18 @@ Material:
     - _GlossyReflections: 1
     - _GradientPosition: 2.93
     - _GradientUV: 0
+    - _IndirectLightStrength: 1
     - _MainTextureBrightness: 1
     - _Metallic: 0
     - _Mode: 0
     - _NormalIntensity: 1
+    - _OcclusionDstBlend: 0
+    - _OcclusionOpacity: 1
+    - _OcclusionSrcBlend: 1
     - _OcclusionStrength: 1
+    - _OcclusionZWrite: 1
     - _Parallax: 0.02
-    - _Smoothness: 1
+    - _Smoothness: 0
     - _SmoothnessTextureChannel: 0
     - _SpecularHighlights: 1
     - _SrcBlend: 1

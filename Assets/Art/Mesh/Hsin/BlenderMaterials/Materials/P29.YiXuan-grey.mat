@@ -1,0 +1,70 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: P29.YiXuan-grey
+  m_Shader: {fileID: 4800000, guid: f2a8ca52b5f41c344aeee69b3fdf65f5, type: 3}
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2450
+  stringTagMap:
+    RenderType: TransparentCutout
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Tex0:
+        m_Texture: {fileID: 2800000, guid: 3434f027a3d99f840ba874542730ac98, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Tex1:
+        m_Texture: {fileID: 2800000, guid: e7b2893ff3b7c804ea5b8886bf1f7a50, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Tex2:
+        m_Texture: {fileID: 2800000, guid: 04ba34675d8adb54b8d822eea0d448f5, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Tex3:
+        m_Texture: {fileID: 2800000, guid: 650c322c62fda9c4789a931d9aa092fe, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AlphaClip: 1
+    - _Cull: 2
+    - _Cutoff: 0.1
+    - _DefaultUV: 0
+    - _DstBlend: 0
+    - _LightGain: 1
+    - _SrcBlend: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _BoundsMin: {r: 0, g: 0, b: 0, a: 0}
+    - _BoundsSize: {r: 1, g: 1, b: 1, a: 0}
+    - _HeadForward: {r: 0, g: 0, b: 1, a: 0}
+    - _HeadRight: {r: 1, g: 0, b: 0, a: 0}
+    - _P0: {r: 0, g: 0, b: 0, a: 0}
+    - _P1: {r: 1, g: 0, b: 0, a: 0}
+    - _P10: {r: 1, g: 0, b: 0, a: 0}
+    - _P11: {r: 0.5, g: 0, b: 0, a: 0}
+    - _P12: {r: 0.5, g: 0, b: 0, a: 0}
+    - _P13: {r: 0.5, g: 0, b: 0, a: 0}
+    - _P2: {r: 1.5, g: 0, b: 0, a: 0}
+    - _P3: {r: 1, g: 0, b: 0, a: 0}
+    - _P4: {r: 0.5, g: 0, b: 0, a: 0}
+    - _P5: {r: 1, g: 1, b: 1, a: 1}
+    - _P6: {r: 0, g: 0, b: 0, a: 0}
+    - _P7: {r: 0, g: 0, b: 0, a: 0}
+    - _P8: {r: 0, g: 0, b: 0, a: 0}
+    - _P9: {r: 0.5, g: 0, b: 0, a: 0}
+    - _Tint: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []

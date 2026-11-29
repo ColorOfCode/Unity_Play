@@ -229,7 +229,11 @@ namespace Shuimian.Gameplay
             }
             reflection.projectionMatrix = projection;
             reflection.projectionMatrix = reflection.CalculateObliqueMatrix(clipPlane);
-            reflection.cullingMatrix = reflection.projectionMatrix * reflection.worldToCameraMatrix;
+            // Oblique near clipping can put far-plane corners behind the eye at
+            // grazing angles. Unity 2021's native culling then reports an invalid
+            // view frustum. Cull conservatively with the original expanded frustum;
+            // the GPU still clips reflected geometry against the water plane.
+            reflection.cullingMatrix = projection * reflection.worldToCameraMatrix;
 
             bool oldCulling = GL.invertCulling;
             bool oldVisibility = surface.forceRenderingOff;

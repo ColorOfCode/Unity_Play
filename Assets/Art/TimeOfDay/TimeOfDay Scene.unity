@@ -15,14 +15,14 @@ RenderSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 9
   m_Fog: 1
-  m_FogColor: {r: 0.4735905, g: 0.79703116, b: 0.95664686, a: 1}
+  m_FogColor: {r: 0.9994632, g: 0.91685855, b: 0.59396183, a: 1}
   m_FogMode: 1
   m_FogDensity: 0.001
   m_LinearFogStart: 58
   m_LinearFogEnd: 250
-  m_AmbientSkyColor: {r: 0.21000691, g: 0.48811215, b: 0.9657578, a: 1}
-  m_AmbientEquatorColor: {r: 0.8525388, g: 0.8541455, b: 0.8691822, a: 1}
-  m_AmbientGroundColor: {r: 0.04296378, g: 0.22383265, b: 0, a: 1}
+  m_AmbientSkyColor: {r: 0.22157907, g: 0.51401603, b: 0.9993643, a: 1}
+  m_AmbientEquatorColor: {r: 0.8995169, g: 0.8994746, b: 0.89942807, a: 1}
+  m_AmbientGroundColor: {r: 0.045331243, g: 0.23571135, b: 0, a: 1}
   m_AmbientIntensity: 1
   m_AmbientMode: 1
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
@@ -35,7 +35,7 @@ RenderSettings:
   m_DefaultReflectionMode: 0
   m_DefaultReflectionResolution: 128
   m_ReflectionBounces: 1
-  m_ReflectionIntensity: 0.746875
+  m_ReflectionIntensity: 0.99907
   m_CustomReflection: {fileID: 0}
   m_Sun: {fileID: 3349837600724299016}
   m_UseRadianceAmbientProbe: 0
@@ -122,6 +122,108 @@ NavMeshSettings:
     debug:
       m_Flags: 0
   m_NavMeshData: {fileID: 0}
+--- !u!1001 &299391240
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    m_TransformParent: {fileID: 3349837601680703464}
+    m_Modifications:
+    - target: {fileID: 7618682174244533954, guid: d2c181fc7ec08e14a87e1ac769a92281,
+        type: 3}
+      propertyPath: sun
+      value: 
+      objectReference: {fileID: 3349837600724299016}
+    - target: {fileID: 7618682174244533954, guid: d2c181fc7ec08e14a87e1ac769a92281,
+        type: 3}
+      propertyPath: m_Enabled
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7618682174244533954, guid: d2c181fc7ec08e14a87e1ac769a92281,
+        type: 3}
+      propertyPath: densityMultiplier
+      value: 0.157
+      objectReference: {fileID: 0}
+    - target: {fileID: 9011992522901580158, guid: d2c181fc7ec08e14a87e1ac769a92281,
+        type: 3}
+      propertyPath: m_Name
+      value: TimeOfDay_VolumetricClouds
+      objectReference: {fileID: 0}
+    - target: {fileID: 9186573013097994594, guid: d2c181fc7ec08e14a87e1ac769a92281,
+        type: 3}
+      propertyPath: m_RootOrder
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9186573013097994594, guid: d2c181fc7ec08e14a87e1ac769a92281,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9186573013097994594, guid: d2c181fc7ec08e14a87e1ac769a92281,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9186573013097994594, guid: d2c181fc7ec08e14a87e1ac769a92281,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9186573013097994594, guid: d2c181fc7ec08e14a87e1ac769a92281,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 9186573013097994594, guid: d2c181fc7ec08e14a87e1ac769a92281,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9186573013097994594, guid: d2c181fc7ec08e14a87e1ac769a92281,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9186573013097994594, guid: d2c181fc7ec08e14a87e1ac769a92281,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9186573013097994594, guid: d2c181fc7ec08e14a87e1ac769a92281,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9186573013097994594, guid: d2c181fc7ec08e14a87e1ac769a92281,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 9186573013097994594, guid: d2c181fc7ec08e14a87e1ac769a92281,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+  m_SourcePrefab: {fileID: 100100000, guid: d2c181fc7ec08e14a87e1ac769a92281, type: 3}
+--- !u!114 &299391241 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 7618682174244533954, guid: d2c181fc7ec08e14a87e1ac769a92281,
+    type: 3}
+  m_PrefabInstance: {fileID: 299391240}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 0
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 23aa8eaaf1a7fd444a0f48a4b7814994, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!4 &299391242 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 9186573013097994594, guid: d2c181fc7ec08e14a87e1ac769a92281,
+    type: 3}
+  m_PrefabInstance: {fileID: 299391240}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1001 &1836063861
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -129,6 +231,11 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 3945987813466272795, guid: 70e862bb70ce4f14f9bd92168bf4a781,
+        type: 3}
+      propertyPath: horizonBlendStart
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 3945987813466272796, guid: 70e862bb70ce4f14f9bd92168bf4a781,
         type: 3}
       propertyPath: m_RootOrder
@@ -191,6 +298,12 @@ PrefabInstance:
       objectReference: {fileID: 0}
     m_RemovedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: 70e862bb70ce4f14f9bd92168bf4a781, type: 3}
+--- !u!4 &1836063862 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 3945987813466272796, guid: 70e862bb70ce4f14f9bd92168bf4a781,
+    type: 3}
+  m_PrefabInstance: {fileID: 1836063861}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &1955167607
 GameObject:
   m_ObjectHideFlags: 0
@@ -320,7 +433,7 @@ Light:
   serializedVersion: 10
   m_Type: 1
   m_Shape: 0
-  m_Color: {r: 1, g: 0.9460222, b: 0.8267335, a: 1}
+  m_Color: {r: 1, g: 0.96664214, b: 0.8913129, a: 1}
   m_Intensity: 4
   m_Range: 10
   m_SpotAngle: 30
@@ -366,7 +479,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_BoundingSphereOverride: {x: NaN, y: 0, z: 0, w: 1e-45}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -396,7 +509,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 3349837600724299017}
-  m_LocalRotation: {x: 0.16925369, y: -0.7091362, z: 0.1818978, w: 0.6598426}
+  m_LocalRotation: {x: -0.109162614, y: 0.8883352, z: -0.34875345, w: -0.27805603}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -454,6 +567,7 @@ Transform:
   m_ConstrainProportionsScale: 0
   m_Children:
   - {fileID: 3349837600724299019}
+  - {fileID: 299391242}
   m_Father: {fileID: 0}
   m_RootOrder: 1
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
@@ -474,7 +588,7 @@ MonoBehaviour:
   MoonTexture: {fileID: 2800000, guid: 6b72a2244a564d94ba6c61eb96130094, type: 3}
   SunMoonAngleAdjust: -5
   UseTimeline: 1
-  Timeline: 15
+  Timeline: 12.13
   TimelineOffset: -12
   ProgressTime: 0
   TimelineSpeed: 1
@@ -1002,7 +1116,7 @@ MonoBehaviour:
   DayAmbientGround: {r: 0.045355592, g: 0.23584902, b: 0, a: 1}
   NightAmbientBrightness: 0.15
   ControlFog: 1
-  DayFogColor: {r: 0.49995545, g: 0.83981943, b: 0.9905658, a: 1}
+  DayFogColor: {r: 1, g: 0.91739404, b: 0.5943395, a: 1}
   GlobalFogStrength: 1
   GlobalAmbientLightStrength: 1
   AmbientLightByTimeline:
@@ -1224,3 +1338,8 @@ MonoBehaviour:
   baselineFogDensity: 0.001
   baselineFogStart: 58
   baselineFogEnd: 250
+  VolumetricClouds: {fileID: 299391241}
+  CloudFogStrength: 1
+  CloudFogDistanceScale: 65
+  CloudFogHeight: 1800
+  CloudSeaSurface: {fileID: 1836063862}

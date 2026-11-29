@@ -1,5 +1,6 @@
 using UnityEngine;
 using UnityEngine.Rendering;
+using UnityEngine.Serialization;
 #if UNITY_EDITOR
 using UnityEditor;
 using UnityEditor.SceneManagement;
@@ -7,10 +8,10 @@ using UnityEditor.SceneManagement;
 
 namespace ObscuredByClouds.Gameplay
 {
-    /// <summary>Original procedural sky features, driven by one directional light without cloud-plugin or timeline effects.</summary>
+    /// <summary>Procedural day/night sky and volumetric clouds, driven by one directional light.</summary>
     [ExecuteAlways, DisallowMultipleComponent]
     [AddComponentMenu("ObscuredByClouds/Time Of Day 昼夜变化")]
-    public sealed class TimeOfDay : MonoBehaviour
+    public sealed partial class TimeOfDay : MonoBehaviour
     {
         [Header("天空与唯一平行光")]
         public Material SkyboxMaterial;
@@ -46,8 +47,10 @@ namespace ObscuredByClouds.Gameplay
         [GradientUsage(true)] public Gradient StarsColor = new Gradient();
         [Min(0)] public float StarsIntensity = 100f;
         public Vector2 StarTilling = new Vector2(2, 2);
-        [Header("T_Background 静态云层")]
+        [Header("体积云昼夜颜色")]
+        [Tooltip("按太阳高度采样，控制体积云颜色；不影响天空、太阳、月亮或主光颜色。")]
         [GradientUsage(true)] public Gradient CloudsBackgroundColor = new Gradient();
+        [Tooltip("横轴为太阳高度 -1～1，纵轴为体积云亮度倍率；0 为黑色云，保持云的遮挡与密度。")]
         public AnimationCurve CloudsBackgroundBrightness = AnimationCurve.Linear(-1, .5f, 1, .5f);
         [Header("主光与环境光")]
         public bool ControlLighting = true;
@@ -62,7 +65,19 @@ namespace ObscuredByClouds.Gameplay
         [Range(0, 1)] public float NightAmbientBrightness = .15f;
         [Header("雾效控制")]
         public bool ControlFog = true;
-        public Color DayFogColor;
+        [FormerlySerializedAs("DayFogColor"), SerializeField, HideInInspector]
+        Color legacyDayFogColor;
+        [InspectorName("Day Fog Color"), GradientUsage(true)]
+        [Tooltip("与 Zenith Color 一样按太阳高度采样：左端为夜间，中部约为日出/日落，右端为白天。首次升级复制 Zenith Color，此后可独立编辑雾色；颜色直接用于雾，不再额外叠加环境光染色。需启用 Control Lighting 和 Control Fog。")]
+        public Gradient DayFogColorGradient = new Gradient();
+        [SerializeField, HideInInspector] bool fogColorGradientInitialized;
+        [InspectorName("Start（雾起始距离）"), Min(0)]
+        [Tooltip("对应 Lighting / Environment 的 Fog Start，单位为米；线性雾从这里开始。首次接入沿用场景原值。")]
+        public float FogStartDistance = 58f;
+        [InspectorName("End（雾结束距离）"), Min(0)]
+        [Tooltip("对应 Lighting / Environment 的 Fog End，单位为米；整体雾效强度为 1 时与 Environment 一致，大于 1 时缩短雾的过渡距离。Start / End 仅对 Linear 雾模式生效。")]
+        public float FogEndDistance = 250f;
+        [SerializeField, HideInInspector] bool fogDistancesInitialized;
         [InspectorName("整体雾效强度")]
         [Tooltip("以接入时场景的雾设置为基准：1 保持原效果，0 关闭雾，大于 1 增强雾。线性雾保持起点并缩短过渡距离，指数雾增加密度。需启用 Control Lighting 和 Control Fog。")]
         [Min(0)] public float GlobalFogStrength = 1f;
@@ -136,7 +151,10 @@ namespace ObscuredByClouds.Gameplay
         }
         void OnValidate()
         {
+            EnsureFogColorGradient();
             Timeline = Mathf.Repeat(Timeline, 24);
+            FogStartDistance = Mathf.Max(0, FogStartDistance);
+            FogEndDistance = Mathf.Max(FogStartDistance + .01f, FogEndDistance);
 #if UNITY_EDITOR
             EditorApplication.delayCall -= RefreshEditorLighting;
             EditorApplication.delayCall += RefreshEditorLighting;
@@ -147,6 +165,8 @@ namespace ObscuredByClouds.Gameplay
         {
             if (!this || !isActiveAndEnabled || EditorApplication.isPlayingOrWillChangePlaymode
                 || EditorUtility.IsPersistent(this) || PrefabStageUtility.GetPrefabStage(gameObject) != null) return;
+            // Material GI responds immediately even when cubemap refresh is disabled.
+            ApplyIndirectLightControl();
             if (!ShouldUpdateEnvironment() || !SunLight || !SkyboxMaterial) return;
             var light = SunLight.GetComponent<Light>();
             if (light && light.type == LightType.Directional) RefreshEditorLighting();
@@ -166,6 +186,20 @@ namespace ObscuredByClouds.Gameplay
         }
         static Vector4 Rgb(Color c) => new Vector4(c.r, c.g, c.b, c.a);
         static Color Ratio(Color value, Color reference) => new Color(value.r / Mathf.Max(.02f, reference.r), value.g / Mathf.Max(.02f, reference.g), value.b / Mathf.Max(.02f, reference.b));
+        void EnsureFogColorGradient()
+        {
+            if (fogColorGradientInitialized && DayFogColorGradient != null) return;
+            DayFogColorGradient = new Gradient();
+            if (ZenithColor != null)
+            {
+                DayFogColorGradient.SetKeys(ZenithColor.colorKeys, ZenithColor.alphaKeys);
+                DayFogColorGradient.mode = ZenithColor.mode;
+            }
+            else
+                DayFogColorGradient.SetKeys(new[] { new GradientColorKey(legacyDayFogColor, 0), new GradientColorKey(legacyDayFogColor, 1) },
+                    new[] { new GradientAlphaKey(1, 0), new GradientAlphaKey(1, 1) });
+            fogColorGradientInitialized = true;
+        }
         void ApplyFog(Color color)
         {
             if (!fogBaselineInitialized)
@@ -174,20 +208,42 @@ namespace ObscuredByClouds.Gameplay
                 baselineFogStart = RenderSettings.fogStartDistance; baselineFogEnd = RenderSettings.fogEndDistance;
                 fogBaselineInitialized = true;
             }
+            if (!fogDistancesInitialized)
+            {
+                FogStartDistance = Mathf.Max(0, baselineFogStart);
+                FogEndDistance = Mathf.Max(FogStartDistance + .01f, baselineFogEnd);
+                fogDistancesInitialized = true;
+            }
+            float start = Mathf.Max(0, FogStartDistance), end = Mathf.Max(start + .01f, FogEndDistance);
             float strength = Mathf.Max(0, GlobalFogStrength);
             RenderSettings.fog = baselineFogEnabled && strength > 0;
             RenderSettings.fogDensity = baselineFogDensity * strength;
-            RenderSettings.fogStartDistance = baselineFogStart;
+            RenderSettings.fogStartDistance = start;
             RenderSettings.fogEndDistance = RenderSettings.fogMode == FogMode.Linear && strength > 0
-                ? baselineFogStart + (baselineFogEnd - baselineFogStart) / Mathf.Max(.0001f, strength) : baselineFogEnd;
+                ? start + (end - start) / Mathf.Max(.0001f, strength) : end;
             RenderSettings.fogColor = color;
+        }
+        void ApplyIndirectLightControl()
+        {
+            CurrentIndirectLightStrength = 1f;
+            if (ControlIndirectLighting)
+            {
+                float strength = Mathf.Max(0, GlobalIndirectLightStrength);
+                float curve = Mathf.Max(0, IndirectLightByTimeline != null ? IndirectLightByTimeline.Evaluate(Mathf.Repeat(Timeline, 24)) : 1f);
+                CurrentIndirectLightStrength = strength > 0 && curve > 0 ? strength * curve : 0f;
+            }
+            Shader.SetGlobalVector("_OBCIndirectLightControl", new Vector4(ControlIndirectLighting ? 1f : 0f, CurrentIndirectLightStrength, 0, 0));
         }
         public void ApplyTimeOfDay()
         {
-            if (!isActiveAndEnabled || !SunLight || !SkyboxMaterial) return;
+            EnsureFogColorGradient();
+            if (!isActiveAndEnabled) return;
 #if UNITY_EDITOR
             if (EditorUtility.IsPersistent(this) || PrefabStageUtility.GetPrefabStage(gameObject) != null) return;
 #endif
+            // Publishing the material multiplier does not require a skybox or main light.
+            ApplyIndirectLightControl();
+            if (!SunLight || !SkyboxMaterial) return;
             var light = SunLight.GetComponent<Light>();
             if (!light || light.type != LightType.Directional) return;
             if (!UseTimeline && (!manualInitialized || Quaternion.Angle(SunLight.rotation, lastAppliedRotation) > .01f))
@@ -201,9 +257,6 @@ namespace ObscuredByClouds.Gameplay
             float dayReference = .5f + maximumElevation * .5f;
             float daylight = Mathf.SmoothStep(0, 1, Mathf.InverseLerp(-.15f, .25f, SunElevation));
             RenderSettings.skybox = SkyboxMaterial;
-            CurrentIndirectLightStrength = ControlIndirectLighting
-                ? Mathf.Max(0, GlobalIndirectLightStrength) * Mathf.Max(0, IndirectLightByTimeline != null ? IndirectLightByTimeline.Evaluate(Mathf.Repeat(Timeline, 24)) : 1f) : 1f;
-            Shader.SetGlobalVector("_OBCIndirectLightControl", new Vector4(ControlIndirectLighting ? 1f : 0f, CurrentIndirectLightStrength, 0, 0));
             Shader.SetGlobalFloat("_ObcTodEnabled", 1);
             Color horizon = HorizonColor.Evaluate(elevation01), zenith = ZenithColor.Evaluate(elevation01);
             Color sunColor = SunColor.Evaluate(elevation01), moonColor = MoonColor.Evaluate(elevation01);
@@ -222,7 +275,9 @@ namespace ObscuredByClouds.Gameplay
             Shader.SetGlobalVector("_ObcTodScatterParams", new Vector4(SunScattering, MoonScattering, sunIntensity, moonIntensity));
             Shader.SetGlobalVector("_ObcTodStars", Rgb(stars * Mathf.Max(0, StarsIntensity)));
             Shader.SetGlobalVector("_ObcTodCloudColor", Rgb(clouds));
-            Shader.SetGlobalVector("_ObcTodBackgroundParams", new Vector4(StarTilling.x, StarTilling.y, cloudBrightness, 0));
+            // T_Background still supplies stars and twinkle; its static cloud channel is replaced.
+            float staticCloudBrightness = VolumetricClouds ? 0 : cloudBrightness;
+            Shader.SetGlobalVector("_ObcTodBackgroundParams", new Vector4(StarTilling.x, StarTilling.y, staticCloudBrightness, 0));
             Shader.SetGlobalTexture("_ObcTodMoonTex", MoonTexture ? MoonTexture : Texture2D.whiteTexture);
             var background = SkyboxMaterial.GetTexture("_BackGroundTex");
             Shader.SetGlobalTexture("_ObcTodBackgroundTex", background ? background : Texture2D.blackTexture);
@@ -238,7 +293,7 @@ namespace ObscuredByClouds.Gameplay
             if (MoonTexture) SkyboxMaterial.SetTexture("_MoonTex", MoonTexture);
             SkyboxMaterial.SetColor("_StarsColor", stars); SkyboxMaterial.SetFloat("_StarsIntensity", Mathf.Max(0, StarsIntensity));
             SkyboxMaterial.SetVector("_StarTilling", new Vector4(StarTilling.x, StarTilling.y, 0, 0));
-            SkyboxMaterial.SetColor("_CloudsBackgroundColor", clouds); SkyboxMaterial.SetFloat("_CloudsBackgroundBrightness", cloudBrightness);
+            SkyboxMaterial.SetColor("_CloudsBackgroundColor", clouds); SkyboxMaterial.SetFloat("_CloudsBackgroundBrightness", staticCloudBrightness);
             float ambientCurve = AmbientLightByTimeline != null && AmbientLightByTimeline.length > 0
                 ? AmbientLightByTimeline.Evaluate(Mathf.Repeat(Timeline, 24)) : 1f;
             CurrentAmbientLightStrength = ControlLighting
@@ -261,10 +316,11 @@ namespace ObscuredByClouds.Gameplay
                 RenderSettings.ambientSkyColor = DayAmbientSky * ambientTint * ambientStrength;
                 RenderSettings.ambientEquatorColor = DayAmbientEquator * ambientTint * ambientStrength;
                 RenderSettings.ambientGroundColor = DayAmbientGround * ambientTint * ambientStrength;
-                if (ControlFog) ApplyFog(DayFogColor * ambientTint * Mathf.Lerp(.035f, 1, daylight));
+                if (ControlFog) ApplyFog(DayFogColorGradient.Evaluate(elevation01));
                 RenderSettings.defaultReflectionMode = DefaultReflectionMode.Skybox;
                 RenderSettings.reflectionIntensity = Mathf.Lerp(.12f, 1, daylight) * CurrentIndirectLightStrength;
             }
+            ApplyVolumetricClouds(clouds, cloudBrightness, light);
             if (ShouldUpdateEnvironment())
             {
                 DynamicGI.UpdateEnvironment(); lastEnvironmentTime = Time.realtimeSinceStartup;
@@ -272,6 +328,7 @@ namespace ObscuredByClouds.Gameplay
         }
         void OnDisable()
         {
+            DisableVolumetricClouds();
 #if UNITY_EDITOR
             EditorApplication.update -= TickEditorEnvironment;
             EditorApplication.delayCall -= RefreshEditorLighting;

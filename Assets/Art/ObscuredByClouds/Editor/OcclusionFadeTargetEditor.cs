@@ -25,6 +25,8 @@ public sealed class OcclusionFadeTargetEditor : Editor
         serializedObject.Update();
         using(new EditorGUI.DisabledScope(true))EditorGUILayout.PropertyField(serializedObject.FindProperty("m_Script"));
         EditorGUILayout.PropertyField(serializedObject.FindProperty("allowFade"));
+        using(new EditorGUI.DisabledScope(!serializedObject.FindProperty("allowFade").boolValue))
+            EditorGUILayout.PropertyField(serializedObject.FindProperty("prewarmOcclusion"));
         EditorGUILayout.HelpBox("场景摆放与 Terrain 绘制共用此开关。没有本组件、取消勾选或停用本组件的模型，不参与遮挡渐变。触发阈值和 20% 不透明度仍由摄像机统一控制。",MessageType.Info);
         EditorGUILayout.PropertyField(serializedObject.FindProperty("renderers"),true);
         bool refresh;

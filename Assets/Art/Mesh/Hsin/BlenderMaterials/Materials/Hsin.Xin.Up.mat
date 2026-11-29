@@ -1,0 +1,126 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Hsin.Xin.Up
+  m_Shader: {fileID: 4800000, guid: bc4807073435ce44eb3ad0633a31f2f3, type: 3}
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 2450
+  stringTagMap:
+    RenderType: TransparentCutout
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Tex0:
+        m_Texture: {fileID: 2800000, guid: 9ab3eb4bfdc5514458f2f2cfc964d69e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Tex1:
+        m_Texture: {fileID: 2800000, guid: c2e931ea08c761947a1101770e0d7d97, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Tex2:
+        m_Texture: {fileID: 2800000, guid: 842a19cf63dacc749a6173de3087fab5, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Tex3:
+        m_Texture: {fileID: 2800000, guid: 5c8a7b817e3c2044187d4ec740f78d74, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AlphaClip: 1
+    - _Cull: 0
+    - _Cutoff: 0.1
+    - _DefaultUV: 0
+    - _DstBlend: 0
+    - _LightGain: 1
+    - _SrcBlend: 1
+    - _ZWrite: 1
+    m_Colors:
+    - _BoundsMin: {r: 0, g: 0, b: 0, a: 0}
+    - _BoundsSize: {r: 1, g: 1, b: 1, a: 0}
+    - _HeadForward: {r: 0, g: 0, b: 1, a: 0}
+    - _HeadRight: {r: 1, g: 0, b: 0, a: 0}
+    - _P0: {r: 0.5, g: 0, b: 0, a: 0}
+    - _P1: {r: 1, g: 0, b: 0, a: 0}
+    - _P10: {r: 1, g: 0, b: 0, a: 0}
+    - _P11: {r: 0, g: 1, b: 0, a: 0}
+    - _P12: {r: 1, g: 0, b: 0, a: 0}
+    - _P13: {r: 1, g: 0, b: 0, a: 0}
+    - _P14: {r: 0.75, g: 0, b: 0, a: 0}
+    - _P15: {r: 0.21818176, g: 0, b: 0, a: 0}
+    - _P16: {r: 0.3340908, g: 0, b: 0, a: 0}
+    - _P17: {r: 0.3454544, g: 0, b: 0, a: 0}
+    - _P18: {r: 1, g: 1, b: 1, a: 1}
+    - _P19: {r: 0.49999976, g: 0.49999976, b: 0.49999976, a: 1}
+    - _P2: {r: 1, g: 0, b: 0, a: 0}
+    - _P20: {r: 0, g: 0, b: 0, a: 1}
+    - _P21: {r: 0, g: 0, b: 0, a: 1}
+    - _P22: {r: 0.01, g: 0, b: 0, a: 0}
+    - _P23: {r: 0.99, g: 0, b: 0, a: 0}
+    - _P24: {r: 0, g: 0, b: 0, a: 1}
+    - _P25: {r: 1, g: 1, b: 1, a: 1}
+    - _P26: {r: 0.8, g: 0.8, b: 0.8, a: 1}
+    - _P27: {r: 0, g: 0, b: 0, a: 0}
+    - _P28: {r: 0.21818176, g: 0, b: 0, a: 0}
+    - _P29: {r: 0.3454544, g: 0, b: 0, a: 0}
+    - _P3: {r: 1, g: 0, b: 0, a: 0}
+    - _P30: {r: 0.5, g: 0.5, b: 0.5, a: 1}
+    - _P31: {r: 0, g: 0, b: 0, a: 1}
+    - _P32: {r: 0.5, g: 0.5, b: 0.5, a: 0}
+    - _P33: {r: 0.5, g: 0.5, b: 0.5, a: 0}
+    - _P34: {r: 0, g: 1, b: 0, a: 0}
+    - _P35: {r: 0, g: 0, b: 0, a: 0}
+    - _P36: {r: 1, g: 0, b: 0, a: 0}
+    - _P37: {r: 0, g: 0, b: 0, a: 1}
+    - _P38: {r: 0.4, g: 0.4, b: 0.4, a: 1}
+    - _P39: {r: 0, g: 0, b: 0, a: 1}
+    - _P4: {r: 0.5, g: 0, b: 0, a: 0}
+    - _P40: {r: 0.5, g: 0, b: 0, a: 0}
+    - _P41: {r: 1.5, g: 0, b: 0, a: 0}
+    - _P42: {r: 1.5, g: 0, b: 0, a: 0}
+    - _P43: {r: 1, g: 0, b: 0, a: 0}
+    - _P44: {r: 0.4, g: 0, b: 0, a: 0}
+    - _P45: {r: 0.4, g: 0, b: 0, a: 0}
+    - _P46: {r: 0, g: 0, b: 0, a: 1}
+    - _P47: {r: 1, g: 1, b: 1, a: 1}
+    - _P48: {r: 0, g: 0, b: 0, a: 1}
+    - _P49: {r: 0, g: 0, b: 0, a: 1}
+    - _P5: {r: 1, g: 0, b: 0, a: 0}
+    - _P50: {r: 0, g: 0, b: 0, a: 0}
+    - _P51: {r: 0, g: 0, b: 0, a: 0}
+    - _P52: {r: 0, g: 0, b: 0, a: 0}
+    - _P53: {r: 0, g: 0, b: 0, a: 0}
+    - _P54: {r: 0.05, g: 0, b: 0, a: 0}
+    - _P55: {r: 0.95, g: 0, b: 0, a: 0}
+    - _P56: {r: 0, g: 0, b: 0, a: 1}
+    - _P57: {r: 1, g: 1, b: 1, a: 1}
+    - _P58: {r: 0, g: 0, b: 0, a: 0}
+    - _P59: {r: 0.5, g: 0, b: 0, a: 0}
+    - _P6: {r: 0.4, g: 0, b: 0, a: 0}
+    - _P60: {r: 0, g: 0, b: 0, a: 1}
+    - _P61: {r: 1, g: 1, b: 1, a: 1}
+    - _P62: {r: 0.1, g: 0, b: 0, a: 0}
+    - _P63: {r: 0, g: 0, b: 0, a: 1}
+    - _P64: {r: 0, g: 0, b: 0, a: 0}
+    - _P65: {r: 1, g: 0, b: 0, a: 0}
+    - _P66: {r: 1, g: 1, b: 1, a: 1}
+    - _P67: {r: 0, g: 0, b: 0, a: 1}
+    - _P68: {r: 1, g: 0, b: 0, a: 0}
+    - _P69: {r: 1, g: 0, b: 0, a: 0}
+    - _P7: {r: 1, g: 0, b: 0, a: 0}
+    - _P8: {r: 0.8, g: 0.8, b: 0.8, a: 1}
+    - _P9: {r: 0, g: 0, b: 0, a: 0}
+    - _Tint: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []

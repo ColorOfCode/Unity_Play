@@ -132,6 +132,7 @@ namespace ObscuredByClouds.Gameplay
                 {var key=new Vector2Int(x,z);if(!state.cells.TryGetValue(key,out var list)){list=new List<TreeRecord>();state.cells.Add(key,list);}list.Add(record);}
                 state.count++;
             }
+            PrewarmTerrainTrees(state);
             return state;
         }
         void RefreshTerrainTrees()
@@ -201,21 +202,21 @@ namespace ObscuredByClouds.Gameplay
         bool EnsureTreeVisual(Group group)
         {
             var tree=group.terrainTree;if(tree.visual)return true;
-            var state=tree.owner;if(!state.terrain||!state.source)return false;
-            if(!state.runtime)
-            {
-                state.runtime=Instantiate(state.source);state.runtime.name=state.source.name+" (runtime occlusion trees)";state.runtime.hideFlags=HideFlags.DontSave;
-                state.terrain.terrainData=state.runtime;
-            }
-            if(state.terrain.terrainData!=state.runtime)return false;
+            var state=tree.owner;if(!EnsureRuntimeTreeData(state))return false;
             // An inactive parent prevents prefab behaviours/colliders from briefly joining gameplay.
-            var holder=new GameObject("Terrain tree occlusion staging");holder.SetActive(false);holder.hideFlags=HideFlags.DontSave;
-            UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(holder,gameObject.scene);
-            var visual=Instantiate(tree.template.prefab,holder.transform);visual.name=tree.template.prefab.name+" (Terrain occlusion "+tree.index+")";
-            foreach(var collider in visual.GetComponentsInChildren<Collider>(true))collider.enabled=false;
-            foreach(var body in visual.GetComponentsInChildren<Rigidbody>(true)){body.isKinematic=true;body.detectCollisions=false;}
-            foreach(var behaviour in visual.GetComponentsInChildren<MonoBehaviour>(true))
-                if(!(behaviour is Snowfield.TerrainSnowMaterialMatcher))behaviour.enabled=false;
+            GameObject holder=null;
+            var visual=RentPreparedTreeVisual(group);
+            if(!visual)
+            {
+                holder=new GameObject("Terrain tree occlusion staging");holder.SetActive(false);holder.hideFlags=HideFlags.DontSave;
+                UnityEngine.SceneManagement.SceneManager.MoveGameObjectToScene(holder,gameObject.scene);
+                visual=Instantiate(tree.template.prefab,holder.transform);
+                foreach(var collider in visual.GetComponentsInChildren<Collider>(true))collider.enabled=false;
+                foreach(var body in visual.GetComponentsInChildren<Rigidbody>(true)){body.isKinematic=true;body.detectCollisions=false;}
+                foreach(var behaviour in visual.GetComponentsInChildren<MonoBehaviour>(true))
+                    if(!(behaviour is Snowfield.TerrainSnowMaterialMatcher))behaviour.enabled=false;
+            }
+            visual.name=tree.template.prefab.name+" (Terrain occlusion "+tree.index+")";
             var prefab=tree.template.prefab.transform;var instance=tree.instance;
             visual.transform.SetPositionAndRotation(state.terrain.transform.position+Vector3.Scale(instance.position,state.source.size),
                 Quaternion.AngleAxis(instance.rotation*Mathf.Rad2Deg,Vector3.up)*prefab.localRotation);
@@ -235,7 +236,7 @@ namespace ObscuredByClouds.Gameplay
             // instead of letting the next Update change only the snow slots.
             foreach(var matcher in visual.GetComponentsInChildren<Snowfield.TerrainSnowMaterialMatcher>(true))
                 if(matcher.isActiveAndEnabled)matcher.RefreshNow();
-            Destroy(holder);return true;
+            if(holder)Destroy(holder);return true;
         }
         void RestoreTreeVisual(Group group)
         {
@@ -246,7 +247,9 @@ namespace ObscuredByClouds.Gameplay
             if(tree.visual)
             {
                 foreach(var renderer in tree.visual.GetComponentsInChildren<Renderer>(true))terrainVisualRenderers.Remove(renderer);
-                Release(group);tree.visual.SetActive(false);Destroy(tree.visual);tree.visual=null;
+                if(!CachePreparedTreeVisual(group))
+                {Release(group);tree.visual.SetActive(false);Destroy(tree.visual);}
+                tree.visual=null;
             }
             group.root=null;group.renderers=new Renderer[0];group.bound=false;
         }
@@ -257,6 +260,7 @@ namespace ObscuredByClouds.Gameplay
                 var group=nativeGroups[i];if(group.terrainTree.owner!=state)continue;
                 Restore(group);RestoreTreeVisual(group);group.terrainTree.group=null;nativeGroups.RemoveAt(i);
             }
+            ReleasePreparedTreeVisuals(state);
             if(state.runtime)
             {if(state.terrain&&state.terrain.terrainData==state.runtime)state.terrain.terrainData=state.source;Destroy(state.runtime);state.runtime=null;}
         }

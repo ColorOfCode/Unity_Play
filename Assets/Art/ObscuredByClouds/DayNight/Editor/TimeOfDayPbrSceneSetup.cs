@@ -59,6 +59,19 @@ namespace ObscuredByClouds.EditorTools
             if (existing.Count > 0)
             {
                 controller = existing[0];
+                if (!controller.VolumetricClouds)
+                {
+                    Undo.IncrementCurrentGroup();
+                    int upgradeGroup = Undo.GetCurrentGroup();
+                    Undo.SetCurrentGroupName(UndoLabel);
+                    Undo.RecordObject(controller, UndoLabel);
+                    TimeOfDayCloudSetup.AttachClouds(controller, true);
+                    controller.ApplyTimeOfDay();
+                    EditorSceneManager.MarkSceneDirty(scene);
+                    Undo.CollapseUndoOperations(upgradeGroup);
+                    message = "已为现有 TimeOfDay 补齐体积云；原有昼夜参数保持不变。请保存场景。";
+                    return true;
+                }
                 message = "当前场景已有该环境（TimeOfDay），无需重复搭建。\n已为你选中现有组件。";
                 return false;
             }
@@ -111,6 +124,7 @@ namespace ObscuredByClouds.EditorTools
                 controller = root.GetComponent<TimeOfDay>();
                 controller.SkyboxMaterial = skybox;
                 root.name = "TimeOfDay";
+                TimeOfDayCloudSetup.AttachClouds(controller, false);
 
                 int replacedLights = 0;
                 foreach (var light in FindInScene<Light>(scene))
@@ -142,6 +156,7 @@ namespace ObscuredByClouds.EditorTools
                 EditorApplication.QueuePlayerLoopUpdate();
                 message = "已在当前场景搭建昼夜变换 PBR 环境。\n"
                     + "已复制原场景的天空、太阳/月光、环境光、雾色和间接光曲线。\n"
+                    + "已使用体积云替换静态云；Clouds Background Color / Brightness 控制云的昼夜颜色和亮度。\n"
                     + "在 TimeOfDay 组件中调整 Timeline；勾选 Progress Time 可在运行时自动变化。\n"
                     + (replacedLights > 0 ? "已停用原场景的 " + replacedLights + " 盏平行光，避免重复照明。\n" : "")
                     + "场景已标记为修改，请保存。可使用 Ctrl+Z 撤销搭建。";

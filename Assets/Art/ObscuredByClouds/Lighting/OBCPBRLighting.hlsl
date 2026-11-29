@@ -3,7 +3,7 @@
 #define OBC_PBR_LIGHTING_INCLUDED
 #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Lighting.hlsl"
 #include "Assets/Art/ObscuredByClouds/Lighting/OBCIndirectControl.hlsl"
-half4 OBCUniversalFragmentPBR(InputData inputData, SurfaceData surfaceData, half indirectStrength)
+half4 OBCUniversalFragmentPBR(InputData inputData, SurfaceData surfaceData, float indirectStrength)
 {
     #if defined(_SPECULARHIGHLIGHTS_OFF)
     bool specularHighlightsOff = true;
@@ -36,11 +36,15 @@ half4 OBCUniversalFragmentPBR(InputData inputData, SurfaceData surfaceData, half
 
     LightingData lightingData = CreateLightingData(inputData, surfaceData);
 
-    lightingData.giColor = GlobalIllumination(brdfData, brdfDataClearCoat, surfaceData.clearCoatMask,
-                                              inputData.bakedGI, aoFactor.indirectAmbientOcclusion, inputData.positionWS,
-                                              inputData.normalWS, inputData.viewDirectionWS);
-
-    lightingData.giColor *= max(0.0h, indirectStrength);
+    // A zero multiplier must yield exactly zero, independently of probe contents
+    // and material intensity. Direct lights below are deliberately evaluated normally.
+    lightingData.giColor = half3(0.0h, 0.0h, 0.0h);
+    [branch] if (indirectStrength > 0.0)
+    {
+        lightingData.giColor = GlobalIllumination(brdfData, brdfDataClearCoat, surfaceData.clearCoatMask,
+                                                  inputData.bakedGI, aoFactor.indirectAmbientOcclusion, inputData.positionWS,
+                                                  inputData.normalWS, inputData.viewDirectionWS) * indirectStrength;
+    }
 
     if (IsMatchingLightLayer(mainLight.layerMask, meshRenderingLayers))
     {
@@ -86,7 +90,7 @@ half4 OBCUniversalFragmentPBR(InputData inputData, SurfaceData surfaceData, half
     return CalculateFinalColor(lightingData, surfaceData.alpha);
 }
 half4 OBCUniversalFragmentPBR(InputData inputData, half3 albedo, half metallic, half3 specular,
-    half smoothness, half occlusion, half3 emission, half alpha, half indirectStrength)
+    half smoothness, half occlusion, half3 emission, half alpha, float indirectStrength)
 {
     SurfaceData surfaceData;
 
