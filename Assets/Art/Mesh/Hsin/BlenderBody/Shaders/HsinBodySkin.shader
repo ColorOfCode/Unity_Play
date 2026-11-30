@@ -15,6 +15,14 @@ Shader "Hsin/Blender/Body Skin"
         _SpecularStrength ("Highlight Strength", Range(0,2)) = 1
         _EnvironmentSpecular ("Environment Highlight", Range(0,2)) = 1
         _DetailStrength ("Detail Strength", Range(0,1)) = 0.2
+        [Header(Skin Transition Filtering)]
+        _SkinShadowSoftness ("Shadow Transition Softness", Range(0,0.15)) = 0.025
+        _SkinRimSoftness ("Rim Transition Softness", Range(0,0.2)) = 0.035
+        _SkinRimStrength ("Rim Strength", Range(0,1)) = 1
+        [HideInInspector] _SkinDebug ("Skin Debug", Float) = 0
+        [HideInInspector] _BoundsMin ("Object Bounds Min", Vector) = (0,0,0,0)
+        [HideInInspector] _BoundsSize ("Object Bounds Size", Vector) = (1,1,1,0)
+        _SkinScreenAOInfluence ("Screen Space AO Influence", Range(0,1)) = 0
         _AOWeight ("Ambient Occlusion Tint", Range(0,1)) = 1
         [HideInInspector] _SkinEnvironmentInfluence ("Shared Skin Environment", Float) = 0
         [HideInInspector] _SkinReflectionInfluence ("Shared Skin Reflections", Float) = 0

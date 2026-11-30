@@ -5,6 +5,8 @@ Properties{
 [HideInInspector] _FaceGeneratedSize ("Blender Face Texture Space Size", Vector) = (0.1246310696,0.07075354457,0.1471731663,0)
 [Enum(Final,0,SDFMask,1,CombinedShadow,2)] _FaceSDFDebug ("Face Lighting Debug", Float) = 0
 _FaceCastShadowStrength("Face Cast Shadow Strength",Range(0,1))=1
+_FaceSDFEdgeAA("SDF Edge Antialiasing (Pixels)",Range(0,3))=1
+_FaceSDFDataSmoothing("SDF Data Smoothing (Texels)",Range(0,4))=2
 [MainColor] _Tint ("Overall Tint", Color) = (1,1,1,1)
 _LightGain ("Light Response", Range(0,2)) = 1
 _SrcBlend ("Source Blend", Float) = 1
@@ -156,6 +158,8 @@ float4 _P57;
 float4 _P58;
 float4 _P59;
 float _FaceCastShadowStrength;
+float _FaceSDFEdgeAA,_FaceSDFDataSmoothing;
+float4 _Tex1_TexelSize;
 float _FaceSDFDebug;float4 _FaceGeneratedMin,_FaceGeneratedSize;
 CBUFFER_END
 TEXTURE2D(_Tex0);

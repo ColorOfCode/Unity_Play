@@ -26,7 +26,7 @@ RenderSettings:
   m_AmbientIntensity: 1
   m_AmbientMode: 0
   m_SubtractiveShadowColor: {r: 0.42, g: 0.478, b: 0.627, a: 1}
-  m_SkyboxMaterial: {fileID: 2100000, guid: 03697784b8b565249b8ee245614d97e6, type: 2}
+  m_SkyboxMaterial: {fileID: 2100000, guid: d6d153e42529d6948b33951f1ebc7621, type: 2}
   m_HaloStrength: 0.5
   m_FlareStrength: 1
   m_FlareFadeSpeed: 3
@@ -141,7 +141,7 @@ MonoBehaviour:
   hairShadowResolution: 4096
   headShadowResolution: 4096
   hairShadowStrength: 1
-  hairShadowBias: 0.00015
+  hairShadowBias: 0.003
   hairShadowSoftness: 1.5
   headBone: {fileID: 1658291374}
   headForwardLocal: {x: 0.0000007512232, y: -0.0021466464, z: 0.9999977}
@@ -7304,7 +7304,7 @@ Light:
   m_InnerSpotAngle: 21.80208
   m_CookieSize: 9.67
   m_Shadows:
-    m_Type: 2
+    m_Type: 0
     m_Resolution: -1
     m_CustomResolution: -1
     m_Strength: 0.876
@@ -7355,14 +7355,14 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 4342248521638603024}
-  m_LocalRotation: {x: 0.86105764, y: -0, z: -0, w: -0.5085073}
+  m_LocalRotation: {x: 0.059964504, y: 0.49751973, z: -0.034502007, w: 0.8646895}
   m_LocalPosition: {x: 0, y: 1.481, z: -0.546}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
   m_RootOrder: 4
-  m_LocalEulerAnglesHint: {x: 241.129, y: 0, z: 0}
+  m_LocalEulerAnglesHint: {x: 7.934, y: 59.83, z: 0}
 --- !u!114 &4342248521638603027
 MonoBehaviour:
   m_ObjectHideFlags: 0

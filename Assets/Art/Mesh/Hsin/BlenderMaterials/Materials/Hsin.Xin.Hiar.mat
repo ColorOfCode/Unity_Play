@@ -45,7 +45,6 @@ Material:
     - _HairDiffuseNormalInfluence: 1
     - _HairHighlightDebug: 0
     - _HairHighlightEnabled: 0
-    - _HairSourceSpecularGain: 4
     - _HairHighlightExponent: 120
     - _HairHighlightMaskSoftness: 0.15
     - _HairHighlightMaskThreshold: 0.5
@@ -56,6 +55,7 @@ Material:
     - _HairSecondaryStrength: 0.1
     - _HairShadeStrength: 1
     - _HairShadowSoftness: 0.08
+    - _HairSourceSpecularGain: 4
     - _HairStrandNoise: 0.08
     - _HairStrandUV: 0
     - _HairUndercoatLowerWidth: 0.6

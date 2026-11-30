@@ -18,7 +18,14 @@ float _LightScale, _LightBias, _Roughness, _SpecularStrength;
 float _DetailStrength, _AOWeight, _EnvironmentSpecular, _Cull;
 float _UVChannel;
 float _SkinEnvironmentInfluence, _SkinReflectionInfluence;
+float _SkinShadowSoftness,_SkinRimSoftness,_SkinRimStrength,_SkinDebug;
+float _SkinScreenAOInfluence;
+float4 _BaseMap_TexelSize,_NeckMask_TexelSize,_NeckMask2_TexelSize;
+float4 _BlushMask_TexelSize,_BodyMask_TexelSize,_DetailMap_TexelSize,_BoundsMin,_BoundsSize;
 CBUFFER_END
+#if !defined(HSIN_NAILS)
+#include "HsinBodyFiltering.hlsl"
+#endif
 
 struct Attributes {
     float4 positionOS : POSITION;
@@ -72,7 +79,12 @@ float3 HsinDirectSpec(float3 n,float3 v,Light l,float f0) {
     float3 h=SafeNormalize(v+l.direction);
     float nv=max(0.001,saturate(dot(n,v))), nl=saturate(dot(n,l.direction));
     float nh=saturate(dot(n,h)), vh=saturate(dot(v,h));
-    float a=max(0.002,_Roughness*_Roughness), a2=a*a;
+    float roughness=_Roughness;
+    #if !defined(HSIN_NAILS)
+    float variance=max(dot(ddx(n),ddx(n)),dot(ddy(n),ddy(n)));
+    roughness=sqrt(saturate(roughness*roughness+min(.1,variance*.25)));
+    #endif
+    float a=max(0.002,roughness*roughness), a2=a*a;
     float denom=nh*nh*(a2-1)+1;
     float D=a2/(PI*denom*denom+1e-7);
     float G=0.5/max(nl*sqrt(nv*nv*(1-a2)+a2)+nv*sqrt(nl*nl*(1-a2)+a2),1e-5);
@@ -93,20 +105,32 @@ void HsinLighting(float3 pos,float3 n,float3 specN,float3 v,float2 screenUV,floa
     // Real sky radiance is applied consistently to both face and body below.
     float3 irradiance=0.05.xxx;
     #endif
-    irradiance+=key.color*saturate(dot(n,key.direction))*key.distanceAttenuation*key.shadowAttenuation;
+    #if defined(HSIN_NAILS)
+    float lambertNormalization=1.0;
+    #else
+    float lambertNormalization=INV_PI;
+    #endif
+    irradiance+=key.color*saturate(dot(n,key.direction))*key.distanceAttenuation*key.shadowAttenuation*lambertNormalization;
     spec=HsinDirectSpec(specN,v,key,f0);
     #if defined(_ADDITIONAL_LIGHTS)
     uint count=GetAdditionalLightsCount();
     for(uint li=0;li<count;li++) {
         Light l=GetAdditionalLight(li,pos,half4(1,1,1,1));
-        irradiance+=l.color*saturate(dot(n,l.direction))*l.distanceAttenuation*l.shadowAttenuation;
+        irradiance+=l.color*saturate(dot(n,l.direction))*l.distanceAttenuation*l.shadowAttenuation*lambertNormalization;
         spec+=HsinDirectSpec(specN,v,l,f0);
     }
     #endif
     ao=1;
     #if defined(_SCREEN_SPACE_OCCLUSION)
     AmbientOcclusionFactor aof=GetScreenSpaceAmbientOcclusion(screenUV);
+    #if defined(HSIN_NAILS)
     ao=aof.indirectAmbientOcclusion;
+    #else
+    // Screen-space AO changes when occluders leave the camera frustum.
+    // Keep it optional for skin: both the source AO tint and shared sky
+    // response must use this same weight, not only the tint strength.
+    ao=lerp(1.0,aof.indirectAmbientOcclusion,saturate(_SkinScreenAOInfluence));
+    #endif
     #endif
     diffuse=HsinBW(0.8*irradiance)*_LightScale+_LightBias;
     float nv=saturate(dot(specN,v));
@@ -134,11 +158,7 @@ half4 HsinFragment(Varyings i):SV_Target {
     float3 n=normalize(i.normalWS),v=GetWorldSpaceNormalizeViewDir(i.positionWS);
     float3 specN=n;
     #if !defined(HSIN_NAILS)
-    float detail=HsinBW(SAMPLE_TEXTURE2D(_DetailMap,sampler_DetailMap,i.uv).rgb);
-    // Blender's procedural noise is approximated analytically; it affects highlights only.
-    float footprint=max(length(ddx(i.positionOS*3500)),length(ddy(i.positionOS*3500)));
-    float noise=HsinNoise(i.positionOS*3500)*saturate(1-footprint);
-    specN=HsinBump(i.positionWS,n,detail+noise*0.02,_DetailStrength*0.01);
+    specN=HsinSkinDetailNormal(i.positionWS,i.positionOS,n,i.uv);
     #endif
     float lightValue,ao; float3 spec;
     #if defined(HSIN_NAILS)
@@ -152,19 +172,26 @@ half4 HsinFragment(Varyings i):SV_Target {
     float3 color=shaded+(base+0.005)*high;
     #else
     HsinLighting(i.positionWS,n,specN,v,GetNormalizedScreenSpaceUV(i.positionCS),0.35,lightValue,spec,ao);
-    float3 tex=SAMPLE_TEXTURE2D(_BaseMap,sampler_BaseMap,i.uv).rgb;
+    float3 tex=HsinSkinCubic(TEXTURE2D_ARGS(_BaseMap,sampler_BaseMap),i.uv,_BaseMap_TexelSize).rgb;
     float3 base=float3(BodyCurve(tex.r),BodyCurve(tex.g),BodyCurve(tex.b));
     base*=float3(0.938679338,0.854993522,0.938686013);
-    base*=lerp(1.0.xxx,float3(0.791292846,0.603827834,0.603827536),HsinBW(SAMPLE_TEXTURE2D(_NeckMask2,sampler_NeckMask2,i.uv).rgb));
-    base=lerp(base,float3(0.679556668,0.376262963,0.376262963),HsinBW(SAMPLE_TEXTURE2D(_NeckMask,sampler_NeckMask,i.uv).rgb));
-    base*=lerp(1.0.xxx,float3(0.9,0.45,0.45),HsinBW(SAMPLE_TEXTURE2D(_BlushMask,sampler_BlushMask,i.uv).rgb));
-    base*=lerp(1.0.xxx,float3(0.835387468,0.723789155,0.699512839),HsinBW(SAMPLE_TEXTURE2D(_BodyMask,sampler_BodyMask,i.uv).rgb));
+    base*=lerp(1.0.xxx,float3(0.791292846,0.603827834,0.603827536),HsinBW(HsinSkinCubic(TEXTURE2D_ARGS(_NeckMask2,sampler_NeckMask2),i.uv,_NeckMask2_TexelSize).rgb));
+    base=lerp(base,float3(0.679556668,0.376262963,0.376262963),HsinBW(HsinSkinCubic(TEXTURE2D_ARGS(_NeckMask,sampler_NeckMask),i.uv,_NeckMask_TexelSize).rgb));
+    base*=lerp(1.0.xxx,float3(0.9,0.45,0.45),HsinBW(HsinSkinCubic(TEXTURE2D_ARGS(_BlushMask,sampler_BlushMask),i.uv,_BlushMask_TexelSize).rgb));
+    base*=lerp(1.0.xxx,float3(0.835387468,0.723789155,0.699512839),HsinBW(HsinSkinCubic(TEXTURE2D_ARGS(_BodyMask,sampler_BodyMask),i.uv,_BodyMask_TexelSize).rgb));
     base*=_BaseColor.rgb;
     float3 shaded=base*lerp(1.0.xxx,float3(0.887923419,0.773291171,0.773291171),BodyAO(ao).r*_AOWeight);
-    shaded*=lerp(1.0.xxx,BodyShadowColor(lightValue),BodyShadow(lightValue).r);
-    shaded=lerp(shaded,base+0.1,BodyRim(HsinFresnel(abs(dot(n,v)))).r);
+    float3 shadowTint=lerp(1.0.xxx,HsinSkinShadowColor(lightValue),HsinSkinShadowMask(lightValue));
+    shaded*=shadowTint;
+    float rim=HsinSkinRim(HsinFresnel(abs(dot(n,v))));
+    shaded=lerp(shaded,base+0.1,rim);
     float3 highlight=lerp(base,HsinHSV(base,0.65,0.6,1.4),0.5);
-    float3 color=lerp(shaded,highlight,BodyHighlight(HsinBW(spec)).r);
+    float specMask=HsinSkinHighlight(HsinBW(spec));
+    float3 color=lerp(shaded,highlight,specMask);
+    if(_SkinDebug>.5&&_SkinDebug<1.5)return half4(shadowTint,1);
+    if(_SkinDebug>1.5&&_SkinDebug<2.5)return half4(rim.xxx,1);
+    if(_SkinDebug>2.5&&_SkinDebug<3.5)return half4(specMask.xxx,1);
+    if(_SkinDebug>3.5)return half4(specN*.5+.5,1);
     color=HsinApplySkinEnvironment(color,base,n,v,i.positionWS,ao,_SkinEnvironmentInfluence,_SkinReflectionInfluence*_EnvironmentSpecular);
     #endif
     return half4(MixFog(color,i.fog),1);

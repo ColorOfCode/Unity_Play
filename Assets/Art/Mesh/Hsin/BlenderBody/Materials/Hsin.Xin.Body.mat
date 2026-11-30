@@ -51,12 +51,18 @@ Material:
     - _DetailStrength: 0.2
     - _EnvironmentSpecular: 1
     - _LightBias: 0
-    - _LightScale: 1
-    - _Roughness: 0.415
+    - _LightScale: 0.75
+    - _Roughness: 0.368
+    - _SkinDebug: 0
     - _SkinEnvironmentInfluence: 0
     - _SkinReflectionInfluence: 0
-    - _SpecularStrength: 1
+    - _SkinRimSoftness: 0.035
+    - _SkinRimStrength: 1
+    - _SkinShadowSoftness: 0.025
+    - _SpecularStrength: 0.694
     - _UVChannel: 0
     m_Colors:
     - _BaseColor: {r: 1, g: 1, b: 1, a: 1}
+    - _BoundsMin: {r: 0, g: 0, b: 0, a: 0}
+    - _BoundsSize: {r: 1, g: 1, b: 1, a: 0}
   m_BuildTextureStacks: []

@@ -1,3 +1,20 @@
+// Small symmetric tent kernel in SDF-data space. A linear distance ramp
+// retains its isocontour; quantized local irregularities are averaged before
+// the threshold, rather than blurring the final lit/shadow colours.
+float4 HsinFaceSDFSample(float2 uv){
+ float4 centre=SAMPLE_TEXTURE2D(_Tex1,sampler_Hsin_linear_repeat,uv);
+ float2 d=_Tex1_TexelSize.xy*_FaceSDFDataSmoothing;
+ float4 v=4*centre;
+ v+=2*(SAMPLE_TEXTURE2D(_Tex1,sampler_Hsin_linear_repeat,uv+float2(d.x,0))
+      +SAMPLE_TEXTURE2D(_Tex1,sampler_Hsin_linear_repeat,uv-float2(d.x,0))
+      +SAMPLE_TEXTURE2D(_Tex1,sampler_Hsin_linear_repeat,uv+float2(0,d.y))
+      +SAMPLE_TEXTURE2D(_Tex1,sampler_Hsin_linear_repeat,uv-float2(0,d.y)));
+ v+=SAMPLE_TEXTURE2D(_Tex1,sampler_Hsin_linear_repeat,uv+d)
+    +SAMPLE_TEXTURE2D(_Tex1,sampler_Hsin_linear_repeat,uv-d)
+    +SAMPLE_TEXTURE2D(_Tex1,sampler_Hsin_linear_repeat,uv+float2(d.x,-d.y))
+    +SAMPLE_TEXTURE2D(_Tex1,sampler_Hsin_linear_repeat,uv+float2(-d.x,d.y));
+ return _FaceSDFDataSmoothing>0?v*(1.0/16.0):centre;
+}
 float4 HSRamp0(float x){float4 c=_P25;c=lerp(c,_P26,saturate((x-_P23.x)/max(_P24.x-_P23.x,1e-7)));return c;}
 float4 HSRamp1(float x){float4 c=_P32;c=lerp(c,_P33,saturate((x-_P30.x)/max(_P31.x-_P30.x,1e-7)));return c;}
 float4 HSRamp2(float x){float4 c=_P55;c=lerp(c,_P56,step(_P54.x,x));return c;}
@@ -20,7 +37,7 @@ float n12=float(n11>=_P13.x-1e-5);
 float4 n13=lerp(n6,n8,n12);
 float3 n14=n13.xyz;
 float3 n15=HSMap(n4,_P5.xyz,_P6.xyz,n14,0);
-float4 n16=SAMPLE_TEXTURE2D(_Tex1,sampler_Hsin_linear_repeat,(n15).xy);
+float4 n16=HsinFaceSDFSample((n15).xy);
 float n17=dot(n16,_P15);
 float4 n18=float4(n17,n17,n17,1);
 float n19=dot(n18.rgb,float3(0.2126,0.7152,0.0722));
@@ -28,7 +45,12 @@ float n19=dot(n18.rgb,float3(0.2126,0.7152,0.0722));
 float3 n20=-_HeadForward.xyz;
 float n21=dot(n20,n9);
 float n22=(n21*_P16.x+_P17.x);
-float n23=float(n19>n22);
+// Pixel coverage at the SDF isocontour. A hard comparison aliases even
+// with MSAA because this boundary lies inside an opaque triangle.
+// Keep the original threshold and left/right mapping; filter only its edge.
+float sdfDistance=n19-n22;
+float sdfWidth=max(fwidth(sdfDistance)*_FaceSDFEdgeAA,1e-7);
+float n23=_FaceSDFEdgeAA>0?saturate(.5+sdfDistance/sdfWidth):float(sdfDistance>0);
 float4 n24=float4(n23,n23,n23,1);
 float4 n25=float4(lerp(n24.rgb,1-n24.rgb,_P19.x),n24.a);
 float n26=dot(n25.rgb,float3(0.2126,0.7152,0.0722));

@@ -11,20 +11,22 @@ _HairShadeStrength ("Diffuse Shade Contrast", Range(0,1)) = 0.4
 _HairShadowSoftness ("Hair Shade Transition Softness", Range(0,0.25)) = 0.16
 [Header(Extra Anisotropic Hair Highlight)]
 [ToggleUI] _HairHighlightEnabled ("Enable Extra Anisotropic Highlight", Float) = 1
-_HairHighlightStrength ("Highlight Strength (0 = Original)", Range(0,2)) = 0.8
+_HairHighlightStrength ("Highlight Strength (0 = Original)", Range(0,10)) = 0.8
 [HDR] _HairHighlightColor ("Highlight Color", Color) = (1,1,1,1)
-_HairHighlightSharpness ("Highlight Sharpness (0 Wide - 1 Narrow)", Range(0,1)) = 0.279
+_HairHighlightWidth ("Highlight Width", Range(0,1)) = 0.4
 [HideInInspector] _HairHighlightExponent ("Legacy Highlight Exponent", Float) = 120
-_HairHighlightMaskThreshold ("Highlight Lit Mask Threshold", Range(0,0.95)) = 0.5
-_HairHighlightMaskSoftness ("Highlight Lit Mask Softness", Range(0.001,0.5)) = 0.15
+[HideInInspector] _HairHighlightMaskThreshold ("Highlight Lit Mask Threshold", Range(0,0.95)) = 0.5
+[HideInInspector] _HairHighlightMaskSoftness ("Highlight Lit Mask Softness", Range(0.001,0.5)) = 0.15
 [Header(Highlight Undercoat)]
-_HairUndercoatStrength ("Undercoat Strength", Range(0,1)) = 0.35
+_HairUndercoatStrength ("Undercoat Strength", Range(0,10)) = 0.35
 _HairUndercoatColor ("Undercoat Color", Color) = (0.20,0.24,0.32,1)
-_HairUndercoatUpperWidth ("Undercoat Upper Width", Range(0,1)) = 0.6
-_HairUndercoatLowerWidth ("Undercoat Lower Width", Range(0,1)) = 0.6
+_HairUndercoatWidth ("Undercoat Width", Range(0,1)) = 0.6
 _HairUndercoatOffset ("Undercoat Band Offset", Range(-0.5,0.5)) = 0
 _HairHighlightShift ("Highlight Band Position", Range(-1,1)) = 0.12
-_HairSecondaryStrength ("Soft Secondary Lobe", Range(0,1)) = 0.12
+_HairSecondaryStrength ("Secondary Strength", Range(0,10)) = 0.12
+_HairSecondaryWidth ("Secondary Width", Range(0,1)) = 0.58
+_HairSecondaryOffset ("Secondary Band Offset", Range(-0.5,0.5)) = 0.18
+_HairBandViewFalloff ("Band View Falloff (0 Ring - 1 Focused)", Range(0,1)) = 0.5
 _HairRadialNormalBlend ("Mesh Normal Blend", Range(0,1)) = 0.23
 _HairDetailNormalStrength ("Existing Strand Normal Detail", Range(0,1)) = 0.3
 [Enum(UV0,0,UV1,1,UV2,2,UV3,3,UV4,4)] _HairStrandUV ("Strand UV Channel", Float) = 0
@@ -180,13 +182,14 @@ float4 _P57;
 float4 _P58;
 float4 _HairHighlightColor,_HairCenterOffset,_HairHeadOriginWS,_HairStrandTiling;
 float _HairHighlightEnabled;
+float _HairSecondaryOffset,_HairBandViewFalloff,_HairHighlightWidth,_HairSecondaryWidth;
 float _HairHighlightStrength,_HairHighlightExponent,_HairHighlightShift,_HairSecondaryStrength;
 float _HairRadialNormalBlend,_HairDetailNormalStrength,_HairStrandNoise,_HairChromaticTint,_HairHighlightDebug;
 float _HairSourceSpecularGain;
 float _HairShadowSoftness,_HairDiffuseNormalInfluence,_HairShadeStrength;
 float4 _Tex1_TexelSize;
-float _HairHighlightSharpness,_HairHighlightMaskThreshold,_HairHighlightMaskSoftness;
-float _HairUndercoatStrength,_HairUndercoatUpperWidth,_HairUndercoatLowerWidth,_HairUndercoatOffset,_HairStrandUV;
+float _HairHighlightMaskThreshold,_HairHighlightMaskSoftness;
+float _HairUndercoatStrength,_HairUndercoatWidth,_HairUndercoatOffset,_HairStrandUV;
 float4 _HairUndercoatColor;
 float _BangsOpacity,_BangsOpacityStrength;
 CBUFFER_END
@@ -220,6 +223,7 @@ return o;}
 #include "HsinHairShading.hlsl"
 #include "Graph_ee37311f6a1b.hlsl"
 
+#define HSIN_BANGS_HIGHLIGHT_V3 1
 #include "HsinHairHighlight.hlsl"
 
 half4 HSFrag(HSVaryings i,bool front:SV_IsFrontFace):SV_Target{UNITY_SETUP_INSTANCE_ID(i);UNITY_SETUP_STEREO_EYE_INDEX_POST_VERTEX(i);HSContext ctx=HSCtx(i,front);float hairLitMask;float4 s=HSGraphHair(ctx,hairLitMask);if(_AlphaClip>0.5)clip(s.a-_Cutoff);else clip(s.a-0.0001);if(_HairHighlightDebug>6.5)return half4(s.a.xxx,1);float3 color=s.rgb/max(s.a,0.0001)*_Tint.rgb*_LightGain;float4 hn=HsinHairCubicNormal(TEXTURE2D_ARGS(_Tex1,sampler_Hsin_linear_repeat),HSUV(ctx,_DefaultUV).xy,_Tex1_TexelSize);float3 hairNormal=HSNormalMap(ctx,float4(hn.r,1.0-hn.g,1.0,1.0),_P14.x);color=HsinAddHairHighlight(ctx,color,hairNormal,hairLitMask);return half4(MixFog(color,i.fog),saturate(s.a*_Tint.a));}
