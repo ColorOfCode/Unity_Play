@@ -1,0 +1,65 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: barbarian_008_fur_001
+  m_Shader: {fileID: 4800000, guid: 256b4635d2f3dbc4c80bf69f00ca2255, type: 3}
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _FlowMap:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 0, y: 0}
+        m_Offset: {x: 0, y: 0}
+    - _FurMaskTex:
+        m_Texture: {fileID: 2800000, guid: e573ba9cea2217e40b5234383bcac95b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Furnoise:
+        m_Texture: {fileID: 2800000, guid: dcf16d351b6a7974181837c058d6ebc2, type: 3}
+        m_Scale: {x: 10, y: 10}
+        m_Offset: {x: 0, y: 0}
+    - _MainTex:
+        m_Texture: {fileID: 2800000, guid: ad36285ee5d083047bd60589356aaa26, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - FURSTEP: 0.1
+    - _Clip: 0.5
+    - _DitherClip: 1
+    - _FurAlphaReduce: 3
+    - _FurFlowLength: 0
+    - _FurLength: 0.292683
+    - _FurMadkpow: 1.5
+    - _FurnoiseScale: 0.5
+    - _GravityStrength: 0.3
+    - _LightFilter: -0.5
+    - _Offset: 1
+    - _SidePower: 2.17
+    - _Specular: 0.81
+    - _WobbleX: -0
+    - _WobbleZ: -0
+    m_Colors:
+    - _Color: {r: 1, g: 1, b: 1, a: 0}
+    - _ForceGlobal: {r: -0.5, g: 0, b: 0.9, a: 0}
+    - _Gravity: {r: 0, g: 0, b: 0, a: 0}
+    - _OcclusionColor: {r: 1, g: 1, b: 1, a: 1}
+    - _SPColor1: {r: 0.9528302, g: 0.30113026, b: 0.30793178, a: 1}
+    - _SPColor2: {r: 1, g: 0.41427746, b: 0.3537736, a: 1}
+    - _SpecExp: {r: 20, g: -0.3, b: 0.2, a: 4.92}
+    - _UVoffset: {r: 3, g: 0.5, b: 0, a: 0}
+  m_BuildTextureStacks: []

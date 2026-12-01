@@ -1,7 +1,20 @@
 Shader "Hsin/Blender/Shared Hair 01"
 {
 Properties{
+[ToggleUI] _HairOriginalEnabled ("Enable Original Highlight", Float) = 1
+_HairOriginalStrength ("Original Highlight Strength", Range(0,10)) = 1
+_HairOriginalWidth ("Original Highlight Width", Range(0,1)) = 0.5
 _HairSourceSpecularGain ("Blender Original Specular Calibration", Range(0,8)) = 1
+_HairOriginalNormalStrength ("Original Normal Strength", Range(0,2)) = 0.75
+[Enum(UV0,0,UV1,1,UV2,2,UV3,3,UV4,4)] _HairOriginalUV ("Original Highlight UV Channel", Float) = 0
+_HairOriginalUVTransform ("Original UV Tiling XY Offset ZW", Vector) = (1,1,0,0)
+_HairOriginalHNRed ("Original HN Red Channel Weights", Vector) = (1,0,0,0)
+_HairOriginalHNGreen ("Original HN Green Channel Weights", Vector) = (0,1,0,0)
+_HairOriginalHNInvert ("Original HN Invert Green", Range(0,1)) = 1
+_HairOriginalHNBlue ("Original HN Blue", Range(0,1)) = 1
+_HairOriginalCoat ("Original Clear Coat", Range(0,1)) = 0
+_HairOriginalCoatRoughness ("Original Clear Coat Roughness", Range(0,1)) = 0
+_HairOriginalCoatNormal ("Original Coat Normal Tangent Space (Zero Uses Mesh)", Vector) = (0,0,0,0)
 [Header(Bangs Transparency)]
 _BangsOpacity ("Transparent Area Opacity", Range(0,1)) = 0.35
 _BangsOpacityStrength ("Blender Transparency Strength", Range(0,1)) = 1
@@ -14,6 +27,7 @@ _HairShadowSoftness ("Hair Shade Transition Softness", Range(0,0.25)) = 0.16
 _HairHighlightStrength ("Highlight Strength (0 = Original)", Range(0,10)) = 0.8
 [HDR] _HairHighlightColor ("Highlight Color", Color) = (1,1,1,1)
 _HairHighlightWidth ("Highlight Width", Range(0,1)) = 0.4
+_HairHighlightDarkInfluence ("Dark Region Influence (0 Ignore - 1 Full)", Range(0,1)) = 1
 [HideInInspector] _HairHighlightExponent ("Legacy Highlight Exponent", Float) = 120
 [HideInInspector] _HairHighlightMaskThreshold ("Highlight Lit Mask Threshold", Range(0,0.95)) = 0.5
 [HideInInspector] _HairHighlightMaskSoftness ("Highlight Lit Mask Softness", Range(0.001,0.5)) = 0.15
@@ -29,12 +43,17 @@ _HairSecondaryOffset ("Secondary Band Offset", Range(-0.5,0.5)) = 0.18
 _HairBandViewFalloff ("Band View Falloff (0 Ring - 1 Focused)", Range(0,1)) = 0.5
 _HairRadialNormalBlend ("Mesh Normal Blend", Range(0,1)) = 0.23
 _HairDetailNormalStrength ("Existing Strand Normal Detail", Range(0,1)) = 0.3
+[Header(Strand Direction)]
 [Enum(UV0,0,UV1,1,UV2,2,UV3,3,UV4,4)] _HairStrandUV ("Strand UV Channel", Float) = 0
-_HairStrandNoise ("Strand Breakup", Range(0,0.3)) = 0.08
-_HairStrandTiling ("Strand Tiling XY", Vector) = (90,2,0,0)
+[Enum(U,0,V,1)] _HairUVFlowAxis ("Strand Direction Axis", Float) = 1
+_HairUVFlowStrength ("UV Direction Influence", Range(0,1)) = 1
+[Header(Strand Noise)]
+[Enum(UV0,0,UV1,1,UV2,2,UV3,3,UV4,4)] _HairNoiseUV ("Noise UV Channel", Float) = 0
+_HairStrandNoise ("Strand Noise Strength (0 = Off)", Range(0,0.3)) = 0.08
+_HairStrandTiling ("Noise Tiling XY", Vector) = (90,2,0,0)
 _HairChromaticTint ("Green Pink Fringe", Range(0,1)) = 0.12
 _HairCenterOffset ("Sphere Center In Head Space", Vector) = (0,0.04,0,0)
-[Enum(Normal,0,Highlight,1,LitMask,2,LocalShadow,3,Undercoat,4,Strands,5)] _HairHighlightDebug ("Hair Debug View", Float) = 0
+[Enum(Normal,0,Highlight,1,LitMask,2,LocalShadow,3,Undercoat,4,Strands,5,FlowDirection,6)] _HairHighlightDebug ("Hair Debug View", Float) = 0
 [HideInInspector] _HairHeadOriginWS ("Head Origin And Scale", Vector) = (0,0,0,0)
 
 [MainColor] _Tint ("Overall Tint", Color) = (1,1,1,1)
@@ -71,37 +90,37 @@ _Cutoff ("Alpha Cutoff", Range(0,1)) = 0.1
 [HideInInspector] _P18("Node _P18",Vector)=(1,1,1,1)
 [HideInInspector] _P19("Node _P19",Vector)=(0.499999762,0.499999762,0.499999762,1)
 [HideInInspector] _P20("Node _P20",Vector)=(0,0,0,1)
-[HideInInspector] _P21("Node _P21",Vector)=(0.5,0,0,0)
-[HideInInspector] _P22("Node _P22",Vector)=(1.5,0,0,0)
-[HideInInspector] _P23("Node _P23",Vector)=(1.5,0,0,0)
-[HideInInspector] _P24("Node _P24",Vector)=(1,0,0,0)
-[HideInInspector] _P25("Node _P25",Vector)=(3,0,0,0)
-[HideInInspector] _P26("Node _P26",Vector)=(1.5,0,0,0)
-[HideInInspector] _P27("Node _P27",Vector)=(1,0,0,0)
-[HideInInspector] _P28("Node _P28",Vector)=(0.00999999978,0,0,0)
-[HideInInspector] _P29("Node _P29",Vector)=(0.99000001,0,0,0)
-[HideInInspector] _P30("Node _P30",Vector)=(0,0,0,1)
-[HideInInspector] _P31("Node _P31",Vector)=(1,1,1,1)
-[HideInInspector] _P32("Node _P32",Vector)=(0,0,0,1)
-[HideInInspector] _P33("Node _P33",Vector)=(0.25,0.25,0.25,1)
-[HideInInspector] _P34("Node _P34",Vector)=(0,1,0,0)
-[HideInInspector] _P35("Node _P35",Vector)=(0.00999999978,0,0,0)
-[HideInInspector] _P36("Node _P36",Vector)=(0.99000001,0,0,0)
-[HideInInspector] _P37("Node _P37",Vector)=(1,1,1,1)
-[HideInInspector] _P38("Node _P38",Vector)=(0,0,0,1)
-[HideInInspector] _P39("Node _P39",Vector)=(0,0,0,1)
-[HideInInspector] _P40("Node _P40",Vector)=(0,0,0,0)
-[HideInInspector] _P41("Node _P41",Vector)=(0.0500000007,0,0,0)
-[HideInInspector] _P42("Node _P42",Vector)=(0.550000012,0,0,0)
-[HideInInspector] _P43("Node _P43",Vector)=(0,0,0,1)
-[HideInInspector] _P44("Node _P44",Vector)=(1,1,1,1)
-[HideInInspector] _P45("Node _P45",Vector)=(1,0,0,0)
-[HideInInspector] _P46("Node _P46",Vector)=(0,0,1,0)
-[HideInInspector] _P47("Node _P47",Vector)=(0.00999999978,0,0,0)
-[HideInInspector] _P48("Node _P48",Vector)=(0.99000001,0,0,0)
-[HideInInspector] _P49("Node _P49",Vector)=(0,0,0,1)
-[HideInInspector] _P50("Node _P50",Vector)=(1,1,1,1)
-[HideInInspector] _P51("Node _P51",Vector)=(1,0,0,0)
+_P21("Original Hue",Vector)=(0.5,0,0,0)
+_P22("Original Saturation",Vector)=(1.5,0,0,0)
+_P23("Original Value",Vector)=(1.5,0,0,0)
+_P24("Original Color Factor",Vector)=(1,0,0,0)
+_P25("Original Brightness",Vector)=(3,0,0,0)
+_P26("Original Contrast",Vector)=(1.5,0,0,0)
+_P27("Original Red Mask Channel Weights",Vector)=(1,0,0,0)
+_P28("Original Red Mask Ramp Start",Vector)=(0.00999999978,0,0,0)
+_P29("Original Red Mask Ramp End",Vector)=(0.99000001,0,0,0)
+_P30("Original Red Mask Start Color",Color)=(0,0,0,1)
+_P31("Original Red Mask End Color",Color)=(1,1,1,1)
+[HDR] _P32("Original BSDF Base Color",Color)=(0,0,0,1)
+[HDR] _P33("Original BSDF Specular Color",Color)=(0.25,0.25,0.25,1)
+_P34("Original Roughness Channel Weights",Vector)=(0,1,0,0)
+_P35("Original Roughness Ramp Start",Vector)=(0.00999999978,0,0,0)
+_P36("Original Roughness Ramp End",Vector)=(0.99000001,0,0,0)
+_P37("Original Roughness Start Color",Color)=(1,1,1,1)
+_P38("Original Roughness End Color",Color)=(0,0,0,1)
+[HDR] _P39("Original Emissive Color",Color)=(0,0,0,1)
+_P40("Original BSDF Transparency",Vector)=(0,0,0,0)
+_P41("Original Specular Ramp Start",Vector)=(0.0500000007,0,0,0)
+_P42("Original Specular Ramp End",Vector)=(0.550000012,0,0,0)
+_P43("Original Specular Ramp Start Color",Color)=(0,0,0,1)
+_P44("Original Specular Ramp End Color",Color)=(1,1,1,1)
+_P45("Original Red Mask Blend",Vector)=(1,0,0,0)
+_P46("Original Blue Mask Channel Weights",Vector)=(0,0,1,0)
+_P47("Original Blue Mask Ramp Start",Vector)=(0.00999999978,0,0,0)
+_P48("Original Blue Mask Ramp End",Vector)=(0.99000001,0,0,0)
+_P49("Original Blue Mask Start Color",Color)=(0,0,0,1)
+_P50("Original Blue Mask End Color",Color)=(1,1,1,1)
+_P51("Original Blue Mask Blend",Vector)=(1,0,0,0)
 [HideInInspector] _P52("Node _P52",Vector)=(1,0,0,0)
 [HideInInspector] _P53("Node _P53",Vector)=(1,0,0,0)
 [HideInInspector] _P54("Node _P54",Vector)=(1,0,0,0)
@@ -116,8 +135,10 @@ _Tex3("T_R2T1XinMd10011Bangs_FTM.png",2D)="white"{}
 }
 SubShader{Tags{"RenderPipeline"="UniversalPipeline" "RenderType"="Opaque" "Queue"="Geometry"}
 HLSLINCLUDE
+#define HSIN_BANGS_HIGHLIGHT_V3 1
 #define HSIN_HAIR_LOCAL_SHADOWS
 #include "HsinNodeRuntime.hlsl"
+#include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/DeclareDepthTexture.hlsl"
 CBUFFER_START(UnityPerMaterial)
 float4 _Tint,_BoundsMin,_BoundsSize,_HeadForward,_HeadRight;
 float _LightGain,_SrcBlend,_DstBlend,_ZWrite,_Cull,_AlphaClip,_Cutoff,_DefaultUV;
@@ -186,10 +207,17 @@ float _HairSecondaryOffset,_HairBandViewFalloff,_HairHighlightWidth,_HairSeconda
 float _HairHighlightStrength,_HairHighlightExponent,_HairHighlightShift,_HairSecondaryStrength;
 float _HairRadialNormalBlend,_HairDetailNormalStrength,_HairStrandNoise,_HairChromaticTint,_HairHighlightDebug;
 float _HairSourceSpecularGain;
+float _HairOriginalEnabled,_HairOriginalStrength,_HairOriginalWidth;
+float _HairOriginalNormalStrength,_HairOriginalUV,_HairOriginalHNInvert,_HairOriginalHNBlue;
+float4 _HairOriginalUVTransform,_HairOriginalHNRed,_HairOriginalHNGreen;
+float _HairOriginalCoat,_HairOriginalCoatRoughness;
+float4 _HairOriginalCoatNormal;
+float4 _Tex2_TexelSize;
 float _HairShadowSoftness,_HairDiffuseNormalInfluence,_HairShadeStrength;
 float4 _Tex1_TexelSize;
 float _HairHighlightMaskThreshold,_HairHighlightMaskSoftness;
 float _HairUndercoatStrength,_HairUndercoatWidth,_HairUndercoatOffset,_HairStrandUV;
+float _HairUVFlowAxis,_HairUVFlowStrength,_HairNoiseUV,_HairHighlightDarkInfluence;
 float4 _HairUndercoatColor;
 float _BangsOpacity,_BangsOpacityStrength;
 CBUFFER_END
@@ -198,10 +226,24 @@ TEXTURE2D(_Tex1);
 TEXTURE2D(_Tex2);
 TEXTURE2D(_Tex3);
 
-HSVaryings HSVert(HSAttributes v){HSVaryings o=(HSVaryings)0;UNITY_SETUP_INSTANCE_ID(v);UNITY_TRANSFER_INSTANCE_ID(v,o);UNITY_INITIALIZE_VERTEX_OUTPUT_STEREO(o);VertexPositionInputs p=GetVertexPositionInputs(v.positionOS.xyz);o.positionCS=p.positionCS;o.posWS=p.positionWS;o.posOS=v.positionOS.xyz;o.N=TransformObjectToWorldNormal(v.normalOS);o.T=half4(TransformObjectToWorldDir(v.tangentOS.xyz),v.tangentOS.w*GetOddNegativeScale());o.uv01=float4(v.uv0,v.uv1);o.uv23=float4(v.uv2,v.uv3);o.uv4=v.uv4;o.color=v.color;o.fog=ComputeFogFactor(p.positionCS.z);return o;}
-HSContext HSCtx(HSVaryings i,bool front){HSContext c=(HSContext)0;c.uv0=i.uv01.xy;c.uv1=i.uv01.zw;c.uv2=i.uv23.xy;c.uv3=i.uv23.zw;c.uv4=i.uv4;c.posWS=i.posWS;c.posOS=i.posOS;c.N=normalize(i.N)*(front?1:-1);c.geoN=c.N;c.T=normalize(i.T.xyz)*(front?1:-1);c.B=cross(c.N,c.T)*i.T.w*(front?1:-1);c.V=GetWorldSpaceNormalizeViewDir(c.posWS);c.L=normalize(_MainLightPosition.xyz);c.viewRay=mul((float3x3)UNITY_MATRIX_V,-c.V);c.generated=(i.posOS-_BoundsMin.xyz)/HSNonZero3(_BoundsSize.xyz);c.color=i.color;c.backface=front?0:1;c.screenUV=GetNormalizedScreenSpaceUV(i.positionCS);c.ao=1;c.localShadow=HsinHairLocalShadow(c.posWS,c.geoN);
+HSVaryings HSVert(HSAttributes v){HSVaryings o=(HSVaryings)0;UNITY_SETUP_INSTANCE_ID(v);UNITY_TRANSFER_INSTANCE_ID(v,o);UNITY_INITIALIZE_VERTEX_OUTPUT_STEREO(o);VertexPositionInputs p=GetVertexPositionInputs(v.positionOS.xyz);o.positionCS=p.positionCS;o.posWS=p.positionWS;o.posOS=v.positionOS.xyz;o.N=TransformObjectToWorldNormal(v.normalOS);o.T=half4(TransformObjectToWorldDir(v.tangentOS.xyz),v.tangentOS.w*GetOddNegativeScale());o.uv01=float4(v.uv0,v.uv1);o.uv23=float4(v.uv2,v.uv3);o.uv4=v.uv4;o.hairFlow01=v.hairFlow01;o.hairFlow23=v.hairFlow23;o.hairFlow4=v.hairFlow4;o.color=v.color;o.fog=ComputeFogFactor(p.positionCS.z);return o;}
+HSContext HSCtx(HSVaryings i,bool front){HSContext c=(HSContext)0;c.uv0=i.uv01.xy;c.uv1=i.uv01.zw;c.uv2=i.uv23.xy;c.uv3=i.uv23.zw;c.uv4=i.uv4;c.hairFlow01=i.hairFlow01;c.hairFlow23=i.hairFlow23;c.hairFlow4=i.hairFlow4;c.posWS=i.posWS;c.posOS=i.posOS;c.N=normalize(i.N)*(front?1:-1);c.geoN=c.N;c.T=normalize(i.T.xyz)*(front?1:-1);c.B=cross(c.N,c.T)*i.T.w*(front?1:-1);c.V=GetWorldSpaceNormalizeViewDir(c.posWS);c.L=normalize(_MainLightPosition.xyz);c.viewRay=mul((float3x3)UNITY_MATRIX_V,-c.V);c.generated=(i.posOS-_BoundsMin.xyz)/HSNonZero3(_BoundsSize.xyz);c.color=i.color;c.backface=front?0:1;c.screenUV=GetNormalizedScreenSpaceUV(i.positionCS);c.ao=1;c.localShadow=HsinHairLocalShadow(c.posWS,c.geoN);
 #if defined(_SCREEN_SPACE_OCCLUSION)
-c.ao=GetScreenSpaceAmbientOcclusion(c.screenUV).indirectAmbientOcclusion;
+// SSAO belongs to the opaque surface stored in the prepass, not to
+// this alpha-blended card. Reject samples from a different depth layer.
+float rawDepth=SampleSceneDepth(c.screenUV);
+float opaqueDepth=LinearEyeDepth(rawDepth,_ZBufferParams);
+if(unity_OrthoParams.w>.5){
+ #if UNITY_REVERSED_Z
+ rawDepth=1.0-rawDepth;
+ #endif
+ opaqueDepth=lerp(_ProjectionParams.y,_ProjectionParams.z,rawDepth);
+}
+float hairDepth=-TransformWorldToView(c.posWS).z;
+float depthTolerance=max(0.0002,abs(_HairHeadOriginWS.w)*0.001);
+float layerDistance=abs(opaqueDepth-hairDepth)/depthTolerance;
+float aoConfidence=exp2(-4.0*layerDistance*layerDistance);
+c.ao=lerp(1.0,GetScreenSpaceAmbientOcclusion(c.screenUV).indirectAmbientOcclusion,aoConfidence);
 #endif
 return c;}
 float3 _LightDirection,_LightPosition;
@@ -223,10 +265,9 @@ return o;}
 #include "HsinHairShading.hlsl"
 #include "Graph_ee37311f6a1b.hlsl"
 
-#define HSIN_BANGS_HIGHLIGHT_V3 1
 #include "HsinHairHighlight.hlsl"
 
-half4 HSFrag(HSVaryings i,bool front:SV_IsFrontFace):SV_Target{UNITY_SETUP_INSTANCE_ID(i);UNITY_SETUP_STEREO_EYE_INDEX_POST_VERTEX(i);HSContext ctx=HSCtx(i,front);float hairLitMask;float4 s=HSGraphHair(ctx,hairLitMask);if(_AlphaClip>0.5)clip(s.a-_Cutoff);else clip(s.a-0.0001);if(_HairHighlightDebug>6.5)return half4(s.a.xxx,1);float3 color=s.rgb/max(s.a,0.0001)*_Tint.rgb*_LightGain;float4 hn=HsinHairCubicNormal(TEXTURE2D_ARGS(_Tex1,sampler_Hsin_linear_repeat),HSUV(ctx,_DefaultUV).xy,_Tex1_TexelSize);float3 hairNormal=HSNormalMap(ctx,float4(hn.r,1.0-hn.g,1.0,1.0),_P14.x);color=HsinAddHairHighlight(ctx,color,hairNormal,hairLitMask);return half4(MixFog(color,i.fog),saturate(s.a*_Tint.a));}
+half4 HSFrag(HSVaryings i,bool front:SV_IsFrontFace):SV_Target{UNITY_SETUP_INSTANCE_ID(i);UNITY_SETUP_STEREO_EYE_INDEX_POST_VERTEX(i);HSContext ctx=HSCtx(i,front);float hairLitMask;float4 s=HSGraphHair(ctx,hairLitMask);if(_AlphaClip>0.5)clip(s.a-_Cutoff);else clip(s.a-0.0001);if(_HairHighlightDebug>6.5 && _HairHighlightDebug<7.5)return half4(s.a.xxx,1);float3 color=s.rgb/max(s.a,0.0001)*_Tint.rgb*_LightGain;float4 hn=HsinHairCubicNormal(TEXTURE2D_ARGS(_Tex1,sampler_Hsin_linear_repeat),HSUV(ctx,_DefaultUV).xy,_Tex1_TexelSize);float3 hairNormal=HSNormalMap(ctx,float4(hn.r,1.0-hn.g,1.0,1.0),_P14.x);float3 painted=SAMPLE_TEXTURE2D(_Tex0,sampler_Hsin_linear_repeat,HSUV(ctx,_DefaultUV).xy).rgb;float paintedLit=smoothstep(0.015,0.18,dot(painted,float3(0.2126,0.7152,0.0722)));color=HsinAddHairHighlight(ctx,color,hairNormal,hairLitMask,paintedLit);return half4(MixFog(color,i.fog),saturate(s.a*_Tint.a));}
 half4 HSDepth(HSVaryings i,bool front:SV_IsFrontFace):SV_Target{float4 s=HSGraph(HSCtx(i,front));clip(s.a-max(_Cutoff,0.01));return 0;}
 half4 HSNormals(HSVaryings i,bool front:SV_IsFrontFace):SV_Target{float4 s=HSGraph(HSCtx(i,front));clip(s.a-max(_Cutoff,0.01));float3 n=normalize(i.N)*(front?1:-1);
 #if defined(_GBUFFER_NORMALS_OCT)
@@ -302,4 +343,5 @@ HLSLPROGRAM
 #pragma multi_compile_instancing
 #pragma multi_compile_fragment _ _GBUFFER_NORMALS_OCT
 ENDHLSL}
-}FallBack Off}
+}CustomEditor "HsinBangsShaderGUI"
+FallBack Off}

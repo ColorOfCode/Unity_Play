@@ -6,17 +6,26 @@
 struct HSAttributes {
  float4 positionOS:POSITION;float3 normalOS:NORMAL;float4 tangentOS:TANGENT;
  float2 uv0:TEXCOORD0;float2 uv1:TEXCOORD1;float2 uv2:TEXCOORD2;float2 uv3:TEXCOORD3;float2 uv4:TEXCOORD4;
+ #if defined(HSIN_BANGS_HIGHLIGHT_V3)
+ float4 hairFlow01:TEXCOORD5;float4 hairFlow23:TEXCOORD6;float4 hairFlow4:TEXCOORD7;
+ #endif
  float4 color:COLOR;UNITY_VERTEX_INPUT_INSTANCE_ID
 };
 struct HSVaryings {
  float4 positionCS:SV_POSITION;float4 uv01:TEXCOORD0;float4 uv23:TEXCOORD1;float2 uv4:TEXCOORD2;
  float3 posWS:TEXCOORD3;half3 N:TEXCOORD4;half4 T:TEXCOORD5;float3 posOS:TEXCOORD6;half4 color:COLOR;float fog:TEXCOORD7;
+ #if defined(HSIN_BANGS_HIGHLIGHT_V3)
+ float4 hairFlow01:TEXCOORD8;float4 hairFlow23:TEXCOORD9;float4 hairFlow4:TEXCOORD10;
+ #endif
  UNITY_VERTEX_INPUT_INSTANCE_ID UNITY_VERTEX_OUTPUT_STEREO
 };
 struct HSContext {
  float2 uv0,uv1,uv2,uv3,uv4;float3 posWS,posOS,N,geoN,T,B,V,L,generated,viewRay;
  float4 color;float backface,ao;float2 screenUV;
 float localShadow;
+ #if defined(HSIN_BANGS_HIGHLIGHT_V3)
+ float4 hairFlow01,hairFlow23,hairFlow4;
+ #endif
 };
 SAMPLER(sampler_Hsin_linear_repeat);
 SAMPLER(sampler_Hsin_linear_clamp);

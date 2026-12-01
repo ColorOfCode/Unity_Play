@@ -4,6 +4,21 @@ float4 HSRamp2(float x){float4 c=_P37;c=lerp(c,_P38,saturate((x-_P35.x)/max(_P36
 float4 HSRamp3(float x){float4 c=_P43;c=lerp(c,_P44,saturate((x-_P41.x)/max(_P42.x-_P41.x,1e-7)));return c;}
 float4 HSRamp4(float x){float4 c=_P49;c=lerp(c,_P50,saturate((x-_P47.x)/max(_P48.x-_P47.x,1e-7)));return c;}
 float4 HSRamp5(float x){float4 c=_P57;c=lerp(c,_P58,saturate((x-_P55.x)/max(_P56.x-_P55.x,1e-7)));return c;}
+// Same Specular BSDF path; coat is an optional second physical GGX lobe.
+// Blender's original coat is zero, so the existing result is unchanged at zero.
+float4 HsinOriginalSpecular(HSContext ctx,float rough,float3 normal){
+ float4 base=HSSpecularSurface(ctx,_P32,_P33,rough,_P39,_P40.x,normal);
+ float coat=saturate(_HairOriginalCoat);
+ if(coat>0){
+  float3 cn=ctx.geoN;
+  if(dot(_HairOriginalCoatNormal.xyz,_HairOriginalCoatNormal.xyz)>1e-8)
+   cn=HSSafeNormalize(ctx.T*_HairOriginalCoatNormal.x+ctx.B*_HairOriginalCoatNormal.y+ctx.geoN*_HairOriginalCoatNormal.z);
+  float3 unused,coatSpec;HSLighting(ctx,cn,saturate(_HairOriginalCoatRoughness),float3(.04,.04,.04),unused,coatSpec);
+  float fresnel=.04+.96*HSPow5(1-saturate(dot(cn,ctx.V)));
+  base.rgb=base.rgb*(1-coat*fresnel)+coatSpec*coat*saturate(1-_P40.x);
+ }
+ return base;
+}
 float4 HSGraphHair(HSContext ctx,out float hairLitMask){
 float4 n0=float4(0,0,0,0);
 float3 n1=HSUV(ctx,_DefaultUV);
@@ -31,16 +46,26 @@ float n20=saturate(n19);
 hairLitMask=saturate(1.0-n20);
 n20*=_HairShadeStrength;
 float4 n21=lerp(n3,n4,n20);
+float4 n41=n21;
+if(_HairOriginalEnabled>.5 && _HairOriginalStrength>0){
 float4 n22=HSHueSaturation(n2,_P21.x,_P22.x,_P23.x,_P24.x);
 float4 n23=HSBrightContrast(n22,_P25.x,_P26.x);
-float3 n24=HSUV(ctx,_DefaultUV);
-float4 n25=SAMPLE_TEXTURE2D(_Tex2,sampler_Hsin_linear_repeat,(n24).xy);
+float2 originalUV=HSUV(ctx,_HairOriginalUV).xy*_HairOriginalUVTransform.xy+_HairOriginalUVTransform.zw;
+// HM uses Blender Cubic interpolation for all three source mask channels.
+float4 n25=HsinHairCubicNormal(TEXTURE2D_ARGS(_Tex2,sampler_Hsin_linear_repeat),originalUV,_Tex2_TexelSize);
 float n26=dot(n25,_P27);
 float4 n27=HSRamp1(n26);
 float n28=dot(n25,_P34);
 float4 n29=HSRamp2(n28);
 float n30=dot(n29.rgb,float3(0.2126,0.7152,0.0722));
-float4 n31=HSSpecularSurface(ctx,_P32,_P33,n30,_P39,_P40.x,n13);
+// Width modifies the existing roughness, not the band generation method.
+// 0.5 is neutral, 0 is narrower, 1 is wider; the HM variation is retained.
+n30=saturate(n30*exp2((_HairOriginalWidth-.5)*4.0));
+float4 originalHN=HsinHairCubicNormal(TEXTURE2D_ARGS(_Tex1,sampler_Hsin_linear_repeat),originalUV,_Tex1_TexelSize);
+float originalR=dot(originalHN,_HairOriginalHNRed);
+float originalG=lerp(dot(originalHN,_HairOriginalHNGreen),1-dot(originalHN,_HairOriginalHNGreen),_HairOriginalHNInvert);
+float3 originalNormal=HSNormalMap(ctx,float4(originalR,originalG,_HairOriginalHNBlue,1),_HairOriginalNormalStrength);
+float4 n31=HsinOriginalSpecular(ctx,n30,originalNormal);
 n31.rgb*=_HairSourceSpecularGain;
 float4 n32=n31;
 float n33=dot(n32.rgb,float3(0.2126,0.7152,0.0722));
@@ -51,7 +76,8 @@ float4 n37=HSRamp4(n36);
 float4 n38=HSBlend_MULTIPLY(n35,n37,_P51.x);
 float n39=dot(n38.rgb,float3(0.2126,0.7152,0.0722));
 float n40=saturate(n39);
-float4 n41=HSBlend_LIGHTEN(n21,n23,n40);
+n41=HSBlend_LIGHTEN(n21,n23,saturate(n40*_HairOriginalStrength));
+}
 float4 n47=float4(HSLightingTint(n15.rgb,_P52.x),1);
 float4 n48=HSBlend_MULTIPLY(n41,n47,_P53.x);
 float4 n49=float4(n48.rgb,1);

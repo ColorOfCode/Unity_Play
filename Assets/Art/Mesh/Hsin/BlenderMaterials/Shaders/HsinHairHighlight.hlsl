@@ -14,10 +14,42 @@ float HsinHairLobe(float signedTH,float sharpness)
 float HsinHairWidthLobe(float signedTH,float bandWidth)
 {
  float w=saturate(bandWidth);
- float sigma=max(lerp(0.001,0.6,w*w),fwidth(signedTH)*0.45);
+ float sigma=lerp(0.001,0.6,w*w);
+ #if defined(HSIN_BANGS_HIGHLIGHT_V3)
+ // Approximate pixel integration of the warped Gaussian. Preserve band energy
+ // instead of broadening to full brightness as the pixel footprint grows.
+ float variance=sigma*sigma+dot(float2(ddx(signedTH),ddy(signedTH)),float2(ddx(signedTH),ddy(signedTH)))/12.0;
+ return (sigma*rsqrt(variance))*exp(-0.5*signedTH*signedTH/variance);
+ #else
+ sigma=max(sigma,fwidth(signedTH)*0.45);
  return exp(-0.5*signedTH*signedTH/(sigma*sigma));
+ #endif
 }
-float3 HsinAddHairHighlight(HSContext ctx,float3 color,float3 detailNormalWS,float materialLitMask)
+#if defined(HSIN_BANGS_HIGHLIGHT_V3)
+// Read the selected UV's smooth longitudinal direction in the skinned frame.
+// This path never reads noise strength, tiling, or the noise UV channel.
+float3 HsinHairUVFlow(HSContext ctx,float2 uv,float3 shadingNormal,float3 reference){
+ float weight=saturate(_HairUVFlowStrength);
+ if(weight<=0)return reference;
+ int channel=clamp((int)round(_HairStrandUV),0,4);
+ float present=fmod(floor(ctx.hairFlow4.z/exp2((float)channel)),2.0);
+ if(ctx.hairFlow4.w<.5||present<.5)return reference;
+ float2 coeff=channel==0?ctx.hairFlow01.xy:channel==1?ctx.hairFlow01.zw:
+     channel==2?ctx.hairFlow23.xy:channel==3?ctx.hairFlow23.zw:ctx.hairFlow4.xy;
+ if(dot(coeff,coeff)<1e-8)return reference;
+ // V follows the length of the rectangular UV strip; U runs across it.
+ if(_HairUVFlowAxis<.5)coeff=float2(-coeff.y,coeff.x);
+ float3 flow=ctx.T*coeff.x+ctx.B*coeff.y;
+ flow-=shadingNormal*dot(shadingNormal,flow);
+ if(dot(flow,flow)<1e-12)return reference;
+ flow=normalize(flow);
+ // Anisotropic fibre orientation is an unoriented line. Keep its hemisphere
+ // consistent with the existing band offsets even on mirrored UV islands.
+ if(dot(flow,reference)<0)flow=-flow;
+ return HSSafeNormalize(lerp(reference,flow,weight));
+}
+#endif
+float3 HsinAddHairHighlight(HSContext ctx,float3 color,float3 detailNormalWS,float materialLitMask,float paintedLitMask=1.0)
 {
  if(_HairHighlightEnabled<0.5)return color;
  if(_HairHighlightStrength<=0.0 && _HairHighlightDebug<0.5)return color;
@@ -30,11 +62,23 @@ float3 HsinAddHairHighlight(HSContext ctx,float3 color,float3 detailNormalWS,flo
  float3 n=HSSafeNormalize(lerp(radial,ctx.N,_HairRadialNormalBlend)
      +(detailNormalWS-ctx.N)*_HairDetailNormalStrength);
  float3 tangent=HSSafeNormalize(up-n*dot(up,n));
- // Rectangular strand UV can be selected after the artist supplies it.
+ #if defined(HSIN_BANGS_HIGHLIGHT_V3)
+ float2 strandUV=HSUV(ctx,_HairStrandUV).xy;
+ tangent=HsinHairUVFlow(ctx,strandUV,n,tangent);
+ // Noise has its own coordinate selector and an independent strength.
+ float2 uv=HSUV(ctx,_HairNoiseUV).xy;
+ #else
  float2 uv=HSUV(ctx,_HairStrandUV).xy;
+ #endif
  float3 noiseCoord=float3(uv*_HairStrandTiling.xy,0.0);
  float noise=(HSNoise(noiseCoord)+0.5*HSNoise(noiseCoord*2.03+17.1))/1.5;
+ #if defined(HSIN_BANGS_HIGHLIGHT_V3)
+ // Strength is a UV-space displacement, independent of zoom/resolution.
+ // Pixel filtering belongs to the final lobe, never to the warp amplitude.
+ float filter=1.0;
+ #else
  float filter=1.0-smoothstep(0.7,2.0,length(fwidth(noiseCoord.xy)));
+ #endif
  float strandShift=(noise-0.5)*2.0*_HairStrandNoise*filter;
  Light light=GetMainLight(HSShadowCoord(ctx.posWS));
  float localShadow=ctx.localShadow;
@@ -56,9 +100,14 @@ float3 HsinAddHairHighlight(HSContext ctx,float3 color,float3 detailNormalWS,flo
  float alignment=saturate(0.5+0.5*dot(bandAzimuth,viewAzimuth));
  float falloffPower=exp2(5.0*saturate(_HairBandViewFalloff))-1.0;
  float bandFalloff=pow(max(alignment,1e-6),falloffPower);
- // The added layer is deliberately independent of toon/material shadow
- // masks, cast shadows and diffuse-facing tests, as requested for Bangs.
- float visibility=bandFalloff*light.distanceAttenuation
+ // Combine form/toon shading, painted black tips, scene/local shadows and AO.
+ // min avoids multiplying occlusion already present in the toon mask twice.
+ float3 diffuseNormal=HSSafeNormalize(lerp(ctx.geoN,detailNormalWS,_HairDiffuseNormalInfluence));
+ float facing=smoothstep(-0.05,0.2,dot(diffuseNormal,light.direction));
+ float castLit=saturate(HsinCharacterShadowAttenuation(light.shadowAttenuation,localShadow));
+ float darkLit=min(min(saturate(materialLitMask),saturate(paintedLitMask)),min(facing,min(castLit,saturate(ctx.ao))));
+ float darkVisibility=lerp(1.0,darkLit,saturate(_HairHighlightDarkInfluence));
+ float visibility=bandFalloff*darkVisibility*light.distanceAttenuation
      *step(1e-4,max(light.color.r,max(light.color.g,light.color.b)));
  #else
  float3 diffuseNormal=HSSafeNormalize(lerp(ctx.geoN,detailNormalWS,_HairDiffuseNormalInfluence));
@@ -106,6 +155,12 @@ float3 HsinAddHairHighlight(HSContext ctx,float3 color,float3 detailNormalWS,flo
  float3 fringe=lerp(float3(1.0,0.80,1.0),float3(0.79,1.0,0.94),smoothstep(-0.12,0.12,signedTH));
  float3 tint=_HairHighlightColor.rgb*lerp(1.0.xxx,fringe,_HairChromaticTint);
  result+=max(tint-result,0.0)*saturate(lobe*_HairHighlightStrength*energy);
+ #if defined(HSIN_BANGS_HIGHLIGHT_V3)
+ if(_HairHighlightDebug>9.5)return saturate(ctx.ao).xxx;
+ if(_HairHighlightDebug>8.5)return darkLit.xxx;
+ if(_HairHighlightDebug>7.5)return (0.5+strandShift).xxx;
+ if(_HairHighlightDebug>5.5)return tangent*.5+.5;
+ #endif
  if(_HairHighlightDebug>4.5)return (noise*visibility).xxx;
  if(_HairHighlightDebug>3.5)return undercoat.xxx;
  if(_HairHighlightDebug>2.5)return localShadow.xxx;
