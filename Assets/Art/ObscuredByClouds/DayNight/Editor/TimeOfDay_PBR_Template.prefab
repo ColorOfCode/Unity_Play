@@ -46,12 +46,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 52c159f3343840049c07cdf037d77ce0, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  SkyboxMaterial: {fileID: 2100000, guid: 0256400fe6bd8e34781ad8a813aada40, type: 2}
+  SkyboxMaterial: {fileID: 2100000, guid: f2235e64303346040825d1386865effa, type: 2}
   SunLight: {fileID: 1323095498}
   MoonTexture: {fileID: 2800000, guid: 6b72a2244a564d94ba6c61eb96130094, type: 3}
   SunMoonAngleAdjust: -5
   UseTimeline: 1
-  Timeline: 15
+  Timeline: 12.5
   TimelineOffset: -12
   ProgressTime: 0
   TimelineSpeed: 1
@@ -340,21 +340,21 @@ MonoBehaviour:
   StarTilling: {x: 2, y: 2}
   CloudsBackgroundColor:
     serializedVersion: 2
-    key0: {r: 0.024299802, g: 0.020950131, b: 0.03020418, a: 1}
-    key1: {r: 0.027400175, g: 0.022245219, b: 0.024133788, a: 1}
-    key2: {r: 0.84313446, g: 0.5440239, b: 0.41445345, a: 0}
-    key3: {r: 0.88694495, g: 0.5496513, b: 0.40651357, a: 0}
-    key4: {r: 0.92978984, g: 0.613249, b: 0.47122645, a: 0}
-    key5: {r: 0.9076501, g: 0.69634306, b: 0.57327616, a: 0}
-    key6: {r: 0.90149844, g: 0.8105882, b: 0.7163482, a: 0}
+    key0: {r: 0, g: 0, b: 0, a: 1}
+    key1: {r: 0.010138399, g: 0.009416517, b: 0.016576907, a: 1}
+    key2: {r: 0.17385456, g: 0.19309373, b: 0.31489584, a: 0}
+    key3: {r: 0.3772595, g: 0.42129874, b: 0.6855345, a: 0}
+    key4: {r: 0.57232696, g: 0.4409437, b: 0.44819245, a: 0}
+    key5: {r: 0.31507847, g: 0.46480188, b: 0.5597484, a: 0}
+    key6: {r: 0.754717, g: 0.52450454, b: 0.52757406, a: 0}
     key7: {r: 0.96802735, g: 0.9273059, b: 0.94647384, a: 0}
     ctime0: 0
-    ctime1: 16384
-    ctime2: 24287
-    ctime3: 30262
+    ctime1: 14135
+    ctime2: 22616
+    ctime3: 31226
     ctime4: 35081
-    ctime5: 41634
-    ctime6: 47031
+    ctime5: 44461
+    ctime6: 59239
     ctime7: 65535
     atime0: 0
     atime1: 65535
@@ -365,7 +365,7 @@ MonoBehaviour:
     atime6: 0
     atime7: 0
     m_Mode: 0
-    m_NumColorKeys: 8
+    m_NumColorKeys: 7
     m_NumAlphaKeys: 2
   CloudsBackgroundBrightness:
     serializedVersion: 2
@@ -584,19 +584,19 @@ MonoBehaviour:
     serializedVersion: 2
     key0: {r: 0, g: 0, b: 0, a: 1}
     key1: {r: 0.010138399, g: 0.009416517, b: 0.016576907, a: 1}
-    key2: {r: 0.11754475, g: 0.21791089, b: 0.34470078, a: 0}
-    key3: {r: 0.05933598, g: 0.27628177, b: 0.4234918, a: 0}
-    key4: {r: 0, g: 0.32264206, b: 0.52473986, a: 0}
-    key5: {r: 0.07576444, g: 0.34738585, b: 0.5724759, a: 0}
+    key2: {r: 0, g: 0.034442086, b: 0.25157225, a: 0}
+    key3: {r: 0.57232696, g: 0.4409437, b: 0.44819245, a: 0}
+    key4: {r: 0.31507847, g: 0.46480188, b: 0.5597484, a: 0}
+    key5: {r: 0.754717, g: 0.52450454, b: 0.52757406, a: 0}
     key6: {r: 0.11141775, g: 0.35902983, b: 0.5949396, a: 0}
     key7: {r: 0, g: 0, b: 0, a: 0}
     ctime0: 0
     ctime1: 20046
-    ctime2: 26600
-    ctime3: 32768
-    ctime4: 40478
-    ctime5: 50501
-    ctime6: 65535
+    ctime2: 32125
+    ctime3: 40992
+    ctime4: 52428
+    ctime5: 65535
+    ctime6: 65407
     ctime7: 0
     atime0: 0
     atime1: 65535
@@ -607,13 +607,15 @@ MonoBehaviour:
     atime6: 0
     atime7: 0
     m_Mode: 0
-    m_NumColorKeys: 7
+    m_NumColorKeys: 6
     m_NumAlphaKeys: 2
   fogColorGradientInitialized: 1
-  FogStartDistance: 58
-  FogEndDistance: 250
+  FogStartDistance: 50
+  FogEndDistance: 200
   fogDistancesInitialized: 1
   GlobalFogStrength: 1
+  WaterFogInfluence: 0.365
+  SkyFogGradientWidth: 12
   GlobalAmbientLightStrength: 1
   AmbientLightByTimeline:
     serializedVersion: 2
@@ -829,11 +831,13 @@ MonoBehaviour:
     m_RotationOrder: 4
   UpdateEnvironment: 1
   EnvironmentUpdateInterval: 2
-  fogBaselineInitialized: 0
-  baselineFogEnabled: 0
-  baselineFogDensity: 0
-  baselineFogStart: 0
-  baselineFogEnd: 0
+  fogBaselineInitialized: 1
+  baselineFogEnabled: 1
+  baselineFogDensity: 0.001
+  baselineFogStart: 58
+  baselineFogEnd: 250
+  HDRISkybox: {fileID: 2100000, guid: 66f662cae8900eb45a62022a1d698f60, type: 2}
+  useHDRISky: 0
   VolumetricClouds: {fileID: 164316930517376230}
   CloudFogStrength: 1
   CloudFogDistanceScale: 65
@@ -863,7 +867,7 @@ Transform:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1323095496}
-  m_LocalRotation: {x: 0.16925369, y: -0.7091362, z: 0.1818978, w: 0.6598426}
+  m_LocalRotation: {x: -0.13057947, y: 0.86941963, z: -0.33762866, w: -0.33625215}
   m_LocalPosition: {x: 0, y: 0, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
@@ -882,7 +886,7 @@ Light:
   serializedVersion: 10
   m_Type: 1
   m_Shape: 0
-  m_Color: {r: 1, g: 0.9460222, b: 0.8267335, a: 1}
+  m_Color: {r: 1, g: 0.9660762, b: 0.8895134, a: 1}
   m_Intensity: 4
   m_Range: 10
   m_SpotAngle: 30
@@ -928,7 +932,7 @@ Light:
   m_BounceIntensity: 1
   m_ColorTemperature: 6570
   m_UseColorTemperature: 0
-  m_BoundingSphereOverride: {x: 0, y: 0, z: 0, w: 0}
+  m_BoundingSphereOverride: {x: 1, y: 0, z: 0, w: 102.41867}
   m_UseBoundingSphereOverride: 0
   m_UseViewFrustumForShadowCasterCull: 1
   m_ShadowRadius: 0
@@ -945,6 +949,16 @@ PrefabInstance:
       propertyPath: sun
       value: 
       objectReference: {fileID: 1323095497}
+    - target: {fileID: 7618682174244533954, guid: d2c181fc7ec08e14a87e1ac769a92281,
+        type: 3}
+      propertyPath: skyMode
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7618682174244533954, guid: d2c181fc7ec08e14a87e1ac769a92281,
+        type: 3}
+      propertyPath: densityMultiplier
+      value: 0.25
+      objectReference: {fileID: 0}
     - target: {fileID: 9011992522901580158, guid: d2c181fc7ec08e14a87e1ac769a92281,
         type: 3}
       propertyPath: m_Name

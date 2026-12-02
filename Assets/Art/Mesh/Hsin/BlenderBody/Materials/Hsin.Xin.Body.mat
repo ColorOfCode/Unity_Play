@@ -51,13 +51,14 @@ Material:
     - _DetailStrength: 0.2
     - _EnvironmentSpecular: 1
     - _LightBias: 0
-    - _LightScale: 0.75
+    - _LightScale: 1.81
     - _Roughness: 0.368
     - _SkinDebug: 0
     - _SkinEnvironmentInfluence: 0
     - _SkinReflectionInfluence: 0
-    - _SkinRimSoftness: 0.035
+    - _SkinRimSoftness: 0.2
     - _SkinRimStrength: 1
+    - _SkinScreenAOInfluence: 0
     - _SkinShadowSoftness: 0.025
     - _SpecularStrength: 0.694
     - _UVChannel: 0

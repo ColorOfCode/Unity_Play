@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Skybox_ObscuredByClouds 1
+  m_Shader: {fileID: 4800000, guid: 5b9e25444ad62a042a971120c3a1e640, type: 3}
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _BackGroundTex:
+        m_Texture: {fileID: 2800000, guid: 16e77392a8952ac47b9724d43adad14b, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _MoonTex:
+        m_Texture: {fileID: 2800000, guid: 6b72a2244a564d94ba6c61eb96130094, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CloudsBackgroundBrightness: 0
+    - _HorizonFalloff: 0.8336325
+    - _HorizonOffset: -0.2
+    - _HorizonTilt: 0.2
+    - _MoonBloom: 1
+    - _MoonIntensity: 0.5
+    - _MoonScattering: 0.1
+    - _MoonSize: 1.46
+    - _StarsIntensity: 100
+    - _SunBloom: 1.16
+    - _SunIntensity: 1.6259519
+    - _SunRadius: 0.02
+    - _SunScattering: 0.04
+    m_Colors:
+    - _CloudsBackgroundColor: {r: 0.62510395, g: 0.5069032, b: 0.5370596, a: 1}
+    - _HorizonColor: {r: 0.75673467, g: 1.0085014, b: 0.76482433, a: 1}
+    - _MoonColor: {r: 0.1859695, g: 0.14327082, b: 0.13084474, a: 1}
+    - _MoonDirection: {r: -0.5633957, g: -0.664585, b: -0.4908279, a: 0}
+    - _StarTilling: {r: 2, g: 2, b: 0, a: 0}
+    - _StarsColor: {r: 0.0007314682, g: 0.0007314682, b: 0.0007314682, a: 1}
+    - _SunColor: {r: 0.89728236, g: 0.7942592, b: 0.7669462, a: 1}
+    - _SunDirection: {r: 0.49651363, g: 0.6748971, b: 0.5458828, a: 0}
+    - _ZenithColor: {r: 0.08615449, g: 0.35077912, b: 0.5790222, a: 1}
+  m_BuildTextureStacks: []

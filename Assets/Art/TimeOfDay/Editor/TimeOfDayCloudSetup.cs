@@ -16,6 +16,7 @@ namespace ObscuredByClouds.EditorTools
     {
         public const string Root = "Assets/Art/TimeOfDay";
         public const string CloudPrefab = Root + "/Prefabs/TimeOfDay_VolumetricClouds.prefab";
+        public const string DynamicCloudMaterial = Root + "/Materials/TimeOfDay_2DDynamicClouds.mat";
         const string SourceScene = "Assets/Art/VolumetricCloud/Scene VolumetricCloud.unity";
         const string Template = "Assets/Art/ObscuredByClouds/DayNight/Editor/TimeOfDay_PBR_Template.prefab";
         static TimeOfDayCloudSetup() { EditorApplication.update += Poll; }
@@ -50,7 +51,12 @@ namespace ObscuredByClouds.EditorTools
         // Called by the actual one-click builder, including its existing-controller upgrade path.
         public static UDSVolumetricClouds AttachClouds(TimeOfDay controller, bool registerUndo)
         {
-            if (controller.VolumetricClouds) return controller.VolumetricClouds;
+            if(!controller.HDRISkybox){
+                if(registerUndo)Undo.RecordObject(controller,"配置 HDRI 天空");
+                controller.HDRISkybox=AssetDatabase.LoadAssetAtPath<Material>("Assets/Art/ObscuredByClouds/Skybox_HDRI.mat");
+                EditorUtility.SetDirty(controller);PrefabUtility.RecordPrefabInstancePropertyModifications(controller);
+            }
+            if (controller.VolumetricClouds) { Configure2DClouds(controller.VolumetricClouds,registerUndo); return controller.VolumetricClouds; }
             var prefab = AssetDatabase.LoadAssetAtPath<GameObject>(CloudPrefab);
             if (!prefab) throw new InvalidOperationException("Missing TimeOfDay volumetric cloud prefab: " + CloudPrefab);
             var root = (GameObject)PrefabUtility.InstantiatePrefab(prefab, controller.gameObject.scene);
@@ -59,11 +65,29 @@ namespace ObscuredByClouds.EditorTools
             clouds.sun = controller.SunLight ? controller.SunLight.GetComponent<Light>() : null;
             controller.VolumetricClouds = clouds;
             clouds.enabled = false;
+            Configure2DClouds(clouds,false);
             if (registerUndo) Undo.RegisterCreatedObjectUndo(root, "添加昼夜体积云");
             EditorUtility.SetDirty(controller);
             PrefabUtility.RecordPrefabInstancePropertyModifications(controller);
             PrefabUtility.RecordPrefabInstancePropertyModifications(clouds);
             return clouds;
+        }
+
+        public static bool Configure2DClouds(UDSVolumetricClouds clouds,bool registerUndo)
+        {
+            bool materialMissing=!clouds.dynamicCloudMaterial
+                || clouds.dynamicCloudMaterial.shader.name=="VolumetricCloud/UDS 2D Dynamic Clouds URP";
+            bool parametersMissing=clouds.cloud2DSourceParameters==null||clouds.cloud2DSourceParameters.Length==0;
+            if(!materialMissing&&!parametersMissing)return false;
+            if(registerUndo)Undo.RecordObject(clouds,"修复昼夜云模式切换");
+            if(materialMissing)clouds.dynamicCloudMaterial=AssetDatabase.LoadAssetAtPath<Material>(DynamicCloudMaterial);
+            if(parametersMissing)
+            {
+                var source=AssetDatabase.LoadAssetAtPath<GameObject>("Assets/Art/VolumetricCloud/Prefabs/UDS_CloudModes.prefab").GetComponent<UDSVolumetricClouds>();
+                clouds.cloud2DSourceParameters=source.cloud2DSourceParameters.Select(p=>new UDSVolumetricClouds.SourceParameter
+                    {sourceName=p.sourceName,shaderName=p.shaderName,size=p.size,value=p.value==null?null:(float[])p.value.Clone()}).ToArray();
+            }
+            EditorUtility.SetDirty(clouds);PrefabUtility.RecordPrefabInstancePropertyModifications(clouds);return true;
         }
 
         public static void InstallCurrentScene()
@@ -96,7 +120,8 @@ namespace ObscuredByClouds.EditorTools
                 clouds.cloudMaterial = material; clouds.sun = null; clouds.moon = null;
                 clouds.skyMode = UDSVolumetricClouds.CloudMode.VolumetricClouds;
                 clouds.showRuntimeModeSwitch = false;
-                clouds.dynamicCloudMaterial = null; clouds.cloud2DSourceParameters = null;
+                clouds.dynamicCloudMaterial=AssetDatabase.LoadAssetAtPath<Material>(DynamicCloudMaterial);
+                Configure2DClouds(clouds,false);
                 clouds.enabled = false;
                 // Save an active cloud prefab without ever activating the temporary copy in the user's scene.
                 copy.SetActive(true);

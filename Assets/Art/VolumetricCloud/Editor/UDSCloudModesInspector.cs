@@ -6,15 +6,20 @@ namespace UDSUnity.Editor
     [CustomEditor(typeof(UDSVolumetricClouds)),CanEditMultipleObjects]
     public sealed class UDSCloudModesInspector : UnityEditor.Editor
     {
+        // Optional integrations can extend this selector without changing standalone cloud modes.
+        public static System.Func<UnityEditor.Editor,bool> DrawSkyModeOverride;
         bool volume=true,twoD=true,lighting,quality,resources;
         void Fields(params string[] names) {foreach(string name in names){var p=serializedObject.FindProperty(name);if(p!=null)EditorGUILayout.PropertyField(p,true);}}
         public override void OnInspectorGUI() {
             serializedObject.Update();
+            bool customMode=DrawSkyModeOverride!=null && DrawSkyModeOverride(this);
+            if(!customMode) {
             Fields("skyMode");
             EditorGUILayout.BeginHorizontal();
             if(GUILayout.Button("体积云"))serializedObject.FindProperty("skyMode").enumValueIndex=0;
             if(GUILayout.Button("2D 动态云"))serializedObject.FindProperty("skyMode").enumValueIndex=1;
             EditorGUILayout.EndHorizontal();
+            }
             Fields("cloudCoverage","animate","showRuntimeModeSwitch");
             EditorGUILayout.Space();
             Fields("cloudSpeed","cloudDirection","cloudPhase","formationChangeSpeed","randomizeCloudFormationOnRun","cloudRandomSeed","previewCloudMovementInEditor","cloudsMoveWithTimeOfDay");

@@ -555,12 +555,24 @@ namespace Shuimian.Gameplay
         {
             var sky = RenderSettings.skybox;
             Texture cube = sky != null && sky.HasProperty("_Tex") ? sky.GetTexture("_Tex") : null;
+            bool onek = sky != null && sky.shader != null && sky.shader.name == "ONEK/URP/Sky/Skybox_Cubemap";
             bool procedural = sky != null && sky.shader.name == "ObscuredByClouds/TimeOfDay Procedural Sky" && Shader.GetGlobalFloat("_ObcTodEnabled") > .5f;
             bool enabled = blendHorizonWithSky && (procedural || (cube != null && cube.dimension == TextureDimension.Cube));
             block.SetFloat("_ShuimianHorizonProcedural", procedural ? 1f : 0f);
+            block.SetFloat("_ShuimianHorizonSkyMip", onek && sky.HasProperty("_Blur") ? Mathf.Clamp01(sky.GetFloat("_Blur")) * 6f : 0f);
+            float rotation = sky != null && sky.HasProperty("_Rotation") ? sky.GetFloat("_Rotation") * Mathf.Deg2Rad : 0f;
+            // ONEK rotates its skybox vertices; looking up the same world ray requires the inverse rotation.
+            if (onek) rotation = -rotation;
+            bool dayNightHDRI = sky != null && sky.shader.name == "ObscuredByClouds/TimeOfDay HDRI Sky";
+            block.SetFloat("_ShuimianHorizonDayNightHDRI", dayNightHDRI ? 1f : 0f);
+            if (dayNightHDRI) {
+                block.SetColor("_ShuimianHDRITint", sky.GetColor("_Tint"));
+                block.SetFloat("_ShuimianHDRIExposure", sky.GetFloat("_Exposure"));
+            }
+            if (dayNightHDRI) rotation = -rotation;
             block.SetVector("_ShuimianHorizonParams", new Vector4(enabled ? 1f : 0f,
                 Mathf.Max(0f, horizonBlendStart), Mathf.Max(horizonBlendStart + 1f, horizonBlendEnd),
-                sky != null && sky.HasProperty("_Rotation") ? sky.GetFloat("_Rotation") * Mathf.Deg2Rad : 0f));
+                rotation));
             if (!enabled || procedural) return;
             block.SetTexture("_ShuimianHorizonSky", cube);
             Vector4 decode = sky.GetVector("_Tex_HDR");
@@ -568,8 +580,14 @@ namespace Shuimian.Gameplay
             block.SetVector("_ShuimianHorizonSkyHDR", decode);
             Color tint = sky.HasProperty("_Tint") ? sky.GetColor("_Tint") : Color.gray;
             float exposure = sky.HasProperty("_Exposure") ? sky.GetFloat("_Exposure") : 1f;
-            float skyTintScale = 2f;
-            if (QualitySettings.activeColorSpace == ColorSpace.Linear) tint = tint.linear;
+            // ONEK omits the standard skybox multiplier and marks exposure as a gamma-space property.
+            float skyTintScale = onek ? 1f : 2f;
+            if (dayNightHDRI && QualitySettings.activeColorSpace == ColorSpace.Linear) skyTintScale = 4.5947938f;
+            if (QualitySettings.activeColorSpace == ColorSpace.Linear)
+            {
+                tint = tint.linear;
+                if (onek) exposure = Mathf.GammaToLinearSpace(exposure);
+            }
             block.SetVector("_ShuimianHorizonSkyTint", (Vector4)(tint * (exposure * skyTintScale)));
         }
         float MirrorCameraDistance(Camera camera)

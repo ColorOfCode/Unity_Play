@@ -975,17 +975,13 @@ namespace HorizonBasedAmbientOcclusion.Universal
 
         void OnDisable()
         {
-            m_HBAORenderPass?.Cleanup();
+            ReleaseRenderPass();
         }
 
         public override void Create()
         {
-            if (!isActive)
-            {
-                m_HBAORenderPass?.Cleanup();
-                m_HBAORenderPass = null;
-                return;
-            }
+            ReleaseRenderPass();
+            if (!isActive) return;
 
             name = "HBAO";
 
@@ -996,15 +992,22 @@ namespace HorizonBasedAmbientOcclusion.Universal
 #if URP_10_0_0_OR_NEWER
         protected override void Dispose(bool disposing)
         {
+            ReleaseRenderPass();
+        }
+#endif
+
+        private void ReleaseRenderPass()
+        {
             m_HBAORenderPass?.Cleanup();
             m_HBAORenderPass = null;
         }
-#endif
 
         // Here you can inject one or multiple render passes in the renderer.
         // This method is called when setting up the renderer once per-camera.
         public override void AddRenderPasses(ScriptableRenderer renderer, ref RenderingData renderingData)
         {
+            if (!isActive || !renderingData.cameraData.postProcessEnabled) return;
+
             shader = Shader.Find("Hidden/Universal Render Pipeline/HBAO");
             if (shader == null)
             {
@@ -1012,11 +1015,12 @@ namespace HorizonBasedAmbientOcclusion.Universal
                 return;
             }
 
-            if (renderingData.cameraData.postProcessEnabled)
-            {
-                m_HBAORenderPass.Setup(shader, renderer, renderingData);
-                renderer.EnqueuePass(m_HBAORenderPass);
-            }
+            // URP can reuse an active feature after a renderer was disposed, or
+            // after SetActive(true) without another Create callback.
+            if (m_HBAORenderPass == null) Create();
+            if (m_HBAORenderPass == null) return;
+            m_HBAORenderPass.Setup(shader, renderer, renderingData);
+            renderer.EnqueuePass(m_HBAORenderPass);
         }
     }
 }

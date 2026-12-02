@@ -81,6 +81,12 @@ namespace ObscuredByClouds.Gameplay
         [InspectorName("整体雾效强度")]
         [Tooltip("以接入时场景的雾设置为基准：1 保持原效果，0 关闭雾，大于 1 增强雾。线性雾保持起点并缩短过渡距离，指数雾增加密度。需启用 Control Lighting 和 Control Fog。")]
         [Min(0)] public float GlobalFogStrength = 1f;
+        [InspectorName("海水昼夜雾效影响（调试）"), Range(0, 1)]
+        [Tooltip("统一控制海水昼夜雾与天空地平线雾色渐变：0 保持原水面和天空；1 完整叠加，中间值平滑混合。需启用 Control Lighting 和 Control Fog。")]
+        public float WaterFogInfluence = 0f;
+        [InspectorName("天空雾色渐变宽度（度）"), Range(.1f, 60f)]
+        [Tooltip("从世界水平线向上、向下各自淡出的角度范围；水平线处最浓，超过此角度恢复原天空。强度共用 Water Fog Influence，颜色共用 Day Fog Color Gradient。")]
+        public float SkyFogGradientWidth = 12f;
         [Header("环境光总强度 / 十二时辰")]
         [InspectorName("环境光总强度")]
         [Tooltip("三路环境光共同的亮度倍率。最终环境光 = 原有昼夜环境光 × 此强度 × 时辰曲线；1 保持原亮度，0 关闭环境补光。")]
@@ -243,6 +249,7 @@ namespace ObscuredByClouds.Gameplay
 #endif
             // Publishing the material multiplier does not require a skybox or main light.
             ApplyIndirectLightControl();
+            Shader.SetGlobalFloat("_ObcTodWaterFogInfluence", ControlLighting && ControlFog && GlobalFogStrength > 0 ? Mathf.Clamp01(WaterFogInfluence) : 0f);
             if (!SunLight || !SkyboxMaterial) return;
             var light = SunLight.GetComponent<Light>();
             if (!light || light.type != LightType.Directional) return;
@@ -253,17 +260,22 @@ namespace ObscuredByClouds.Gameplay
             Vector3 sunDirection = -(sun * Vector3.forward), moonDirection = -(moon * Vector3.forward);
             SunElevation = sunDirection.y;
             float elevation01 = Mathf.Clamp01(SunElevation * .5f + .5f), moonElevation = moonDirection.y;
+            Color horizonFog = DayFogColorGradient.Evaluate(elevation01);
+            if (QualitySettings.activeColorSpace == ColorSpace.Linear) horizonFog = horizonFog.linear;
+            Shader.SetGlobalVector("_ObcTodHorizonFogColor", Rgb(horizonFog));
+            Shader.SetGlobalFloat("_ObcTodHorizonFogSinWidth", Mathf.Sin(Mathf.Clamp(SkyFogGradientWidth, .1f, 60f) * Mathf.Deg2Rad));
             float maximumElevation = Mathf.Max(.1f, Mathf.Abs(Mathf.Cos(Latitude * Mathf.Deg2Rad)));
             float dayReference = .5f + maximumElevation * .5f;
             float daylight = Mathf.SmoothStep(0, 1, Mathf.InverseLerp(-.15f, .25f, SunElevation));
-            RenderSettings.skybox = SkyboxMaterial;
-            Shader.SetGlobalFloat("_ObcTodEnabled", 1);
+            bool hdriMode = SelectedSkyMode == CloudSkyMode.HDRI;
+            Shader.SetGlobalFloat("_ObcTodEnabled", hdriMode ? 0 : 1);
             Color horizon = HorizonColor.Evaluate(elevation01), zenith = ZenithColor.Evaluate(elevation01);
             Color sunColor = SunColor.Evaluate(elevation01), moonColor = MoonColor.Evaluate(elevation01);
             Color stars = StarsColor.Evaluate(elevation01), clouds = CloudsBackgroundColor.Evaluate(elevation01);
             float sunIntensity = Mathf.Max(0, SunIntensity.Evaluate(SunElevation)), moonIntensity = Mathf.Max(0, MoonIntensity.Evaluate(moonElevation));
             float falloff = Mathf.Max(.001f, HorizonFalloff.Evaluate(SunElevation));
             float cloudBrightness = Mathf.Max(0, CloudsBackgroundBrightness.Evaluate(SunElevation));
+            RenderSettings.skybox = hdriMode ? ApplyHDRISky(clouds, cloudBrightness) : SkyboxMaterial;
             Shader.SetGlobalVector("_ObcTodHorizonColor", Rgb(horizon));
             Shader.SetGlobalVector("_ObcTodZenithColor", Rgb(zenith));
             Shader.SetGlobalVector("_ObcTodSkyParams", new Vector4(falloff, HorizonTilt, HorizonOffset, 0));
@@ -335,6 +347,7 @@ namespace ObscuredByClouds.Gameplay
 #endif
             Shader.SetGlobalVector("_OBCIndirectLightControl", Vector4.zero);
             Shader.SetGlobalFloat("_ObcTodEnabled", 0);
+            Shader.SetGlobalFloat("_ObcTodWaterFogInfluence", 0);
             if (!captured) return;
             if (RenderSettings.skybox == SkyboxMaterial) RenderSettings.skybox = previousSky;
             if (SunLight)

@@ -6,6 +6,8 @@ Shader "Shuimian/Mirror Water URP"
 {
 	Properties
 	{
+		[HideInInspector] _ShuimianHDRITint("HDRI Tint", Color) = (1,1,1,1)
+		[HideInInspector][Gamma] _ShuimianHDRIExposure("HDRI Exposure", Float) = 1
         _IndirectLightStrength("Indirect Light Strength", Range(0,2)) = 1
 		[HideInInspector] _ShuimianHorizonSky("Horizon Sky", Cube) = "black" {}
 		[Header(Shuimian Mirror)]
@@ -735,6 +737,13 @@ Shader "Shuimian/Mirror Water URP"
 				if (!underwater)
 				{
 					// Above water - do atmospheric fog. If you are using a third party sky package such as Azure, replace this with their stuff!
+					// Fog the water first; final horizon convergence must use the
+					// same fog-banded sky as the visible background.
+					if (_ObcTodWaterFogInfluence > 0.0)
+					{
+						float fogFactor = InitializeInputDataFog(float4(input.positionWS_fogFactor.xyz, 1.0), input.positionWS_fogFactor.w);
+						col = lerp(col, MixFog(col, fogFactor), saturate(_ObcTodWaterFogInfluence));
+					}
 					if (_ShuimianHorizonParams.x > .5)
 					{
 						// Match the sky along this exact ray, including rotation,

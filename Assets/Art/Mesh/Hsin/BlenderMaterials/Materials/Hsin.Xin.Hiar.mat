@@ -8,15 +8,14 @@ Material:
   m_PrefabInstance: {fileID: 0}
   m_PrefabAsset: {fileID: 0}
   m_Name: Hsin.Xin.Hiar
-  m_Shader: {fileID: 4800000, guid: c7e2ff2f3a7b9d64baeb7cb07b99131c, type: 3}
+  m_Shader: {fileID: 4800000, guid: 868e6ae428a20754baad73b9f48df623, type: 3}
   m_ValidKeywords: []
   m_InvalidKeywords: []
   m_LightmapFlags: 4
   m_EnableInstancingVariants: 0
   m_DoubleSidedGI: 0
-  m_CustomRenderQueue: 2000
-  stringTagMap:
-    RenderType: Opaque
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
   disabledShaderPasses: []
   m_SavedProperties:
     serializedVersion: 3
@@ -33,16 +32,24 @@ Material:
         m_Texture: {fileID: 2800000, guid: 1d9aa5473d600024ea971d49f77174b9, type: 3}
         m_Scale: {x: 1, y: 1}
         m_Offset: {x: 0, y: 0}
+    - _Tex3:
+        m_Texture: {fileID: 0}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
     - _AlphaClip: 0
+    - _BangsOpacity: 0.35
+    - _BangsOpacityStrength: 1
     - _Cull: 0
     - _Cutoff: 0.1
     - _DefaultUV: 0
     - _DstBlend: 0
+    - _HairBandViewFalloff: 0.5
     - _HairChromaticTint: 0.12
     - _HairDetailNormalStrength: 0.3
-    - _HairDiffuseNormalInfluence: 1
+    - _HairDiffuseNormalInfluence: 0
+    - _HairHighlightDarkInfluence: 1
     - _HairHighlightDebug: 0
     - _HairHighlightEnabled: 0
     - _HairHighlightExponent: 120
@@ -51,18 +58,28 @@ Material:
     - _HairHighlightSharpness: 0.2790636
     - _HairHighlightShift: 0.12
     - _HairHighlightStrength: 0.8
+    - _HairHighlightWidth: 0.4
+    - _HairNoiseUV: 0
+    - _HairOriginalEnabled: 1
+    - _HairOriginalStrength: 10
+    - _HairOriginalWidth: 1
     - _HairRadialNormalBlend: 0.23
+    - _HairSecondaryOffset: 0.18
     - _HairSecondaryStrength: 0.1
+    - _HairSecondaryWidth: 0.58
     - _HairShadeStrength: 1
-    - _HairShadowSoftness: 0.08
-    - _HairSourceSpecularGain: 4
+    - _HairShadowSoftness: 0.058
+    - _HairSourceSpecularGain: 0.45
     - _HairStrandNoise: 0.08
     - _HairStrandUV: 0
+    - _HairUVFlowAxis: 1
+    - _HairUVFlowStrength: 1
     - _HairUndercoatLowerWidth: 0.6
     - _HairUndercoatOffset: 0
     - _HairUndercoatStrength: 0.35
     - _HairUndercoatUpperWidth: 0.6
-    - _LightGain: 1
+    - _HairUndercoatWidth: 0.6
+    - _LightGain: 1.1
     - _SrcBlend: 1
     - _ZWrite: 1
     m_Colors:
@@ -75,6 +92,7 @@ Material:
     - _HairUndercoatColor: {r: 0.19999996, g: 0.23999995, b: 0.31999996, a: 1}
     - _HeadForward: {r: 0, g: 0, b: 1, a: 0}
     - _HeadRight: {r: 1, g: 0, b: 0, a: 0}
+    - _HsinOriginalFixedSpecular: {r: 0.25, g: 0.25, b: 0.25, a: 1}
     - _P0: {r: 0.5, g: 0, b: 0, a: 0}
     - _P1: {r: 1, g: 0, b: 0, a: 0}
     - _P10: {r: 1, g: 0, b: 0, a: 0}
@@ -95,9 +113,9 @@ Material:
     - _P24: {r: 1, g: 0, b: 0, a: 0}
     - _P25: {r: 3, g: 0, b: 0, a: 0}
     - _P26: {r: 1.5, g: 0, b: 0, a: 0}
-    - _P27: {r: 1, g: 0, b: 0, a: 0}
+    - _P27: {r: 36.88, g: -0.54, b: -1.7, a: -2.09}
     - _P28: {r: 0.01, g: 0, b: 0, a: 0}
-    - _P29: {r: 0.99, g: 0, b: 0, a: 0}
+    - _P29: {r: 0.42, g: 0, b: 0, a: 0}
     - _P3: {r: 1, g: 0, b: 0, a: 0}
     - _P30: {r: 0, g: 0, b: 0, a: 1}
     - _P31: {r: 1, g: 1, b: 1, a: 1}
@@ -111,14 +129,25 @@ Material:
     - _P39: {r: 0, g: 0, b: 0, a: 1}
     - _P4: {r: 0.5, g: 0, b: 0, a: 0}
     - _P40: {r: 0, g: 0, b: 0, a: 0}
-    - _P41: {r: 0.05, g: 0, b: 0, a: 0}
-    - _P42: {r: 0.55, g: 0, b: 0, a: 0}
+    - _P41: {r: -0.11, g: 0, b: 0, a: 0}
+    - _P42: {r: 0.78, g: 0, b: 0, a: 0}
     - _P43: {r: 0, g: 0, b: 0, a: 1}
     - _P44: {r: 1, g: 1, b: 1, a: 1}
-    - _P45: {r: 1, g: 0, b: 0, a: 0}
-    - _P46: {r: 1, g: 0, b: 0, a: 0}
-    - _P47: {r: 1, g: 0, b: 0, a: 0}
+    - _P45: {r: 0.89, g: 0, b: 0, a: 0}
+    - _P46: {r: 8.1, g: 0.46, b: -11.06, a: 0.5}
+    - _P47: {r: 4.3, g: 0, b: 0, a: 0}
+    - _P48: {r: 99.27, g: 0, b: 0, a: 0}
+    - _P49: {r: 0, g: 0, b: 0, a: 1}
     - _P5: {r: 1.25, g: 0, b: 0, a: 0}
+    - _P50: {r: 1, g: 1, b: 1, a: 1}
+    - _P51: {r: 1.03, g: 0, b: 0, a: 0}
+    - _P52: {r: 1, g: 0, b: 0, a: 0}
+    - _P53: {r: 1, g: 0, b: 0, a: 0}
+    - _P54: {r: 1, g: 0, b: 0, a: 0}
+    - _P55: {r: 0.01, g: 0, b: 0, a: 0}
+    - _P56: {r: 0.99, g: 0, b: 0, a: 0}
+    - _P57: {r: 0.35, g: 0.35, b: 0.35, a: 1}
+    - _P58: {r: 1, g: 1, b: 1, a: 1}
     - _P6: {r: 0.5, g: 0, b: 0, a: 0}
     - _P7: {r: 1, g: 0, b: 0, a: 0}
     - _P8: {r: 0.8, g: 0.8, b: 0.8, a: 1}

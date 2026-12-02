@@ -35,9 +35,8 @@ namespace ObscuredByClouds.Gameplay
 
         void ApplyVolumetricClouds(Color color, float brightness, Light keyLight)
         {
+            Shader.SetGlobalFloat(VolumeEnvironment,SelectedSkyMode==CloudSkyMode.HDRI || !VolumetricClouds ? 0 : 1);
             if (!VolumetricClouds) return;
-            VolumetricClouds.skyMode = UDSVolumetricClouds.CloudMode.VolumetricClouds;
-            VolumetricClouds.showRuntimeModeSwitch = false;
             VolumetricClouds.sun = keyLight;
             // Source component supplies data only. TimeOfDay owns registration and movement.
             if (VolumetricClouds.enabled) VolumetricClouds.enabled = false;
@@ -74,11 +73,11 @@ namespace ObscuredByClouds.Gameplay
             Color linear = color.linear;
             Shader.SetGlobalVector(VolumeTint, new Vector4(linear.r, linear.g, linear.b, 1));
             Shader.SetGlobalFloat(VolumeBrightness, Mathf.Max(0, brightness));
-            Shader.SetGlobalFloat(VolumeEnvironment, 1);
         }
 
         void DisableVolumetricClouds()
         {
+            ReleaseHDRISky();
             Shader.SetGlobalFloat(VolumeEnvironment, 0);
             RenderPipelineManager.beginCameraRendering -= PrepareVolumetricCamera;
             foreach (var list in volumeRenderers) list.Remove(volumeFeature);
@@ -87,6 +86,23 @@ namespace ObscuredByClouds.Gameplay
             volumeFeature = null; volumeClockInitialized = false;
             if (VolumetricClouds && VolumetricClouds.transform.IsChildOf(transform))
                 VolumetricClouds.enabled = false;
+        }
+
+        // The source component is disabled because TimeOfDay owns rendering.
+        // Honor its existing optional runtime switch without enabling a second renderer.
+        void OnGUI()
+        {
+            if (!Application.IsPlaying(gameObject) || !isActiveAndEnabled || !VolumetricClouds
+                || !VolumetricClouds.showRuntimeModeSwitch) return;
+            GUILayout.BeginArea(new Rect(16,16,420,94),GUI.skin.box);
+            GUILayout.Label("UDS Cloud Mode"); GUILayout.BeginHorizontal();
+            if (GUILayout.Toggle(SelectedSkyMode==CloudSkyMode.VolumetricClouds,"Volumetric Clouds",GUI.skin.button))
+                SetCloudSkyMode(CloudSkyMode.VolumetricClouds);
+            if (GUILayout.Toggle(SelectedSkyMode==CloudSkyMode.DynamicClouds2D,"2D Dynamic Clouds",GUI.skin.button))
+                SetCloudSkyMode(CloudSkyMode.DynamicClouds2D);
+            if (GUILayout.Toggle(SelectedSkyMode==CloudSkyMode.HDRI,"HDRI",GUI.skin.button))SetCloudSkyMode(CloudSkyMode.HDRI);
+            GUILayout.EndHorizontal();
+            GUILayout.EndArea();
         }
 
         void PrepareVolumetricCamera(ScriptableRenderContext context, Camera camera) { PrepareVolumetricCamera(camera); }

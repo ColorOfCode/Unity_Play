@@ -1,5 +1,6 @@
 #ifndef OBC_TIME_OF_DAY_SKY_INCLUDED
 #define OBC_TIME_OF_DAY_SKY_INCLUDED
+#include "TimeOfDayHorizonFog.hlsl"
 float _ObcTodEnabled;
 float4 _ObcTodHorizonColor, _ObcTodZenithColor, _ObcTodSkyParams;
 float4 _ObcTodSunDirection, _ObcTodMoonDirection, _ObcTodSunColor, _ObcTodMoonColor;
@@ -61,7 +62,8 @@ ObcProceduralSky ObcGlobalSkySettings()
 }
 float3 EvaluateObcTimeOfDaySky(float3 direction)
 {
-    return EvaluateProceduralSky(direction, ObcGlobalSkySettings(),
+    float3 color = EvaluateProceduralSky(direction, ObcGlobalSkySettings(),
         TEXTURE2D_ARGS(_ObcTodBackgroundTex, sampler_ObcTodBackgroundTex), TEXTURE2D_ARGS(_ObcTodMoonTex, sampler_ObcTodMoonTex));
+    return ApplyObcHorizonFog(color, direction);
 }
 #endif

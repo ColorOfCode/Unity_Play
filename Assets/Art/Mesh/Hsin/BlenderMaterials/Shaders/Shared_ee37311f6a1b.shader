@@ -1,20 +1,11 @@
 Shader "Hsin/Blender/Shared Hair 01"
 {
 Properties{
+[HideInInspector][HDR] _HsinOriginalFixedSpecular ("Fixed Original Specular Baseline", Color) = (0.25,0.25,0.25,1)
 [ToggleUI] _HairOriginalEnabled ("Enable Original Highlight", Float) = 1
 _HairOriginalStrength ("Original Highlight Strength", Range(0,10)) = 1
 _HairOriginalWidth ("Original Highlight Width", Range(0,1)) = 0.5
 _HairSourceSpecularGain ("Blender Original Specular Calibration", Range(0,8)) = 1
-_HairOriginalNormalStrength ("Original Normal Strength", Range(0,2)) = 0.75
-[Enum(UV0,0,UV1,1,UV2,2,UV3,3,UV4,4)] _HairOriginalUV ("Original Highlight UV Channel", Float) = 0
-_HairOriginalUVTransform ("Original UV Tiling XY Offset ZW", Vector) = (1,1,0,0)
-_HairOriginalHNRed ("Original HN Red Channel Weights", Vector) = (1,0,0,0)
-_HairOriginalHNGreen ("Original HN Green Channel Weights", Vector) = (0,1,0,0)
-_HairOriginalHNInvert ("Original HN Invert Green", Range(0,1)) = 1
-_HairOriginalHNBlue ("Original HN Blue", Range(0,1)) = 1
-_HairOriginalCoat ("Original Clear Coat", Range(0,1)) = 0
-_HairOriginalCoatRoughness ("Original Clear Coat Roughness", Range(0,1)) = 0
-_HairOriginalCoatNormal ("Original Coat Normal Tangent Space (Zero Uses Mesh)", Vector) = (0,0,0,0)
 [Header(Bangs Transparency)]
 _BangsOpacity ("Transparent Area Opacity", Range(0,1)) = 0.35
 _BangsOpacityStrength ("Blender Transparency Strength", Range(0,1)) = 1
@@ -90,26 +81,12 @@ _Cutoff ("Alpha Cutoff", Range(0,1)) = 0.1
 [HideInInspector] _P18("Node _P18",Vector)=(1,1,1,1)
 [HideInInspector] _P19("Node _P19",Vector)=(0.499999762,0.499999762,0.499999762,1)
 [HideInInspector] _P20("Node _P20",Vector)=(0,0,0,1)
-_P21("Original Hue",Vector)=(0.5,0,0,0)
-_P22("Original Saturation",Vector)=(1.5,0,0,0)
-_P23("Original Value",Vector)=(1.5,0,0,0)
 _P24("Original Color Factor",Vector)=(1,0,0,0)
-_P25("Original Brightness",Vector)=(3,0,0,0)
-_P26("Original Contrast",Vector)=(1.5,0,0,0)
 _P27("Original Red Mask Channel Weights",Vector)=(1,0,0,0)
 _P28("Original Red Mask Ramp Start",Vector)=(0.00999999978,0,0,0)
 _P29("Original Red Mask Ramp End",Vector)=(0.99000001,0,0,0)
 _P30("Original Red Mask Start Color",Color)=(0,0,0,1)
 _P31("Original Red Mask End Color",Color)=(1,1,1,1)
-[HDR] _P32("Original BSDF Base Color",Color)=(0,0,0,1)
-[HDR] _P33("Original BSDF Specular Color",Color)=(0.25,0.25,0.25,1)
-_P34("Original Roughness Channel Weights",Vector)=(0,1,0,0)
-_P35("Original Roughness Ramp Start",Vector)=(0.00999999978,0,0,0)
-_P36("Original Roughness Ramp End",Vector)=(0.99000001,0,0,0)
-_P37("Original Roughness Start Color",Color)=(1,1,1,1)
-_P38("Original Roughness End Color",Color)=(0,0,0,1)
-[HDR] _P39("Original Emissive Color",Color)=(0,0,0,1)
-_P40("Original BSDF Transparency",Vector)=(0,0,0,0)
 _P41("Original Specular Ramp Start",Vector)=(0.0500000007,0,0,0)
 _P42("Original Specular Ramp End",Vector)=(0.550000012,0,0,0)
 _P43("Original Specular Ramp Start Color",Color)=(0,0,0,1)
@@ -140,6 +117,7 @@ HLSLINCLUDE
 #include "HsinNodeRuntime.hlsl"
 #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/DeclareDepthTexture.hlsl"
 CBUFFER_START(UnityPerMaterial)
+float4 _HsinOriginalFixedSpecular;
 float4 _Tint,_BoundsMin,_BoundsSize,_HeadForward,_HeadRight;
 float _LightGain,_SrcBlend,_DstBlend,_ZWrite,_Cull,_AlphaClip,_Cutoff,_DefaultUV;
 float4 _P0;
@@ -163,26 +141,12 @@ float4 _P17;
 float4 _P18;
 float4 _P19;
 float4 _P20;
-float4 _P21;
-float4 _P22;
-float4 _P23;
 float4 _P24;
-float4 _P25;
-float4 _P26;
 float4 _P27;
 float4 _P28;
 float4 _P29;
 float4 _P30;
 float4 _P31;
-float4 _P32;
-float4 _P33;
-float4 _P34;
-float4 _P35;
-float4 _P36;
-float4 _P37;
-float4 _P38;
-float4 _P39;
-float4 _P40;
 float4 _P41;
 float4 _P42;
 float4 _P43;
@@ -208,10 +172,6 @@ float _HairHighlightStrength,_HairHighlightExponent,_HairHighlightShift,_HairSec
 float _HairRadialNormalBlend,_HairDetailNormalStrength,_HairStrandNoise,_HairChromaticTint,_HairHighlightDebug;
 float _HairSourceSpecularGain;
 float _HairOriginalEnabled,_HairOriginalStrength,_HairOriginalWidth;
-float _HairOriginalNormalStrength,_HairOriginalUV,_HairOriginalHNInvert,_HairOriginalHNBlue;
-float4 _HairOriginalUVTransform,_HairOriginalHNRed,_HairOriginalHNGreen;
-float _HairOriginalCoat,_HairOriginalCoatRoughness;
-float4 _HairOriginalCoatNormal;
 float4 _Tex2_TexelSize;
 float _HairShadowSoftness,_HairDiffuseNormalInfluence,_HairShadeStrength;
 float4 _Tex1_TexelSize;

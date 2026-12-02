@@ -264,7 +264,6 @@ MonoBehaviour:
   followTargetYaw: 1
   rotateCameraWithTarget: 0
   lookAtTarget: 0
-  showDebugHud: 1
 --- !u!114 &330585549
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -441,22 +440,22 @@ PrefabInstance:
     - target: {fileID: 4816328821630488272, guid: 5fd066a37ca699f48857aa44ecd88937,
         type: 3}
       propertyPath: m_LocalRotation.w
-      value: -0.0014492339
+      value: -0.0014493125
       objectReference: {fileID: 0}
     - target: {fileID: 4816328821630488272, guid: 5fd066a37ca699f48857aa44ecd88937,
         type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.038563065
+      value: 0.03856534
       objectReference: {fileID: 0}
     - target: {fileID: 4816328821630488272, guid: 5fd066a37ca699f48857aa44ecd88937,
         type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.9827735
+      value: 0.9827713
       objectReference: {fileID: 0}
     - target: {fileID: 4816328821630488272, guid: 5fd066a37ca699f48857aa44ecd88937,
         type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.18074057
+      value: -0.18075204
       objectReference: {fileID: 0}
     - target: {fileID: 4816328821630488272, guid: 5fd066a37ca699f48857aa44ecd88937,
         type: 3}
@@ -553,6 +552,16 @@ PrefabInstance:
   m_Modification:
     m_TransformParent: {fileID: 0}
     m_Modifications:
+    - target: {fileID: 5134846541796753027, guid: a1670e3fe8a1ccf4293753ed7776d612,
+        type: 3}
+      propertyPath: lodCount
+      value: 7
+      objectReference: {fileID: 0}
+    - target: {fileID: 5134846541796753027, guid: a1670e3fe8a1ccf4293753ed7776d612,
+        type: 3}
+      propertyPath: blendHorizonWithSky
+      value: 0
+      objectReference: {fileID: 0}
     - target: {fileID: 5134846541796753028, guid: a1670e3fe8a1ccf4293753ed7776d612,
         type: 3}
       propertyPath: m_RootOrder

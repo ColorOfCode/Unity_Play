@@ -1,23 +1,37 @@
 float4 HSRamp0(float x){return HsinHairShadeRamp(x,float3(_P15.x,_P16.x,_P17.x),_P18,_P19,_P20);}
 float4 HSRamp1(float x){float4 c=_P30;c=lerp(c,_P31,saturate((x-_P28.x)/max(_P29.x-_P28.x,1e-7)));return c;}
-float4 HSRamp2(float x){float4 c=_P37;c=lerp(c,_P38,saturate((x-_P35.x)/max(_P36.x-_P35.x,1e-7)));return c;}
 float4 HSRamp3(float x){float4 c=_P43;c=lerp(c,_P44,saturate((x-_P41.x)/max(_P42.x-_P41.x,1e-7)));return c;}
 float4 HSRamp4(float x){float4 c=_P49;c=lerp(c,_P50,saturate((x-_P47.x)/max(_P48.x-_P47.x,1e-7)));return c;}
 float4 HSRamp5(float x){float4 c=_P57;c=lerp(c,_P58,saturate((x-_P55.x)/max(_P56.x-_P55.x,1e-7)));return c;}
-// Same Specular BSDF path; coat is an optional second physical GGX lobe.
-// Blender's original coat is zero, so the existing result is unchanged at zero.
+// Fixed original colour: neutral hue, HSV saturation x1.5, value x6.28,
+// brightness 3 and contrast 1.5. A neutral-hue HSV edit is an RGB chroma
+// stretch around the maximum component; no RGB->HSV->RGB round trip is needed.
+float4 HsinOriginalHighlightColor(float4 source){
+ float peak=max(source.r,max(source.g,source.b));
+ float low=min(source.r,min(source.g,source.b));
+ float chroma=peak-low;
+ float saturationScale=min(1.5,peak/max(chroma,1e-10));
+ float3 calibrated=(peak-(peak-source.rgb)*saturationScale)*6.28;
+ float3 color=lerp(source.rgb,calibrated,_P24.x);
+ // Original affine brightness/contrast: a=1+1.5*.01, b=(3-1.5*.5)*.01.
+ return float4(max(0,color*1.015+0.0225),source.a);
+}
+// Specular-only form of HSLighting. The original HDR colour binding keeps its
+// colour-space semantics; the removed black diffuse/emission and zero coat /
+// transparency do not leave unused lighting work in this path.
 float4 HsinOriginalSpecular(HSContext ctx,float rough,float3 normal){
- float4 base=HSSpecularSurface(ctx,_P32,_P33,rough,_P39,_P40.x,normal);
- float coat=saturate(_HairOriginalCoat);
- if(coat>0){
-  float3 cn=ctx.geoN;
-  if(dot(_HairOriginalCoatNormal.xyz,_HairOriginalCoatNormal.xyz)>1e-8)
-   cn=HSSafeNormalize(ctx.T*_HairOriginalCoatNormal.x+ctx.B*_HairOriginalCoatNormal.y+ctx.geoN*_HairOriginalCoatNormal.z);
-  float3 unused,coatSpec;HSLighting(ctx,cn,saturate(_HairOriginalCoatRoughness),float3(.04,.04,.04),unused,coatSpec);
-  float fresnel=.04+.96*HSPow5(1-saturate(dot(cn,ctx.V)));
-  base.rgb=base.rgb*(1-coat*fresnel)+coatSpec*coat*saturate(1-_P40.x);
+ float3 f0=_HsinOriginalFixedSpecular.rgb;
+ Light light=GetMainLight(HSShadowCoord(ctx.posWS),ctx.posWS,half4(1,1,1,1));
+ light.shadowAttenuation=HsinCharacterShadowAttenuation(light.shadowAttenuation,ctx.localShadow);
+ float3 specular=HSDirectSpec(ctx,light,normal,rough,f0);
+ #if defined(_ADDITIONAL_LIGHTS) || defined(_ADDITIONAL_LIGHTS_VERTEX)
+ for(uint li=0;li<(uint)GetAdditionalLightsCount();li++){
+  Light extra=GetAdditionalLight(li,ctx.posWS,half4(1,1,1,1));
+  specular+=HSDirectSpec(ctx,extra,normal,rough,f0);
  }
- return base;
+ #endif
+ specular+=GlossyEnvironmentReflection(reflect(-ctx.V,normal),ctx.posWS,rough,ctx.ao)*(f0+(1-f0)*HSPow5(1-saturate(dot(normal,ctx.V))));
+ return float4(specular,1);
 }
 float4 HSGraphHair(HSContext ctx,out float hairLitMask){
 float4 n0=float4(0,0,0,0);
@@ -48,23 +62,23 @@ n20*=_HairShadeStrength;
 float4 n21=lerp(n3,n4,n20);
 float4 n41=n21;
 if(_HairOriginalEnabled>.5 && _HairOriginalStrength>0){
-float4 n22=HSHueSaturation(n2,_P21.x,_P22.x,_P23.x,_P24.x);
-float4 n23=HSBrightContrast(n22,_P25.x,_P26.x);
-float2 originalUV=HSUV(ctx,_HairOriginalUV).xy*_HairOriginalUVTransform.xy+_HairOriginalUVTransform.zw;
+float4 n23=HsinOriginalHighlightColor(n2);
+// Original HN/HM use fixed UV0; no channel dispatch or identity UV transform.
+float2 originalUV=ctx.uv0;
 // HM uses Blender Cubic interpolation for all three source mask channels.
 float4 n25=HsinHairCubicNormal(TEXTURE2D_ARGS(_Tex2,sampler_Hsin_linear_repeat),originalUV,_Tex2_TexelSize);
 float n26=dot(n25,_P27);
 float4 n27=HSRamp1(n26);
-float n28=dot(n25,_P34);
-float4 n29=HSRamp2(n28);
-float n30=dot(n29.rgb,float3(0.2126,0.7152,0.0722));
-// Width modifies the existing roughness, not the band generation method.
-// 0.5 is neutral, 0 is narrower, 1 is wider; the HM variation is retained.
+// White-to-black scalar ramp from HM green (.01 .. .99). Channel dot,
+// RGBA ramp interpolation and luminance conversion are no longer needed.
+float n30=1.0-saturate((n25.g-0.01)/(0.99-0.01));
 n30=saturate(n30*exp2((_HairOriginalWidth-.5)*4.0));
-float4 originalHN=HsinHairCubicNormal(TEXTURE2D_ARGS(_Tex1,sampler_Hsin_linear_repeat),originalUV,_Tex1_TexelSize);
-float originalR=dot(originalHN,_HairOriginalHNRed);
-float originalG=lerp(dot(originalHN,_HairOriginalHNGreen),1-dot(originalHN,_HairOriginalHNGreen),_HairOriginalHNInvert);
-float3 originalNormal=HSNormalMap(ctx,float4(originalR,originalG,_HairOriginalHNBlue,1),_HairOriginalNormalStrength);
+// Reuse the existing cubic HN sample when the base also uses UV0. A different
+// base UV still gets an independent UV0 sample, so the two effects stay separate.
+float4 originalHN=n6;
+if(_DefaultUV>.5)originalHN=HsinHairCubicNormal(TEXTURE2D_ARGS(_Tex1,sampler_Hsin_linear_repeat),originalUV,_Tex1_TexelSize);
+float2 normalXY=(float2(originalHN.r,1.0-originalHN.g)*2.0-1.0)*0.75;
+float3 originalNormal=normalize(ctx.T*normalXY.x+ctx.B*normalXY.y+ctx.geoN);
 float4 n31=HsinOriginalSpecular(ctx,n30,originalNormal);
 n31.rgb*=_HairSourceSpecularGain;
 float4 n32=n31;

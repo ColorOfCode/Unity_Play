@@ -30,7 +30,7 @@ Material:
         m_Offset: {x: 0, y: 0}
     m_Ints: []
     m_Floats:
-    - _CloudsBackgroundBrightness: 0.31342208
+    - _CloudsBackgroundBrightness: 0
     - _HorizonFalloff: 1.0469306
     - _HorizonOffset: -0.2
     - _HorizonTilt: 0.2

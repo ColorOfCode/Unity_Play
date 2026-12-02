@@ -141,8 +141,8 @@ namespace ObscuredByClouds.EditorTools
                 RenderSettings.fog = true;
                 RenderSettings.fogMode = FogMode.Linear;
                 RenderSettings.fogDensity = .001f;
-                RenderSettings.fogStartDistance = 58f;
-                RenderSettings.fogEndDistance = 250f;
+                RenderSettings.fogStartDistance = Mathf.Max(0, controller.FogStartDistance);
+                RenderSettings.fogEndDistance = Mathf.Max(RenderSettings.fogStartDistance + .01f, controller.FogEndDistance);
                 RenderSettings.ambientIntensity = 1f;
                 root.SetActive(true);
                 controller.ApplyTimeOfDay();

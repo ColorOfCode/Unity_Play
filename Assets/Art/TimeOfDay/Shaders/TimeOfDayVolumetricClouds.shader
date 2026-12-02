@@ -14,7 +14,10 @@ Shader "ObscuredByClouds/TimeOfDay Volumetric Clouds"
         Tags { "RenderPipeline"="UniversalPipeline" }
         HLSLINCLUDE
         #pragma target 4.5
+        // The temporary async shader has one pass; this renderer needs two.
+        #pragma editor_sync_compilation
         #include "Packages/com.unity.render-pipelines.universal/ShaderLibrary/Core.hlsl"
+        #include "Assets/Art/ObscuredByClouds/DayNight/TimeOfDayHorizonFog.hlsl"
         // Dedicated DepthOnly prepass: custom foliage need not implement SSAO's DepthNormals.
         TEXTURE2D_X_FLOAT(_TodCloudSceneDepth); SAMPLER(sampler_TodCloudSceneDepth);
         TEXTURE3D(_Formation); SAMPLER(sampler_Formation);
@@ -171,7 +174,9 @@ Shader "ObscuredByClouds/TimeOfDay Volumetric Clouds"
         float4 Composite(Varyings i):SV_Target {
             float3 ray=Ray(i.uv);float begin,end;
             if(!CloudInterval(_UDSCamera,ray,begin,end) || DepthDistance(i.uv,ray)<begin)return 0;
-            return SAMPLE_TEXTURE2D(_UDSCloudBuffer,sampler_UDSCloudBuffer,i.uv);
+            float4 cloud=SAMPLE_TEXTURE2D(_UDSCloudBuffer,sampler_UDSCloudBuffer,i.uv);
+            cloud.rgb=lerp(cloud.rgb,_ObcTodHorizonFogColor.rgb*cloud.a,ObcHorizonFogWeight(ray));
+            return cloud;
         }
         ENDHLSL
         Pass {
