@@ -1,0 +1,105 @@
+Q2_Bangs_ASE 使用说明
+
+用途
+当前 Blender 文件中的 Hsin.Xin.Bangs 材质，当前激活 Material Output.003 分支。
+Unity 对象：Hsin.Xin 2/Hsin.Xin.Bangs2
+材质：Materials/Q2_Bangs2.mat
+Shader：Shaders/Q2_Bangs_ASE.shader
+
+ASE 编辑
+选中 Shader 双击，或材质 Inspector 点击 Open in Shader Editor。
+图内紫色节点是 Custom Expression，每个节点对应一个具体运算，输入用真实连线连接；绿色节点是材质参数。
+可以修改数值、节点代码和连线，按 ASE 的 Save 保存再生成 Shader。
+FTM/HM/HN 采样保留 Cubic，D 采样保留 Linear；四张贴图可在材质面板底部更换。
+Shaders/ASE/Q2_Bangs_ASE_Template.shader 是此图的 URP 模板，需一同保留及保留其 .meta。
+
+参数对应
+属性显示名保留 Blender 原节点名 / 原输入名，数值使用 Blender 的原始单位。
+Color Ramp 的每个位置和颜色分别暴露。颜色数值以下表的线性 RGB 为准，Unity 颜色选择器的显示数值可能经过 sRGB 转换。
+HSV、Normal Strength、Mix Factor、Brightness、Contrast 已逐项暴露。
+额外 Eevee Diffuse Light Calibration 是跨引擎光照强度校准，默认 π，补偿 URP 与 Eevee 的强度约定；不是 Blender 原有参数。
+这里只复制了当前连到激活输出的节点；未连接的试验节点不会影响最终结果，因此没有复制。
+Blender 以后修改参数不会自动实时同步到 Unity，需要修改同名 Unity 参数。
+
+透明深度
+新 Q2Bangs2DepthFeature 适配原脚本未识别的 Bangs2 对象名，复用 Resources/HsinBangsNearestDepth.shader。
+新刘海使用独立最近表面深度纹理，避免干扰场景水面深度。原 HsinShaderBindings 继续提供模型及头部参数。
+现有公共脚本和原材质、Shader 没有改写。
+
+显示边界
+Shader to RGB 的光照来自 Unity URP 的主光、附加灯和环境光；Blender/Eevee 的 BSDF、环境、阴影和颜色管理不等同于 URP。
+因此同名数值已对应，仍需在相同光向、光色、曝光下比较，不能保证任意灯光下逐像素相同。
+
+原始参数清单（Color 为线性 RGBA）
+_Q2_101 | 图像纹理.006 / UV Channel = 0
+_Q2_105 | 颜色渐变.006 / Position 0 = 0.009999999776482582
+_Q2_106 | 颜色渐变.006 / Color 0 = [0.3499999940395355, 0.3499999940395355, 0.3499999940395355, 1.0]
+_Q2_107 | 颜色渐变.006 / Position 1 = 0.9900000095367432
+_Q2_108 | 颜色渐变.006 / Color 1 = [1.0, 1.0, 1.0, 1.0]
+_Q2_110 | 透明 BSDF.002 / Color = [1.0, 1.0, 1.0, 1.0]
+_Q2_112 | 图像纹理.009 / UV Channel = 0
+_Q2_116 | Color Ramp / Position 0 = 0.009999999776482582
+_Q2_117 | Color Ramp / Color 0 = [0.0, 0.0, 0.0, 1.0]
+_Q2_118 | Color Ramp / Position 1 = 0.9900000095367432
+_Q2_119 | Color Ramp / Color 1 = [1.0, 1.0, 1.0, 1.0]
+_Q2_122 | Color Ramp.002 / Position 0 = 0.009999999776482582
+_Q2_123 | Color Ramp.002 / Color 0 = [1.0, 1.0, 1.0, 1.0]
+_Q2_124 | Color Ramp.002 / Position 1 = 0.9900000095367432
+_Q2_125 | Color Ramp.002 / Color 1 = [0.0, 0.0, 0.0, 1.0]
+_Q2_127 | 图像纹理.005 / UV Channel = 0
+_Q2_130 | Group / Strength = 0.75
+_Q2_132 | Specular BSDF / Base Color = [0.0, 0.0, 0.0, 1.0]
+_Q2_133 | Specular BSDF / Specular = [0.25, 0.25, 0.25, 1.0]
+_Q2_134 | Specular BSDF / Emissive Color = [0.0, 0.0, 0.0, 1.0]
+_Q2_135 | Specular BSDF / Transparency = 0.0
+_Q2_136 | Specular BSDF / Clear Coat = 0.0
+_Q2_137 | Specular BSDF / Clear Coat Roughness = 0.0
+_Q2_138 | Specular BSDF / Clear Coat Normal = [0.0, 0.0, 0.0]
+_Q2_140 | Color Ramp.003 / Position 0 = 0.05000000074505806
+_Q2_141 | Color Ramp.003 / Color 0 = [0.0, 0.0, 0.0, 1.0]
+_Q2_142 | Color Ramp.003 / Position 1 = 0.550000011920929
+_Q2_143 | Color Ramp.003 / Color 1 = [1.0, 1.0, 1.0, 1.0]
+_Q2_145 | Mix / Factor = 1.0
+_Q2_148 | Color Ramp.001 / Position 0 = 0.009999999776482582
+_Q2_149 | Color Ramp.001 / Color 0 = [0.0, 0.0, 0.0, 1.0]
+_Q2_150 | Color Ramp.001 / Position 1 = 0.9900000095367432
+_Q2_151 | Color Ramp.001 / Color 1 = [1.0, 1.0, 1.0, 1.0]
+_Q2_153 | Mix.001 / Factor = 1.0
+_Q2_155 | 漫射 BSDF.004 / Color = [0.800000011920929, 0.800000011920929, 0.800000011920929, 1.0]
+_Q2_156 | 漫射 BSDF.004 / Roughness = 0.0
+_Q2_160 | 颜色渐变.009 / Position 0 = 0.2181817591190338
+_Q2_161 | 颜色渐变.009 / Color 0 = [1.0, 1.0, 1.0, 1.0]
+_Q2_162 | 颜色渐变.009 / Position 1 = 0.33409079909324646
+_Q2_163 | 颜色渐变.009 / Color 1 = [0.4999997615814209, 0.4999997615814209, 0.4999997615814209, 1.0]
+_Q2_164 | 颜色渐变.009 / Position 2 = 0.3454543948173523
+_Q2_165 | 颜色渐变.009 / Color 2 = [0.0, 0.0, 0.0, 1.0]
+_Q2_167 | 图像纹理.008 / UV Channel = 0
+_Q2_169 | 色相/饱和度/明度.006 / Hue = 0.5
+_Q2_170 | 色相/饱和度/明度.006 / Saturation = 1.0
+_Q2_171 | 色相/饱和度/明度.006 / Value = 1.0
+_Q2_172 | 色相/饱和度/明度.006 / Factor = 1.0
+_Q2_174 | 色相/饱和度/明度.007 / Hue = 0.5
+_Q2_175 | 色相/饱和度/明度.007 / Saturation = 1.25
+_Q2_176 | 色相/饱和度/明度.007 / Value = 0.5
+_Q2_177 | 色相/饱和度/明度.007 / Factor = 1.0
+_Q2_180 | Hue/Saturation/Value / Hue = 0.5
+_Q2_181 | Hue/Saturation/Value / Saturation = 1.5
+_Q2_182 | Hue/Saturation/Value / Value = 1.5
+_Q2_183 | Hue/Saturation/Value / Factor = 1.0
+_Q2_185 | Brightness/Contrast / Brightness = 3.0
+_Q2_186 | Brightness/Contrast / Contrast = 1.5
+_Q2_191 | Combine Color / Blue = 1.0
+_Q2_193 | Mix.003 / Factor = 1.0
+
+
+2026-12-05 高光校准
+指定灯 Directional Light (1)：世界旋转(20,330,0)，强度3，白色。转换自 Blender 太阳灯方向；这盏场景灯也会影响场景内其他受光对象。
+Q2_Bangs2 保留全部59项原始 Blender 参数及4张原贴图引用。
+新增的跨引擎校准项可在材质和 ASE 连线上编辑：
+Eevee Diffuse Light Calibration = 1
+Eevee Direct Specular Calibration = 8（视觉补偿，不是 Blender 原始参数）
+Unity Environment Contribution = 0（1 时使用 Unity 场景环境，0 时使用下列 Blender 背景色）
+Blender World Background = 线性RGB(0.05,0.05,0.05)
+当前高光更接近参考，尚不是 Eevee LTC 光照和 Unity GGX/反射探针之间逐像素相同的实现。高光形状仍随视角、法线和光方向变化。
+ASE 100节点、109个已连接输入，已验证打开/改动/保存/重新打开/编译。
+模板 Shaders/ASE/Q2_Bangs_ASE_Template.shader 为该新图专用，请与主 Shader 一起保留。

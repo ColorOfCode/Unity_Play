@@ -1,0 +1,228 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: Q2_Bangs2 1
+  m_Shader: {fileID: 4800000, guid: 628d5456ed7426e40bb84630fc5c893d, type: 3}
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 0
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: 3100
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Tex0:
+        m_Texture: {fileID: 2800000, guid: a22faa9fd1ed4f2db4623b1d4b3201b2, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Tex1:
+        m_Texture: {fileID: 2800000, guid: 904b4dc942354f12b7de3fb49669845e, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Tex2:
+        m_Texture: {fileID: 2800000, guid: 3f0f6a6210c448a784d572909096c9e2, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _Tex3:
+        m_Texture: {fileID: 2800000, guid: 111cc734ea0e4771bbddfae2fd9a04ef, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AlphaClip: 0
+    - _AlphaCutoff: 0.5
+    - _BangsOpacity: 0.35
+    - _BangsOpacityStrength: 1
+    - _Cull: 0
+    - _Cutoff: 0.1
+    - _DefaultUV: 0
+    - _DstBlend: 10
+    - _HairBandViewFalloff: 1
+    - _HairChromaticTint: 0
+    - _HairDetailNormalStrength: 0
+    - _HairDiffuseNormalInfluence: 1
+    - _HairHighlightDarkInfluence: 0.764
+    - _HairHighlightDebug: 0
+    - _HairHighlightEnabled: 0
+    - _HairHighlightExponent: 300
+    - _HairHighlightMaskSoftness: 0.15
+    - _HairHighlightMaskThreshold: 0
+    - _HairHighlightShift: 0.375
+    - _HairHighlightStrength: 4.28
+    - _HairHighlightWidth: 0.18929546
+    - _HairNoiseUV: 3
+    - _HairOriginalCoat: 1
+    - _HairOriginalCoatRoughness: 0
+    - _HairOriginalEnabled: 1
+    - _HairOriginalHNBlue: 1
+    - _HairOriginalHNInvert: 1
+    - _HairOriginalNormalStrength: 0.75
+    - _HairOriginalStrength: 10
+    - _HairOriginalUV: 0
+    - _HairOriginalWidth: 1
+    - _HairRadialNormalBlend: 0.573
+    - _HairSecondaryOffset: -0.017
+    - _HairSecondaryStrength: 0
+    - _HairSecondaryWidth: 0.2707317
+    - _HairShadeStrength: 1
+    - _HairShadowSoftness: 0
+    - _HairSourceSpecularGain: 0.45
+    - _HairStrandNoise: 0.072
+    - _HairStrandUV: 3
+    - _HairUVFlowAxis: 1
+    - _HairUVFlowStrength: 1
+    - _HairUndercoatOffset: -0.026
+    - _HairUndercoatStrength: 0.98
+    - _HairUndercoatWidth: 0.3374085
+    - _LightGain: 1.1
+    - _Q2_101: 0
+    - _Q2_105: 0.01
+    - _Q2_107: 0.99
+    - _Q2_112: 0
+    - _Q2_116: 0.01
+    - _Q2_118: 0.99
+    - _Q2_122: 0.01
+    - _Q2_124: 0.99
+    - _Q2_127: 0
+    - _Q2_130: 0.75
+    - _Q2_135: 0
+    - _Q2_136: 0
+    - _Q2_137: 0
+    - _Q2_140: 0.05
+    - _Q2_142: 0.55
+    - _Q2_145: 1
+    - _Q2_148: 0.01
+    - _Q2_150: 0.99
+    - _Q2_153: 1
+    - _Q2_156: 0
+    - _Q2_160: 0.2181818
+    - _Q2_162: 0.3340908
+    - _Q2_164: 0.3454544
+    - _Q2_167: 0
+    - _Q2_169: 0.5
+    - _Q2_170: 1
+    - _Q2_171: 1
+    - _Q2_172: 1
+    - _Q2_174: 0.5
+    - _Q2_175: 1.25
+    - _Q2_176: 0.5
+    - _Q2_177: 1
+    - _Q2_180: 0.5
+    - _Q2_181: 1.5
+    - _Q2_182: 1.5
+    - _Q2_183: 1
+    - _Q2_185: 3
+    - _Q2_186: 1.5
+    - _Q2_191: 1
+    - _Q2_193: 1
+    - _Q2_LightingScale: 1
+    - _Q2_SceneEnvironment: 0
+    - _Q2_SpecularScale: 8
+    - _SrcBlend: 5
+    - _ZWrite: 0
+    m_Colors:
+    - _BoundsMin: {r: 0, g: 0, b: 0, a: 0}
+    - _BoundsSize: {r: 1, g: 1, b: 1, a: 0}
+    - _EmissionColor: {r: 1, g: 1, b: 1, a: 1}
+    - _HairCenterOffset: {r: 0.13, g: 0.2, b: -1.3, a: 0}
+    - _HairHeadOriginWS: {r: 0, g: 0, b: 0, a: 0}
+    - _HairHighlightColor: {r: 1, g: 1, b: 1, a: 1}
+    - _HairOriginalCoatNormal: {r: 0, g: 0, b: 0, a: 0}
+    - _HairOriginalHNGreen: {r: 0, g: 1, b: 0, a: 0}
+    - _HairOriginalHNRed: {r: 1, g: 0, b: 0, a: 0}
+    - _HairOriginalUVTransform: {r: 1, g: 1, b: 0, a: 0}
+    - _HairStrandTiling: {r: 100, g: 2, b: 0, a: 0}
+    - _HairUndercoatColor: {r: 0.24518406, g: 0.3223107, b: 0.48427665, a: 1}
+    - _HeadForward: {r: 0, g: 0, b: 1, a: 0}
+    - _HeadRight: {r: 1, g: 0, b: 0, a: 0}
+    - _HsinOriginalFixedSpecular: {r: 0.25, g: 0.25, b: 0.25, a: 1}
+    - _P0: {r: 0.5, g: 0, b: 0, a: 0}
+    - _P1: {r: 1, g: 0, b: 0, a: 0}
+    - _P10: {r: 1, g: 0, b: 0, a: 0}
+    - _P11: {r: 0, g: 1, b: 0, a: 0}
+    - _P12: {r: 1, g: 0, b: 0, a: 0}
+    - _P13: {r: 1, g: 0, b: 0, a: 0}
+    - _P14: {r: 0.75, g: 0, b: 0, a: 0}
+    - _P15: {r: 0.21818176, g: 0, b: 0, a: 0}
+    - _P16: {r: 0.3340908, g: 0, b: 0, a: 0}
+    - _P17: {r: 0.3454544, g: 0, b: 0, a: 0}
+    - _P18: {r: 1, g: 1, b: 1, a: 1}
+    - _P19: {r: 0.49999976, g: 0.49999976, b: 0.49999976, a: 1}
+    - _P2: {r: 1, g: 0, b: 0, a: 0}
+    - _P20: {r: 0, g: 0, b: 0, a: 1}
+    - _P21: {r: 0.5, g: 0, b: 0, a: 0}
+    - _P22: {r: 1.5, g: 0, b: 0, a: 0}
+    - _P23: {r: 6.28, g: 0, b: 0, a: 0}
+    - _P24: {r: 1, g: 0, b: 0, a: 0}
+    - _P25: {r: 3, g: 0, b: 0, a: 0}
+    - _P26: {r: 1.5, g: 0, b: 0, a: 0}
+    - _P27: {r: 36.88, g: -0.54, b: -1.7, a: -2.09}
+    - _P28: {r: 0.01, g: 0, b: 0, a: 0}
+    - _P29: {r: 0.42, g: 0, b: 0, a: 0}
+    - _P3: {r: 1, g: 0, b: 0, a: 0}
+    - _P30: {r: 0, g: 0, b: 0, a: 1}
+    - _P31: {r: 1, g: 1, b: 1, a: 1}
+    - _P32: {r: 0, g: 0, b: 0, a: 1}
+    - _P33: {r: 1, g: 0.97169805, b: 0.97169805, a: 1}
+    - _P34: {r: 0, g: 1, b: 0, a: 0}
+    - _P35: {r: 0.01, g: 0, b: 0, a: 0}
+    - _P36: {r: 0.99, g: 0, b: 0, a: 0}
+    - _P37: {r: 1, g: 1, b: 1, a: 1}
+    - _P38: {r: 0, g: 0, b: 0, a: 1}
+    - _P39: {r: 0.8301887, g: 0.8301887, b: 0.8301887, a: 1}
+    - _P4: {r: 0.5, g: 0, b: 0, a: 0}
+    - _P40: {r: 0, g: 0, b: 0, a: 0}
+    - _P41: {r: -0.11, g: 0, b: 0, a: 0}
+    - _P42: {r: 0.78, g: 0, b: 0, a: 0}
+    - _P43: {r: 0, g: 0, b: 0, a: 1}
+    - _P44: {r: 1, g: 1, b: 1, a: 1}
+    - _P45: {r: 0.89, g: 0, b: 0, a: 0}
+    - _P46: {r: 12.81, g: 0.46, b: -11.06, a: 0.5}
+    - _P47: {r: 4.3, g: 0, b: 0, a: 0}
+    - _P48: {r: 99.27, g: 0, b: 0, a: 0}
+    - _P49: {r: 0, g: 0, b: 0, a: 1}
+    - _P5: {r: 1.25, g: 0, b: 0, a: 0}
+    - _P50: {r: 1, g: 1, b: 1, a: 1}
+    - _P51: {r: 1.03, g: 0, b: 0, a: 0}
+    - _P52: {r: 1, g: 0, b: 0, a: 0}
+    - _P53: {r: 1, g: 0, b: 0, a: 0}
+    - _P54: {r: 1, g: 0, b: 0, a: 0}
+    - _P55: {r: 0.01, g: 0, b: 0, a: 0}
+    - _P56: {r: 0.99, g: 0, b: 0, a: 0}
+    - _P57: {r: 0.35, g: 0.35, b: 0.35, a: 1}
+    - _P58: {r: 1, g: 1, b: 1, a: 1}
+    - _P6: {r: 0.5, g: 0, b: 0, a: 0}
+    - _P7: {r: 1, g: 0, b: 0, a: 0}
+    - _P8: {r: 0.8, g: 0.8, b: 0.8, a: 1}
+    - _P9: {r: 0, g: 0, b: 0, a: 0}
+    - _Q2_106: {r: 0.35, g: 0.35, b: 0.35, a: 1}
+    - _Q2_108: {r: 1, g: 1, b: 1, a: 1}
+    - _Q2_110: {r: 1, g: 1, b: 1, a: 1}
+    - _Q2_117: {r: 0, g: 0, b: 0, a: 1}
+    - _Q2_119: {r: 1, g: 1, b: 1, a: 1}
+    - _Q2_123: {r: 1, g: 1, b: 1, a: 1}
+    - _Q2_125: {r: 0, g: 0, b: 0, a: 1}
+    - _Q2_132: {r: 0, g: 0, b: 0, a: 1}
+    - _Q2_133: {r: 0.25, g: 0.25, b: 0.25, a: 1}
+    - _Q2_134: {r: 0, g: 0, b: 0, a: 1}
+    - _Q2_138: {r: 0, g: 0, b: 0, a: 1}
+    - _Q2_141: {r: 0, g: 0, b: 0, a: 1}
+    - _Q2_143: {r: 1, g: 1, b: 1, a: 1}
+    - _Q2_149: {r: 0, g: 0, b: 0, a: 1}
+    - _Q2_151: {r: 1, g: 1, b: 1, a: 1}
+    - _Q2_155: {r: 0.8, g: 0.8, b: 0.8, a: 1}
+    - _Q2_161: {r: 1, g: 1, b: 1, a: 1}
+    - _Q2_163: {r: 0.4999998, g: 0.4999998, b: 0.4999998, a: 1}
+    - _Q2_165: {r: 0, g: 0, b: 0, a: 1}
+    - _Q2_SourceWorld: {r: 0.05, g: 0.05, b: 0.05, a: 1}
+    - _Tint: {r: 1, g: 1, b: 1, a: 1}
+  m_BuildTextureStacks: []

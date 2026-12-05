@@ -20,6 +20,10 @@ Shader "URP/Standard_SSS"
         [NoScaleOffset] _SSSLUT("Scattering LUT", 2D) = "white" {}
         _SSSRange("Scattering Range", Range(0,1)) = 0.3
         _SSSPower("Curvature Strength", Float) = 5
+        _SSSStrength("SSS Strength (0 Off / 1 Original)", Range(0,4)) = 1
+        _SSSWidth("SSS Width", Range(0.25,3)) = 1
+        _SSSColor("SSS Scatter Tint", Color) = (1,1,1,1)
+        [Enum(Off,0,Curvature,1,SaturatedCurvature,2,DirectDiffuse,3,AddedScattering,4)] _SSSDebugMode("SSS Debug View", Float) = 0
         _BlurNormalMip("Scattering Normal Mip", Range(0,8)) = 4
         _SSSShadowLift("Scattering Shadow Lift", Range(0,1)) = 0.2
         _SSSShadowTint("Scattering Shadow Tint", Color) = (0.11,0.025,0.012,1)
@@ -68,10 +72,11 @@ Shader "URP/Standard_SSS"
         CBUFFER_START(UnityPerMaterial)
             float4 _BaseMap_ST, _SpecularMap_ST, _RoughnessMap_ST;
             float4 _NormalMap_ST, _DetailMask_ST, _ClearCoatMask_ST;
-            float4 _SSSShadowTint;
+            float4 _SSSShadowTint, _SSSColor;
             float _Specular, _Lobe0Roughness, _Lobe1Roughness, _LobeMix;
             float _Normal, _DetailTilling, _DetailNormalStrength, _BlurNormalMip;
             float _SSSRange, _SSSPower, _SSSShadowLift, _EnvRotation;
+            float _SSSStrength, _SSSWidth, _SSSDebugMode;
             float _Occlusion, _ReflectionShadowStrength, _ClearCoat, _ClearCoatRoughness;
             float _UseDetailNormal, _UseClearCoat;
             float _QueueOffset;
@@ -210,25 +215,49 @@ Shader "URP/Standard_SSS"
             float noV = max(abs(dot(s.n, s.v)), 1e-5);
             float voH = saturate(dot(s.v, h));
             float shadow = saturate(light.shadowAttenuation);
+            float3 lambert = saturate(noL).xxx;
             float3 diffuse = 0;
             #if !defined(_DIFFUSE_OFF)
                 #if defined(_SSS_OFF)
                     float3 scattering = saturate(noL).xxx;
                     float3 diffuseShadow = shadow.xxx;
                 #else
-                    float sharpU = noL * 0.5 + 0.5;
-                    float blurU = dot(s.blurN, light.direction) * 0.5 + 0.5;
+                    // Widen the response independently of the clamped curvature axis.
+                    float width = max(_SSSWidth, 0.25);
+                    float sharpU = (noL / width) * 0.5 + 0.5;
+                    float blurU = (dot(s.blurN, light.direction) / width) * 0.5 + 0.5;
                     // Preserve the original three-tap LUT response and its color grading.
                     // A LUT represents a function, not spatial surface detail. Explicit
                     // mip zero also avoids undefined gradients in clustered light loops.
                     float3 lut0 = SAMPLE_TEXTURE2D_LOD(_SSSLUT, sampler_LinearClamp, float2(blurU, s.curvature), 0).rgb;
                     float3 lut1 = SAMPLE_TEXTURE2D_LOD(_SSSLUT, sampler_LinearClamp, float2(lerp(blurU, sharpU, 0.2), s.curvature), 0).rgb;
                     float3 lut2 = SAMPLE_TEXTURE2D_LOD(_SSSLUT, sampler_LinearClamp, float2(lerp(blurU, sharpU, 0.6), s.curvature), 0).rgb;
-                    float3 scattering = (lut0 + lut1 + lut2) / 3.0;
-                    float3 diffuseShadow = lerp(_SSSShadowTint.rgb, 1.0.xxx, saturate(shadow + _SSSShadowLift));
+                    float3 lutResponse = (lut0 + lut1 + lut2) / 3.0;
+                    float3 delta = lutResponse - lambert;
+                    float strength = max(_SSSStrength, 0.0);
+                    // 0 = ordinary diffuse; 1 + white tint + width 1 = old LUT.
+                    // Above 1 amplify added scattering without amplifying energy loss.
+                    float3 scattering = max(0.0.xxx, lambert + min(delta, 0.0.xxx) * saturate(strength)
+                        + max(delta, 0.0.xxx) * max(_SSSColor.rgb, 0.0.xxx) * strength);
+                    float3 sssShadow = lerp(_SSSShadowTint.rgb, 1.0.xxx, saturate(shadow + _SSSShadowLift));
+                    float3 diffuseShadow = lerp(shadow.xxx, sssShadow, saturate(strength));
                 #endif
                 diffuse = s.albedo * scattering * diffuseShadow;
             #endif
+            // These views use the same per-light evaluation, including attenuation,
+            // light layers and AO, but omit highlights and environment lighting.
+            if (_SSSDebugMode > 2.5)
+            {
+                if (_SSSDebugMode > 3.5)
+                {
+                    float3 baseline = 0;
+                    #if !defined(_DIFFUSE_OFF)
+                        baseline = s.albedo * lambert * shadow;
+                    #endif
+                    diffuse = max(diffuse - baseline, 0.0.xxx);
+                }
+                return diffuse * light.color * light.distanceAttenuation * directAO;
+            }
             float3 specular = 0;
             #if !defined(_SPECULAR_OFF)
                 float d = lerp(SkinDistribution(s.r1, noH), SkinDistribution(s.r0, noH), s.weight);
@@ -304,12 +333,19 @@ Shader "URP/Standard_SSS"
                     s.blurN = SkinToWorld(SkinBlurNormalTS(input.uv), input);
                 #endif
                 s.v = GetWorldSpaceNormalizeViewDir(input.positionWS);
-                #if !defined(_SSS_OFF) && !defined(_DIFFUSE_OFF)
-                    float3 geomNormal = normalize(input.normalWS);
-                    float dn = length(abs(ddx(geomNormal)) + abs(ddy(geomNormal)));
-                    float dp = length(abs(ddx(input.positionWS)) + abs(ddy(input.positionWS)));
-                    s.curvature = saturate(_SSSRange + dn / max(dp, 1e-6) * 0.001 * _SSSPower);
-                #endif
+                // Evaluate derivatives before light loops or debug branches.
+                float3 geomNormal = normalize(input.normalWS);
+                float dn = length(abs(ddx(geomNormal)) + abs(ddy(geomNormal)));
+                float dp = length(abs(ddx(input.positionWS)) + abs(ddy(input.positionWS)));
+                float rawCurvature = _SSSRange + dn / max(dp, 1e-6) * 0.001 * max(_SSSPower, 0.0);
+                s.curvature = saturate(rawCurvature);
+                if (_SSSDebugMode > 0.5 && _SSSDebugMode < 2.5)
+                {
+                    float3 debugColor = s.curvature.xxx;
+                    if (_SSSDebugMode > 1.5 && rawCurvature >= 1.0)
+                        debugColor = float3(1, 0, 0);
+                    return half4(debugColor, 1);
+                }
                 #if defined(_CLEARCOAT_ON)
                     s.coat = saturate(SAMPLE_TEXTURE2D(_ClearCoatMask, sampler_ClearCoatMask, TRANSFORM_TEX(input.uv, _ClearCoatMask)).r * _ClearCoat);
                     s.coatRoughness = clamp(_ClearCoatRoughness, 0.01, 1.0);
@@ -359,6 +395,8 @@ Shader "URP/Standard_SSS"
                             color += SkinLight(s, light, directAO);
                     LIGHT_LOOP_END
                 #endif
+                if (_SSSDebugMode > 2.5)
+                    return half4(color, 1);
                 #if defined(_ADDITIONAL_LIGHTS_VERTEX) && !defined(_DIFFUSE_OFF)
                     color += input.fogAndVertexLight.yzw * s.albedo * directAO;
                 #endif

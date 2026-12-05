@@ -1,0 +1,203 @@
+{
+  "target": "Assets/Art/Hero/Quadratic/Quadratic2/Shader/Bangs",
+  "sources": [
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Materials\\Hsin.Xin.Bangs.mat",
+      "sha256": "1a391644aafd0e74def1a8c6d06fc71e972cdc44c2147fed59b649c68ae4d954"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Materials\\Hsin.Xin.Bangs.mat.meta",
+      "sha256": "7934072580450f31aac9f0b119c07cbaf51d62b29e76ae2418ece181bbc6fbe7"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Materials\\Hsin.Xin.Bangs_Outline.mat",
+      "sha256": "a23683197ad5ae5db3995323143f123294cca7fed9f6d67815a3263bb874a2c9"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Materials\\Hsin.Xin.Bangs_Outline.mat.meta",
+      "sha256": "4ba3860dd7ea6676ca810dcd8e7bf6a53e697c76908d99d86e3022a0ab24128a"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Shaders\\Shared_ee37311f6a1b.shader",
+      "sha256": "9acacfe3c1176883b9b2ef63ffb50b6774d79f63043b6789fe8c049ff81c956d"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Shaders\\Shared_ee37311f6a1b.shader.meta",
+      "sha256": "211328cb175cb244456b7acdbfe5e0c36b2784c96398b9141faeccb7c7baca29"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Shaders\\HsinBangsOutline.shader",
+      "sha256": "4353603f5ae1100059e47c27be7c68bfc661ff33a3c3f92381560937050c31b6"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Shaders\\HsinBangsOutline.shader.meta",
+      "sha256": "1be21bac7e332da564911ddaaf7327869949bb2e843d1ceb3b8f2c6211ca48f2"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Editor\\HsinBangsShaderGUI.cs",
+      "sha256": "e26b7fe2b4c8422f315a7c426afc869f6ab91764a6521aa934a7a11e30d387a6"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Editor\\HsinBangsShaderGUI.cs.meta",
+      "sha256": "4f3c7b11feeeda5bda111ef096a02ac7a17b0129177e55f2ac6a51e4b9d0b06e"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Shaders\\HsinNodeRuntime.hlsl",
+      "sha256": "080da0423f2d8357cf5d27dcb5381150efb85ae016f08526bd324b06e0c3bf6e"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Shaders\\HsinNodeRuntime.hlsl.meta",
+      "sha256": "e6987180be510a02a13947c877e5c5c7346e5e940250b3e119db83e6bf2268e4"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Shaders\\HsinHairShading.hlsl",
+      "sha256": "96920c3a5bb08f4091535d1e56b3152c109a8a0bb7c671532d8963e02dad8169"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Shaders\\HsinHairShading.hlsl.meta",
+      "sha256": "92fa37d2af61fd8a9981bcba674edb795e1e47a50491a0fa28013e3ed21eb9cb"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Shaders\\Graph_ee37311f6a1b.hlsl",
+      "sha256": "c240c3fe58e7bcbf9d19d2cf0ef6def58e3fc37d618b3cefa9f8ea3f062f4002"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Shaders\\Graph_ee37311f6a1b.hlsl.meta",
+      "sha256": "d092c517d49b6744c8b6722216cef99712eb5a992e77fd49358d42f092db92cb"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Shaders\\HsinHairHighlight.hlsl",
+      "sha256": "22e1df0125588867c4ed8b0fc24bc8fc74317707e2d9efe2c82aff9c19e1906d"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Shaders\\HsinHairHighlight.hlsl.meta",
+      "sha256": "0fdb8a91bce799c3811bc90a67ad998f405e559ef7d9a1343f693a3ab573116f"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Shaders\\HsinHairLocalShadowReceiver.hlsl",
+      "sha256": "a30d70f5d74e7d292affbd47fd799b280c19b824f2ba2278ff4774c4d6763d59"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Shaders\\HsinHairLocalShadowReceiver.hlsl.meta",
+      "sha256": "3856a9e2195bd5318fbef9a236edc466256b1fe13549ca37d370b465f989033b"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\textures\\T_R2T1XinMd10011Bangs_D.png",
+      "sha256": "4f0c43a96550da76ce676640e180b9a1cd35d666cae1a58e738b42636a85e776"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\textures\\T_R2T1XinMd10011Bangs_D.png.meta",
+      "sha256": "ed10c830e783f866c2b45acaf9ff883dfaedc826e1aecefe71538414c9297a0d"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Textures\\T_R2T1XinMd10011Bangs_FTM_Linear.png",
+      "sha256": "11c05d0bf8d1ea51c71c39506205392bcf1a95e7dc34daff3dc53f8c19ec071e"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Textures\\T_R2T1XinMd10011Bangs_FTM_Linear.png.meta",
+      "sha256": "1f64cb78ab3670a7b7d762704175b686263b4b33444c7b5577cf4ac8ec78f260"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Textures\\T_R2T1XinMd10011Bangs_HM_Linear.psd",
+      "sha256": "5ad71da72b2fba0947ae51eb017555a68780919d8ad0660217be99a57eb74169"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Textures\\T_R2T1XinMd10011Bangs_HM_Linear.psd.meta",
+      "sha256": "9bfdf0ac52811d04bd96b7e13e0e485b3d1d955c4920142fa3de3d18ad404ea1"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Textures\\T_R2T1XinMd10011Bangs_HN_Linear.png",
+      "sha256": "1654d804de4c3a1174473c5d2ddce26e8cedee5077948edb6b8767e9e1c12911"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Textures\\T_R2T1XinMd10011Bangs_HN_Linear.png.meta",
+      "sha256": "f8ad1d5306f2b9e6f3edbb57fd13c711c9dcc87179b2c760a6ed4643f3955eea"
+    },
+    {
+      "path": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Resources\\HsinBangsNearestDepth.shader",
+      "sha256": "ab8b5904c245571153f0d1adce5cdf77979fc0892a0618809f619086c77304f7"
+    }
+  ],
+  "assets": [
+    {
+      "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Materials\\Hsin.Xin.Bangs.mat",
+      "destination": "Materials/Q2_Bangs.mat"
+    },
+    {
+      "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Materials\\Hsin.Xin.Bangs_Outline.mat",
+      "destination": "Materials/Q2_Bangs_Outline.mat"
+    },
+    {
+      "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Shaders\\Shared_ee37311f6a1b.shader",
+      "destination": "Shaders/Q2_Bangs.shader"
+    },
+    {
+      "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Shaders\\HsinBangsOutline.shader",
+      "destination": "Shaders/Q2_Bangs_Outline.shader"
+    },
+    {
+      "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Editor\\HsinBangsShaderGUI.cs",
+      "destination": "Editor/Quadratic2BangsShaderGUI.cs"
+    },
+    {
+      "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Shaders\\HsinNodeRuntime.hlsl",
+      "destination": "Shaders/HsinNodeRuntime.hlsl"
+    },
+    {
+      "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Shaders\\HsinHairShading.hlsl",
+      "destination": "Shaders/HsinHairShading.hlsl"
+    },
+    {
+      "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Shaders\\Graph_ee37311f6a1b.hlsl",
+      "destination": "Shaders/Graph_ee37311f6a1b.hlsl"
+    },
+    {
+      "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Shaders\\HsinHairHighlight.hlsl",
+      "destination": "Shaders/HsinHairHighlight.hlsl"
+    },
+    {
+      "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Shaders\\HsinHairLocalShadowReceiver.hlsl",
+      "destination": "Shaders/HsinHairLocalShadowReceiver.hlsl"
+    },
+    {
+      "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\textures\\T_R2T1XinMd10011Bangs_D.png",
+      "destination": "Textures/T_R2T1XinMd10011Bangs_D.png"
+    },
+    {
+      "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Textures\\T_R2T1XinMd10011Bangs_FTM_Linear.png",
+      "destination": "Textures/T_R2T1XinMd10011Bangs_FTM_Linear.png"
+    },
+    {
+      "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Textures\\T_R2T1XinMd10011Bangs_HM_Linear.psd",
+      "destination": "Textures/T_R2T1XinMd10011Bangs_HM_Linear.psd"
+    },
+    {
+      "source": "G:\\My project\\Unity_Play\\Assets\\Art\\Mesh\\Hsin\\BlenderMaterials\\Textures\\T_R2T1XinMd10011Bangs_HN_Linear.png",
+      "destination": "Textures/T_R2T1XinMd10011Bangs_HN_Linear.png"
+    }
+  ],
+  "guid_map": {
+    "43dcd111de538cb4fb61e65b833e34d2": "494e523890994538a42cd3f16c5358ee",
+    "1a9e4fecef9aa4043af9a6b8f48c10e3": "157b625a915a4e95b2549e1648d9092c",
+    "868e6ae428a20754baad73b9f48df623": "38539c8d793f409bb7cd115e0c0e44ae",
+    "630e904d28ed16e4a82139b8145bd779": "938d4ef0ba644c25bbfff9c242550f82",
+    "c301b08ea149af843a5419557c5ecb43": "e930fb904b594933802458ded09852df",
+    "1cf1facde159e704dbda7a5c1a512aa8": "ccf63624e1de44398384ab62f13f466e",
+    "03bef9f08603bf742a4c16ff850d6ea5": "96d4fdda526a4782977d898b934c835a",
+    "f38526595639d7248b038230c9e2b336": "d306f430073b4cdda480646b32976beb",
+    "d44c2b88471c6374fb6fdb540757b791": "5f0b87ba1ab74010a55c9fa06ed5f5e5",
+    "4a88d66cff9cf084eabb2dfc1c893ea1": "bb6fbb3362b745ec8821c869d058dfdd",
+    "b136090ecf62bb740a69b1d0a4f1d81c": "a22faa9fd1ed4f2db4623b1d4b3201b2",
+    "a4e2fad1d187a84429f63fa4dd20662f": "111cc734ea0e4771bbddfae2fd9a04ef",
+    "b851d110d6403b74b89b05d239a31112": "3f0f6a6210c448a784d572909096c9e2",
+    "b3643980a6986ae499ac38eeb82191cb": "904b4dc942354f12b7de3fb49669845e"
+  },
+  "shader_names": {
+    "Hsin/Blender/Shared Hair 01": "Quadratic2/Bangs/Hair",
+    "Hsin/Blender/Bangs Outline": "Quadratic2/Bangs/Outline"
+  },
+  "public_runtime": [
+    "HsinShaderBindings",
+    "HsinCharacterRenderFeature"
+  ]
+}

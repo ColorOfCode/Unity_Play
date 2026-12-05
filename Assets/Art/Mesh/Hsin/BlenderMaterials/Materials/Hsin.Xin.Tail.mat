@@ -37,7 +37,7 @@ Material:
     m_Floats:
     - _AlphaClip: 1
     - _Cull: 0
-    - _Cutoff: 0.1
+    - _Cutoff: 0.889
     - _DefaultUV: 0
     - _DstBlend: 0
     - _LightGain: 1

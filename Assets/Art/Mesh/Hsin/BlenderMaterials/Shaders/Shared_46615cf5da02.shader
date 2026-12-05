@@ -103,18 +103,44 @@ float4 _P36;
 float4 _P37;
 float4 _P38;
 CBUFFER_END
-TEXTURE2D(_Tex0);
-TEXTURE2D(_Tex1);
-TEXTURE2D(_Tex2);
+TEXTURE2D(_Tex0); SAMPLER(sampler_Tex0);
+TEXTURE2D(_Tex1); SAMPLER(sampler_Tex1);
+TEXTURE2D(_Tex2); SAMPLER(sampler_Tex2);
 
-HSVaryings HSVert(HSAttributes v){HSVaryings o=(HSVaryings)0;UNITY_SETUP_INSTANCE_ID(v);UNITY_TRANSFER_INSTANCE_ID(v,o);UNITY_INITIALIZE_VERTEX_OUTPUT_STEREO(o);VertexPositionInputs p=GetVertexPositionInputs(v.positionOS.xyz);o.positionCS=p.positionCS;o.posWS=p.positionWS;o.posOS=v.positionOS.xyz;o.N=TransformObjectToWorldNormal(v.normalOS);o.T=half4(TransformObjectToWorldDir(v.tangentOS.xyz),v.tangentOS.w*GetOddNegativeScale());o.uv01=float4(v.uv0,v.uv1);o.uv23=float4(v.uv2,v.uv3);o.uv4=v.uv4;o.color=v.color;o.fog=ComputeFogFactor(p.positionCS.z);return o;}
-HSContext HSCtx(HSVaryings i,bool front){HSContext c=(HSContext)0;c.uv0=i.uv01.xy;c.uv1=i.uv01.zw;c.uv2=i.uv23.xy;c.uv3=i.uv23.zw;c.uv4=i.uv4;c.posWS=i.posWS;c.posOS=i.posOS;c.N=normalize(i.N)*(front?1:-1);c.geoN=c.N;c.T=normalize(i.T.xyz);c.B=cross(c.N,c.T)*i.T.w;c.V=GetWorldSpaceNormalizeViewDir(c.posWS);c.L=normalize(_MainLightPosition.xyz);c.viewRay=mul((float3x3)UNITY_MATRIX_V,-c.V);c.generated=(i.posOS-_BoundsMin.xyz)/HSNonZero3(_BoundsSize.xyz);c.color=i.color;c.backface=front?0:1;c.screenUV=GetNormalizedScreenSpaceUV(i.positionCS);c.ao=1;c.localShadow=HsinHairLocalShadow(c.posWS,c.geoN);
+HSVaryings HSVert(HSAttributes v){HSVaryings o=(HSVaryings)0;
+UNITY_SETUP_INSTANCE_ID(v);
+UNITY_TRANSFER_INSTANCE_ID(v,o);
+UNITY_INITIALIZE_VERTEX_OUTPUT_STEREO(o);
+VertexPositionInputs p=GetVertexPositionInputs(v.positionOS.xyz);
+o.positionCS=p.positionCS;o.posWS=p.positionWS;
+o.posOS=v.positionOS.xyz;o.N=TransformObjectToWorldNormal(v.normalOS);
+o.T=half4(TransformObjectToWorldDir(v.tangentOS.xyz),v.tangentOS.w*GetOddNegativeScale());
+o.uv01=float4(v.uv0,v.uv1);o.uv23=float4(v.uv2,v.uv3);
+o.uv4=v.uv4;o.color=v.color;o.fog=ComputeFogFactor(p.positionCS.z);return o;}
+HSContext HSCtx(HSVaryings i,bool front){HSContext c=(HSContext)0;
+c.uv0=i.uv01.xy;c.uv1=i.uv01.zw;
+c.uv2=i.uv23.xy;c.uv3=i.uv23.zw;
+c.uv4=i.uv4;
+c.posWS=i.posWS;c.posOS=i.posOS;
+c.N=normalize(i.N)*(front?1:-1);
+c.geoN=c.N;
+c.T=normalize(i.T.xyz);
+c.B=cross(c.N,c.T)*i.T.w;
+c.V=GetWorldSpaceNormalizeViewDir(c.posWS);
+c.L=normalize(_MainLightPosition.xyz);
+c.viewRay=mul((float3x3)UNITY_MATRIX_V,-c.V);
+c.generated=(i.posOS-_BoundsMin.xyz)/HSNonZero3(_BoundsSize.xyz);
+c.color=i.color;
+c.backface=front?0:1;c.screenUV=GetNormalizedScreenSpaceUV(i.positionCS);
+c.ao=1;
+c.localShadow=HsinHairLocalShadow(c.posWS,c.geoN);
 #if defined(_SCREEN_SPACE_OCCLUSION)
 c.ao=GetScreenSpaceAmbientOcclusion(c.screenUV).indirectAmbientOcclusion;
 #endif
 return c;}
 float3 _LightDirection,_LightPosition;
-HSVaryings HSShadowVert(HSAttributes v){HSVaryings o=HSVert(v);float3 ld=_LightDirection;
+HSVaryings HSShadowVert(HSAttributes v){HSVaryings o=HSVert(v);
+float3 ld=_LightDirection;
 #if defined(_CASTING_PUNCTUAL_LIGHT_SHADOW)
 ld=normalize(_LightPosition-o.posWS);
 #endif
@@ -131,25 +157,45 @@ return o;}
 #endif
 #include "Graph_46615cf5da02.hlsl"
 
-half4 HSFrag(HSVaryings i,bool front:SV_IsFrontFace):SV_Target{UNITY_SETUP_INSTANCE_ID(i);UNITY_SETUP_STEREO_EYE_INDEX_POST_VERTEX(i);float4 s=HSGraph(HSCtx(i,front));if(_AlphaClip>0.5)clip(s.a-_Cutoff);else clip(s.a-0.0001);float3 color=s.rgb/max(s.a,0.0001)*_Tint.rgb*_LightGain;return half4(MixFog(color,i.fog),saturate(s.a*_Tint.a));}
-half4 HSDepth(HSVaryings i,bool front:SV_IsFrontFace):SV_Target{float4 s=HSGraph(HSCtx(i,front));clip(s.a-max(_Cutoff,0.01));return 0;}
-half4 HSNormals(HSVaryings i,bool front:SV_IsFrontFace):SV_Target{float4 s=HSGraph(HSCtx(i,front));clip(s.a-max(_Cutoff,0.01));float3 n=normalize(i.N)*(front?1:-1);
+half4 HSFrag(HSVaryings i,bool front:
+SV_IsFrontFace):SV_Target
+{UNITY_SETUP_INSTANCE_ID(i);
+UNITY_SETUP_STEREO_EYE_INDEX_POST_VERTEX(i);
+ 
+float4 s=HSGraph(HSCtx(i,front));
+if(_AlphaClip>0.5)clip(s.a-_Cutoff);
+ else clip(s.a-0.0001);
+float3 color=s.rgb/max(s.a,0.0001)*_Tint.rgb*_LightGain;
+return half4(MixFog(color,i.fog),saturate(s.a*_Tint.a));
+
+ 
+}
+half4 HSDepth(HSVaryings i,bool front:SV_IsFrontFace):SV_Target{float4 s=HSGraph(HSCtx(i,front));
+clip(s.a-max(_Cutoff,0.01));return 0;}
+half4 HSNormals(HSVaryings i,bool front:SV_IsFrontFace):SV_Target{float4 s=HSGraph(HSCtx(i,front));
+clip(s.a-max(_Cutoff,0.01));float3 n=normalize(i.N)*(front?1:-1);
 #if defined(_GBUFFER_NORMALS_OCT)
 return half4(PackFloat2To888(saturate(PackNormalOctQuadEncode(n)*0.5+0.5)),0);
 #else
 return half4(n,0);
 #endif
+
 }
 
 HSVaryings HSCharacterShadowVert(HSAttributes v){HSVaryings o=HSVert(v);o.positionCS=mul(_HsinHairLocalRasterVP,float4(o.posWS,1));return o;}
-float4 HSCharacterShadowFrag(HSVaryings i,bool front:SV_IsFrontFace):SV_Target{
- float alpha=saturate(HSGraph(HSCtx(i,front)).a*_Tint.a);
+float4 HSCharacterShadowFrag(HSVaryings i,bool front:SV_IsFrontFace):SV_Target
+{
+ float alpha=saturate(HSGraph(HSCtx(i,front)).a * _Tint.a);
  if(_AlphaClip>.5)clip(alpha-max(_Cutoff,.01));else clip(alpha-.01);
  // Stable light-space coverage for transparent hair/tattoos, matching transparent shadows.
- if(_AlphaClip<.5 && alpha<.999){float2 p=floor(i.positionCS.xy);float threshold=frac(52.9829189*frac(dot(p,float2(.06711056,.00583715))));clip(alpha-threshold);}
+ if(_AlphaClip<.5 && alpha<.999){float2 p=floor(i.positionCS.xy);float threshold=frac(52.9829189*frac(dot(p,float2(.06711056,.00583715))));
+ clip(alpha-threshold);}
  float depth=dot(_HsinHairLocalRasterDepthPlane,float4(i.posWS,1));
  // Slope-scale caster offset uses the actual rasterized surface, independent of artist-edited toon normals.
- depth+=4.0*max(abs(ddx(depth)),abs(ddy(depth)));depth=saturate(depth);return float4(depth,lerp(depth,1.0,_HsinCharacterCasterIsFace),0,0);
+ depth+=4.0*max(abs(ddx(depth)),abs(ddy(depth)));
+ depth=saturate(depth);
+ return float4(depth,lerp(depth,1.0,_HsinCharacterCasterIsFace),0,0);
+ 
 }
 
 ENDHLSL

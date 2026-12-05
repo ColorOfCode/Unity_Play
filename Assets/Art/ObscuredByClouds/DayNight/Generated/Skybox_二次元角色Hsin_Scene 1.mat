@@ -31,7 +31,7 @@ Material:
     m_Ints: []
     m_Floats:
     - _CloudsBackgroundBrightness: 0
-    - _HorizonFalloff: 0.83215636
+    - _HorizonFalloff: 1.3334959
     - _HorizonOffset: -0.2
     - _HorizonTilt: 0.2
     - _MoonBloom: 1
@@ -40,17 +40,17 @@ Material:
     - _MoonSize: 1.46
     - _StarsIntensity: 100
     - _SunBloom: 1.16
-    - _SunIntensity: 1.604823
+    - _SunIntensity: 0.9958452
     - _SunRadius: 0.02
     - _SunScattering: 0.04
     m_Colors:
-    - _CloudsBackgroundColor: {r: 0.63078094, g: 0.5076741, b: 0.53664416, a: 1}
-    - _HorizonColor: {r: 0.7429699, g: 1.0131861, b: 0.781994, a: 1}
-    - _MoonColor: {r: 0.18202779, g: 0.13990769, b: 0.12776023, a: 1}
-    - _MoonDirection: {r: -0.47447807, g: -0.6781303, b: -0.56125724, a: 0}
+    - _CloudsBackgroundColor: {r: 0.007503911, g: 0.0069696116, b: 0.012269356, a: 1}
+    - _HorizonColor: {r: 0.016353287, g: 0.015408184, b: 0.031075321, a: 1}
+    - _MoonColor: {r: 0.40371585, g: 0.3882353, b: 0.49803922, a: 1}
+    - _MoonDirection: {r: -0.07785112, g: 0.67813027, b: -0.7308067, a: 0}
     - _StarTilling: {r: 2, g: 2, b: 0, a: 0}
-    - _StarsColor: {r: 0.0007314682, g: 0.0007314682, b: 0.0007314682, a: 1}
-    - _SunColor: {r: 0.8950689, g: 0.7956053, b: 0.7739655, a: 1}
-    - _SunDirection: {r: 0.40325075, g: 0.6807207, b: 0.6115618, a: 0}
-    - _ZenithColor: {r: 0.08660703, g: 0.35092694, b: 0.5793074, a: 1}
+    - _StarsColor: {r: 1.8884797, g: 1.9008099, b: 1.7630798, a: 1}
+    - _SunColor: {r: 0.88790876, g: 0.8666105, b: 0.8530499, a: 1}
+    - _SunDirection: {r: -0.009333044, g: -0.6807207, b: 0.73248357, a: 0}
+    - _ZenithColor: {r: 0.0052912193, g: 0.00491447, b: 0.00865147, a: 1}
   m_BuildTextureStacks: []

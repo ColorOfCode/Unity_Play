@@ -74,7 +74,22 @@ public sealed class HsinShaderBindings : MonoBehaviour
             var headScale=hairHead.lossyScale;
             float hairScale=(Mathf.Abs(headScale.x)+Mathf.Abs(headScale.y)+Mathf.Abs(headScale.z))/3f;
             block.SetVector("_HairHeadOriginWS",new Vector4(hairHead.position.x,hairHead.position.y,hairHead.position.z,hairScale));
+            BindBangsOutline(renderer,block);
             renderer.SetPropertyBlock(block);
         }
+    }
+    static void BindBangsOutline(Renderer renderer,MaterialPropertyBlock properties)
+    {
+        if(renderer.name!="Hsin.Xin.Bangs")return;
+        var source=renderer.sharedMaterial;
+        if(!source||!source.HasProperty("_BangsOpacity"))return;
+        // Separate property names leave the base hair and its existing depth
+        // pass untouched, while keeping the restored contour's alpha in sync.
+        properties.SetTexture("_BangsOutlineMask",source.GetTexture("_Tex3"));
+        properties.SetVector("_BangsOutlineParams",new Vector4(source.GetFloat("_DefaultUV"),source.GetFloat("_BangsOpacity"),source.GetFloat("_BangsOpacityStrength"),source.GetColor("_Tint").a));
+        properties.SetVector("_BangsOutlineRamp",new Vector4(source.GetVector("_P55").x,source.GetVector("_P56").x,0,0));
+        properties.SetVector("_BangsOutlineMaskWeights",source.GetVector("_P54"));
+        properties.SetVector("_BangsOutlineLow",source.GetVector("_P57"));
+        properties.SetVector("_BangsOutlineHigh",source.GetVector("_P58"));
     }
 }

@@ -1,0 +1,30 @@
+{
+    "success": true,
+    "originalMaterialsUnchanged": true,
+    "sceneSaved": true,
+    "scene": "Assets/Art/Hero/Quadratic/Quadratic2/二次元角色Hsin_Scene_my.unity",
+    "renderer": "Hsin.Xin.Bangs",
+    "shader": "Quadratic2/Bangs/Hair",
+    "outlineShader": "Quadratic2/Bangs/Outline",
+    "error": "",
+    "materials": [
+        "Assets/Art/Hero/Quadratic/Quadratic2/Shader/Bangs/Materials/Q2_Bangs.mat",
+        "Assets/Art/Hero/Quadratic/Quadratic2/Shader/Bangs/Materials/Q2_Bangs_Outline.mat"
+    ],
+    "textures": [
+        "Assets/Art/Hero/Quadratic/Quadratic2/Shader/Bangs/Textures/T_R2T1XinMd10011Bangs_D.png",
+        "Assets/Art/Hero/Quadratic/Quadratic2/Shader/Bangs/Textures/T_R2T1XinMd10011Bangs_HN_Linear.png",
+        "Assets/Art/Hero/Quadratic/Quadratic2/Shader/Bangs/Textures/T_R2T1XinMd10011Bangs_HM_Linear.psd",
+        "Assets/Art/Hero/Quadratic/Quadratic2/Shader/Bangs/Textures/T_R2T1XinMd10011Bangs_FTM_Linear.png"
+    ],
+    "dependencies": [
+        "Assets/Art/Hero/Quadratic/Quadratic2/Shader/Bangs/Textures/T_R2T1XinMd10011Bangs_HM_Linear.psd",
+        "Assets/Art/Hero/Quadratic/Quadratic2/Shader/Bangs/Shaders/Q2_Bangs_Outline.shader",
+        "Assets/Art/Hero/Quadratic/Quadratic2/Shader/Bangs/Textures/T_R2T1XinMd10011Bangs_D.png",
+        "Assets/Art/Hero/Quadratic/Quadratic2/Shader/Bangs/Materials/Q2_Bangs_Outline.mat",
+        "Assets/Art/Hero/Quadratic/Quadratic2/Shader/Bangs/Textures/T_R2T1XinMd10011Bangs_HN_Linear.png",
+        "Assets/Art/Hero/Quadratic/Quadratic2/Shader/Bangs/Materials/Q2_Bangs.mat",
+        "Assets/Art/Hero/Quadratic/Quadratic2/Shader/Bangs/Textures/T_R2T1XinMd10011Bangs_FTM_Linear.png",
+        "Assets/Art/Hero/Quadratic/Quadratic2/Shader/Bangs/Shaders/Q2_Bangs.shader"
+    ]
+}

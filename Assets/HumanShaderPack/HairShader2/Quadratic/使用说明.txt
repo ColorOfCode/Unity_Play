@@ -1,0 +1,36 @@
+HairShader2_AS_RRF_Mod1_Quadratic — 二次元艺术化环形高光
+
+Shader 菜单：HairShaders/HairShader2_AS_RRF_Mod1_Quadratic
+
+使用方法
+1. 复制一份要测试的头发物体，把本目录 Materials 中相应的 _Quadratic 材质赋给复制品。也可以复制自己的旧材质，再把 Shader 改成上述名称，以保留自己的贴图和发色。
+2. 选中使用新材质的头发物体，执行 Tools > Hair Shader > Quadratic > Fit Ring Height To Selected Mesh，自动填写高度范围和局部高度轴。模型大小或导入朝向不同时，先执行这一步。
+3. 在材质中调整 Ring Position、Ring Width、Ring Strength 和 Ring Color。
+
+环形高光参数
+Ring Position：高光所在的相对高度，0 为底部，1 为顶部，默认 0.66。
+Ring Width：高光带宽度，按模型高度归一化，默认 0.07。
+Ring Edge Softness：高光带边缘柔和度，默认 0.035。
+Ring Strength：高光亮度，默认 0.55。
+Ring Color：高光颜色。
+Ring Backlight Retention：背光侧保留多少高光。默认 0.85；设成 1，背光侧完全保留；设成 0，受光方向影响明显。
+Ring View Bend：发丝方向和视线导致的高光带弯曲量。设为 0 时高度最稳定。
+Ring Strand Detail：利用原图中的 NoiseFX 给带边缘增加发丝起伏，需配合原来的 Noise 参数。
+Ring Light Intensity Response：默认 1，跟随主光颜色/强度，夜晚主光变暗时高光也会变暗；设为 0 可以获得更独立的艺术化亮度。
+Artistic Ring Blend：1 为新版环形高光，0 切回原版高光分支，中间数值可混合。
+Ring Height Range / Ring Height Axis：分别为物体空间的高度范围和高度轴，通常用上述菜单自动填写。
+
+多个 Renderer 共用材质时，高度参数也共用。如果这些网格坐标原点/范围不一致，请为它们复制独立材质，或手动设置统一的头部高度范围。自动适配依据 Mesh.bounds；长发的上下界包含发梢，所以可以再手动提高 Ring Position。
+
+ASE 编辑
+在 Project 中双击 Shaders/HairShader2_AS_RRF_Mod1_Quadratic.shader 打开 ASE。图右侧蓝色的 Quadratic 分组包含新增属性、输入连线和 Quadratic Ring Highlight 节点；后者使用 ASE 原生 Custom Expression 封装核心公式，代码也可在节点中查看和编辑。
+新增节点输出连接到最终 Base Color 和 Emission。原图保留用于 Artistic Ring Blend 的原版分支。
+Editor/Templates/QuadraticHairURPLit.shader 是随附的独立 ASE 模板，用于兼容当前 ASE 与 URP 的切线空间法线设置。保留此文件和 .meta，才能继续在 ASE 正确保存/重新生成；不需要改动工程里其他 ASE 模板。
+
+实现方式
+高光带主要按物体空间的归一化高度生成，叠加发丝方向、视线与噪声细节；背光保留独立控制。它属于艺术化补光，不是严格的物理头发散射模型。
+保留原图的发色、透明裁剪、法线和其他材质输入。新材质继续引用原贴图，没有复制贴图文件。
+
+验证环境：Unity 2021.3.45f2c1，URP 12.1.15，ASE 1.9.8.1。
+已在安装的 ASE 中加载、保存并重新生成，7 个 Pass / 8 组关键词共 56 次编译检查无错误；原图已有的 pow 警告仍保留。
+已使用原场景头发网格离屏检查 0/90/180 度视角。没有替换原场景中的材质，也没有修改原 Shader 和原材质文件。

@@ -258,7 +258,7 @@ MonoBehaviour:
   controller: {fileID: 1278724388}
   offset: {x: 0.03497959, y: 1.1103215, z: -1.4154588}
   autoOffsetOnStart: 1
-  followTargetHeight: 0
+  followTargetHeight: 1
   followBounce: 0
   followStiffness: 60
   followTargetYaw: 1
@@ -440,22 +440,22 @@ PrefabInstance:
     - target: {fileID: 4816328821630488272, guid: 5fd066a37ca699f48857aa44ecd88937,
         type: 3}
       propertyPath: m_LocalRotation.w
-      value: -0.0014493125
+      value: -0.0014493383
       objectReference: {fileID: 0}
     - target: {fileID: 4816328821630488272, guid: 5fd066a37ca699f48857aa44ecd88937,
         type: 3}
       propertyPath: m_LocalRotation.x
-      value: 0.03856534
+      value: 0.03856628
       objectReference: {fileID: 0}
     - target: {fileID: 4816328821630488272, guid: 5fd066a37ca699f48857aa44ecd88937,
         type: 3}
       propertyPath: m_LocalRotation.y
-      value: 0.9827713
+      value: 0.98276997
       objectReference: {fileID: 0}
     - target: {fileID: 4816328821630488272, guid: 5fd066a37ca699f48857aa44ecd88937,
         type: 3}
       propertyPath: m_LocalRotation.z
-      value: -0.18075204
+      value: -0.18075909
       objectReference: {fileID: 0}
     - target: {fileID: 4816328821630488272, guid: 5fd066a37ca699f48857aa44ecd88937,
         type: 3}
@@ -476,6 +476,56 @@ PrefabInstance:
         type: 3}
       propertyPath: m_Name
       value: Ship
+      objectReference: {fileID: 0}
+    - target: {fileID: 7056105541108592655, guid: 5fd066a37ca699f48857aa44ecd88937,
+        type: 3}
+      propertyPath: m_LocalPosition.x
+      value: -1.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7056105541108592655, guid: 5fd066a37ca699f48857aa44ecd88937,
+        type: 3}
+      propertyPath: m_LocalPosition.y
+      value: -12.3
+      objectReference: {fileID: 0}
+    - target: {fileID: 7056105541108592655, guid: 5fd066a37ca699f48857aa44ecd88937,
+        type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 5.4
+      objectReference: {fileID: 0}
+    - target: {fileID: 7056105541108592655, guid: 5fd066a37ca699f48857aa44ecd88937,
+        type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 0.9794567
+      objectReference: {fileID: 0}
+    - target: {fileID: 7056105541108592655, guid: 5fd066a37ca699f48857aa44ecd88937,
+        type: 3}
+      propertyPath: m_LocalRotation.x
+      value: -0.20051442
+      objectReference: {fileID: 0}
+    - target: {fileID: 7056105541108592655, guid: 5fd066a37ca699f48857aa44ecd88937,
+        type: 3}
+      propertyPath: m_LocalRotation.y
+      value: -0.0019355561
+      objectReference: {fileID: 0}
+    - target: {fileID: 7056105541108592655, guid: 5fd066a37ca699f48857aa44ecd88937,
+        type: 3}
+      propertyPath: m_LocalRotation.z
+      value: -0.02132819
+      objectReference: {fileID: 0}
+    - target: {fileID: 7056105541108592655, guid: 5fd066a37ca699f48857aa44ecd88937,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: -23.133
+      objectReference: {fileID: 0}
+    - target: {fileID: 7056105541108592655, guid: 5fd066a37ca699f48857aa44ecd88937,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0.297
+      objectReference: {fileID: 0}
+    - target: {fileID: 7056105541108592655, guid: 5fd066a37ca699f48857aa44ecd88937,
+        type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: -2.556
       objectReference: {fileID: 0}
     - target: {fileID: 8696012231937214704, guid: 5fd066a37ca699f48857aa44ecd88937,
         type: 3}
