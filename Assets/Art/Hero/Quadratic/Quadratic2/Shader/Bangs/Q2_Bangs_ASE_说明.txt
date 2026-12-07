@@ -7,17 +7,20 @@ Unity 对象：Hsin.Xin 2/Hsin.Xin.Bangs2
 Shader：Shaders/Q2_Bangs_ASE.shader
 
 ASE 编辑
+当前主 Shader 使用 ASE 官方 Universal/Lit 模板。Shader 路径、名称和 .meta GUID 保持原资产不变。
 选中 Shader 双击，或材质 Inspector 点击 Open in Shader Editor。
-图内紫色节点是 Custom Expression，每个节点对应一个具体运算，输入用真实连线连接；绿色节点是材质参数。
-可以修改数值、节点代码和连线，按 ASE 的 Save 保存再生成 Shader。
+高光 GGX 的 D/G/Fresnel、Clear Coat、主光漫反射组合、HSV、颜色渐变、遮罩、混合、法线组合与透明度已展开为 ASE 原生节点连线；图内按计算用途分组并有中文注释。
+保留少量 Custom Expression：Unity URP 光源/阴影接口、附加灯循环、双三次纹理采样及透明深度筛选。辅助函数在 Shaders/Q2_Bangs_ASE_Functions.hlsl 中，需与 Shader 一同保留。
+可直接修改参数和节点连线，点击 ASE 左上角的保存/生成按钮。已验证修改原生连线、保存、重新打开、再次保存与编译。
+Shader Model 为 4.0，满足展开节点图所需插值数量。工作流为 Specular，Surface 为 Transparent，Alpha 混合，Two Sided 开启，ZWrite 关闭。
+原有高光和底色通过 Emission 输出，透明度连接 Alpha；内置额外 PBR 输出为零，以保留迁移前的高光计算与效果。Emission 中的结果已经包含本图的光照计算，仍会响应图内读取的光源。
 FTM/HM/HN 采样保留 Cubic，D 采样保留 Linear；四张贴图可在材质面板底部更换。
-Shaders/ASE/Q2_Bangs_ASE_Template.shader 是此图的 URP 模板，需一同保留及保留其 .meta。
-
+旧 Shaders/ASE/Q2_Bangs_ASE_Template.shader 已不是本图依赖；原文件保留，不影响旧资产。
 参数对应
 属性显示名保留 Blender 原节点名 / 原输入名，数值使用 Blender 的原始单位。
 Color Ramp 的每个位置和颜色分别暴露。颜色数值以下表的线性 RGB 为准，Unity 颜色选择器的显示数值可能经过 sRGB 转换。
 HSV、Normal Strength、Mix Factor、Brightness、Contrast 已逐项暴露。
-额外 Eevee Diffuse Light Calibration 是跨引擎光照强度校准，默认 π，补偿 URP 与 Eevee 的强度约定；不是 Blender 原有参数。
+额外 Eevee Diffuse Light Calibration 是跨引擎光照强度校准；当前值为 1，最终校准值见文末，不是 Blender 原有参数。
 这里只复制了当前连到激活输出的节点；未连接的试验节点不会影响最终结果，因此没有复制。
 Blender 以后修改参数不会自动实时同步到 Unity，需要修改同名 Unity 参数。
 
@@ -101,5 +104,21 @@ Eevee Direct Specular Calibration = 8（视觉补偿，不是 Blender 原始参�
 Unity Environment Contribution = 0（1 时使用 Unity 场景环境，0 时使用下列 Blender 背景色）
 Blender World Background = 线性RGB(0.05,0.05,0.05)
 当前高光更接近参考，尚不是 Eevee LTC 光照和 Unity GGX/反射探针之间逐像素相同的实现。高光形状仍随视角、法线和光方向变化。
-ASE 100节点、109个已连接输入，已验证打开/改动/保存/重新打开/编译。
-模板 Shaders/ASE/Q2_Bangs_ASE_Template.shader 为该新图专用，请与主 Shader 一起保留。
+2026-12-05 已在原资产上迁移至官方 Universal/Lit；当前图 668 个节点，其中 28 个为接口/采样等辅助 Custom Expression，主要数学计算使用原生节点连线。已验证编辑、保存、重开与编译，63 项现有 _Q2_ 参数及 4 张贴图引用均保持。
+当前图使用官方 Universal/Lit，不再引用原专用模板；保留 Shaders/Q2_Bangs_ASE_Functions.hlsl 依赖。
+
+2026-12-06 附加高光迁移
+从当前场景 Hsin.Xin.Bangs 材质的 Extra Anisotropic Hair Highlight 模块迁入 26 项控制参数。
+Q2_Bangs2 材质：Enable Extra Anisotropic Highlight 开关（_HairHighlightEnabled）控制整个新增高光层，当前已开启。关闭时恢复迁移前 Q2 输出，原始高光计算保持。
+参数包括高光强度/颜色/宽度/位置、暗部影响、底色层、副高光、视角衰减、球形法线、UV 流向、噪声与调试。
+ASE 中新增 6 个金色分组，标题含 ExtraAnisotropicHairHighlight。高光带、高斯像素过滤、Value Noise、流向和混色均为原生节点；只用少量 Custom Expression 读取现有头部绑定和 URP 光源/阴影。
+暗部遮罩接入 Q2 当前的明暗色阶和现有贴图；不复制原材质的其他底色、光照或原始高光模块。
+仍使用官方 Universal/Lit。保存、重新打开、再次保存和主光/阴影变体编译已通过。
+Shaders/Q2ExtraHairInterfaces.hlsl 读取既有 HsinShaderBindings 的头部坐标，不改原脚本。
+Shaders/Q2_Bangs2_ExtraHairFlow.asset 是仅供 Bangs2 使用的 Additional Vertex Streams，包含 UV5/6/7 流向；已赋给场景中 Bangs2 的 MeshRenderer。原 FBX、UV0..4、贴图与源材质不变。
+新高光使用源材质的当前参数；两对象的头部绑定、模型和底色有差异，因此最终颜色强弱仍由 Q2 当前场景共同决定。
+2026-12-06 材质面板分类：使用 Editor/Q2BangsASEShaderGUI.cs，分类为贴图与 UV、原有高光、新增高光、底色明暗、主光响应与环境校准、半透明、调试、渲染设置。参数中文名的悬停提示保留原始名称及属性 ID。ASE 主输出 Custom Editor 为 Q2BangsASEShaderGUI，已保存进图并验证重开与编译。保留此 Editor 脚本以显示分类面板。Shader 运行时代码与材质参数未改。
+
+2026-12-06 原有高光开关：02 原有高光顶部的‘启用原有高光’对应 _Q2_OriginalHighlightEnabled，默认 1。ASE 原生 Float（ToggleUI）乘以原高光混合遮罩；关闭后保留底色、透明度和新增高光。已验证保存、重开、编译与开关画面对比。
+
+2026-12-06 高光边缘双色开放：03 新增高光 / 高光边缘双色中，_HairFringeColorA/B 分别控制两侧 HDR 颜色，_HairFringeStrengthA/B 控制该侧偏色强度（0..1）。旧 _HairChromaticTint 保留，面板改名‘双色总强度’。强度 0 表示不偏色、保留主高光颜色；不是删除该侧高光。默认 A=(1,.8,1)、B=(.79,1,.94)、两侧强度=1，保持原有双色计算。两侧沿发丝流向分侧，颜色可交换，并非固定屏幕上下。全部 ASE 原生连线，已验证重开、编译和独立调色。

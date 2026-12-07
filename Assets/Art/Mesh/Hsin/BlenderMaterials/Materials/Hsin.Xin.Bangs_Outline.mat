@@ -33,5 +33,5 @@ Material:
     - _BangsOutlineMaskWeights: {r: 1, g: 0, b: 0, a: 0}
     - _BangsOutlineParams: {r: 0, g: 0.35, b: 1, a: 1}
     - _BangsOutlineRamp: {r: 0.01, g: 0.99, b: 0, a: 0}
-    - _OutlineColor: {r: 0.48504788, g: 0.55396515, b: 0.6855345, a: 0}
+    - _OutlineColor: {r: 0.48504788, g: 0.55396515, b: 0.6855345, a: 1}
   m_BuildTextureStacks: []

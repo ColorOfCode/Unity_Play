@@ -1,8 +1,12 @@
 fileFormatVersion: 2
-guid: b8bc22e84ec9e2f41b1f64bfbc10bc38
+guid: 7fea24998e0d6be48be6b0f671bf3f40
 ShaderImporter:
   externalObjects: {}
-  defaultTextures: []
+  defaultTextures:
+  - _Tex0: {fileID: 2800000, guid: a22faa9fd1ed4f2db4623b1d4b3201b2, type: 3}
+  - _Tex1: {fileID: 2800000, guid: 904b4dc942354f12b7de3fb49669845e, type: 3}
+  - _Tex2: {fileID: 2800000, guid: 3f0f6a6210c448a784d572909096c9e2, type: 3}
+  - _Tex3: {fileID: 2800000, guid: 111cc734ea0e4771bbddfae2fd9a04ef, type: 3}
   nonModifiableTextures: []
   preprocessorOverride: 0
   userData: 

@@ -1,0 +1,15 @@
+Q2 新刘海描边适配（2026-12-06）
+
+当前对象：Hsin.Xin 2/Hsin.Xin.Bangs2
+主材质：Q2_Bangs2；描边材质：Q2_Bangs_Outline2
+描边 Shader：Quadratic2/Bangs/Outline（Shaders/Q2_Bangs_Outline.shader）
+
+Q2Bangs2DepthFeature 在渲染 Q2_Bangs_ASE 时，按 Renderer 自动传入主材质的 Opacity Mask、透明 UV 和色阶参数。无需按对象名称登记描边；原有头部绑定继续保留。
+描边读取 Q2 独立的最近表面深度纹理，裁掉被前层发片遮住的后层描边壳。不写入场景深度，继续保留眼睛透出。
+透明遮罩使用与 Q2 主材质一致的四次采样 Cubic 插值，Alpha 直接使用 Q2 透明色阶的亮度。
+
+调节：在描边材质中修改 Outline Width（宽度）和 Outline Color（颜色及透明度）。主材质透明参数由 Q2 深度适配自动同步，隐藏参数不必手工维护。
+现有描边宽度及颜色保留。Q2 主材质、高光和 ASE 节点图没有修改。
+旧 Hsin01 刘海的 Shader、材质、HsinShaderBindings 与 HsinCharacterRenderFeature 保持原样；新旧流程尚未统一。
+
+验证：正面、左右侧面、远处与正交视角渲染；独立开启/关闭描边对照；透明遮罩属性块同步；常规、雾和实例化变体编译。

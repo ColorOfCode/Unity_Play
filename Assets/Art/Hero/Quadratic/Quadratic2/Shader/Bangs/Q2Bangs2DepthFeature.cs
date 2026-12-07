@@ -4,6 +4,7 @@ using UnityEngine;using UnityEngine.Rendering;using UnityEngine.Rendering.Univer
 public sealed class Q2Bangs2DepthFeature:ScriptableRendererFeature {
  sealed class DepthPass:ScriptableRenderPass {
   static readonly int DepthId=Shader.PropertyToID("_Q2_BangsNearestDepthTexture");
+  readonly MaterialPropertyBlock outlineBlock=new MaterialPropertyBlock();
   readonly Dictionary<Material,Material> cache=new Dictionary<Material,Material>();
   public void Dispose(){foreach(var m in cache.Values)CoreUtils.Destroy(m);cache.Clear();}
   public override void OnCameraSetup(CommandBuffer cmd,ref RenderingData data){
@@ -14,6 +15,16 @@ public sealed class Q2Bangs2DepthFeature:ScriptableRendererFeature {
    var shader=Resources.Load<Shader>("HsinBangsNearestDepth");if(!shader)return;
    var cmd=CommandBufferPool.Get("Q2 Bangs2 nearest surface");try{foreach(var r in Object.FindObjectsOfType<Renderer>()){
     var m=r.sharedMaterial;if(!r.enabled||!m||m.shader.name!="Quadratic2/Bangs/Q2_Bangs_ASE")continue;
+    // Renderer-local binding: follow the Q2 shader, independent of object name.
+    // Preserve the head vectors and other existing per-renderer bindings.
+    r.GetPropertyBlock(outlineBlock);
+    outlineBlock.SetTexture("_BangsOutlineMask",m.GetTexture("_Tex3"));
+    outlineBlock.SetVector("_BangsOutlineParams",new Vector4(m.GetFloat("_Q2_101"),.35f,1,1));
+    outlineBlock.SetVector("_BangsOutlineRamp",new Vector4(m.GetFloat("_Q2_105"),m.GetFloat("_Q2_107"),0,0));
+    outlineBlock.SetVector("_BangsOutlineMaskWeights",new Vector4(1,0,0,0));
+    outlineBlock.SetColor("_BangsOutlineLow",m.GetColor("_Q2_106"));
+    outlineBlock.SetColor("_BangsOutlineHigh",m.GetColor("_Q2_108"));
+    r.SetPropertyBlock(outlineBlock);
     if(!cache.TryGetValue(m,out var depth)||!depth){depth=CoreUtils.CreateEngineMaterial(shader);cache[m]=depth;}
     depth.SetTexture("_Tex3",m.GetTexture("_Tex3"));depth.SetFloat("_DefaultUV",m.GetFloat("_Q2_101"));depth.SetFloat("_BangsOpacity",.35f);depth.SetFloat("_BangsOpacityStrength",1);depth.SetFloat("_Cutoff",.01f);
     depth.SetVector("_P54",new Vector4(1,0,0,0));depth.SetVector("_P55",new Vector4(m.GetFloat("_Q2_105"),0,0,0));depth.SetVector("_P56",new Vector4(m.GetFloat("_Q2_107"),0,0,0));depth.SetColor("_P57",m.GetColor("_Q2_106"));depth.SetColor("_P58",m.GetColor("_Q2_108"));cmd.DrawRenderer(r,depth,0,0);
