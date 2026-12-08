@@ -907,18 +907,24 @@ Shader "Quadratic2/Bangs/Q2_Bangs_ASE"
 				float4 localURP_SphericalHarmonics3109 = URP_SphericalHarmonics3109( I03109 );
 				float3 lerpResult3116 = lerp( (_Q2_SourceWorld).rgb , (localURP_SphericalHarmonics3109).xyz , saturate( (_Q2_SceneEnvironment).x ));
 				float4 appendResult3125 = (float4(( ( ( (_Q2_155).rgb * ( ( ( (localURP_MainLight_Shadowed_Radiance3105).xyz * saturate( dotResult3111 ) ) + (localURP_Additional_Diffuse3107).xyz ) + lerpResult3116 ) ) * 0.3183099 ) * (_Q2_LightingScale).x ) , 1.0));
-				float3 hsvTorgb3127 = RGBToHSV( (appendResult3125).xyz );
-				float4 appendResult3129 = (float4(hsvTorgb3127 , (appendResult3125).w));
-				float dotResult3133 = dot( ((appendResult3129).zzzz).xyz , float3(0.2126,0.7152,0.0722) );
+				float4 MainColor15110 = appendResult3125;
+				float3 hsvTorgb3127 = RGBToHSV( (MainColor15110).xyz );
+				float4 appendResult3129 = (float4(hsvTorgb3127 , (MainColor15110).w));
+				float4 MainHSV15118 = appendResult3129;
+				float4 Node15915121 = (MainHSV15118).zzzz;
+				float dotResult3133 = dot( (Node15915121).xyz , float3(0.2126,0.7152,0.0722) );
 				float4 lerpResult3143 = lerp( _Q2_161 , _Q2_163 , saturate( ( ( dotResult3133 - (_Q2_160).x ) / max( ( (_Q2_162).x - (_Q2_160).x ) , 1E-07 ) ) ));
 				float4 lerpResult3153 = lerp( lerpResult3143 , _Q2_165 , saturate( ( ( dotResult3133 - (_Q2_162).x ) / max( ( (_Q2_164).x - (_Q2_162).x ) , 1E-07 ) ) ));
 				float dotResult3156 = dot( (lerpResult3153).rgb , float3(0.2126,0.7152,0.0722) );
 				float4 lerpResult3158 = lerp( appendResult3041 , appendResult3062 , saturate( dotResult3156 ));
 				float4 appendResult3500 = (float4(lerpResult3158.xyz , (lerpResult3158).w));
-				float3 hsvTorgb3506 = HSVToRGB( float3(((appendResult3129).xxxx).x,((appendResult3129).yyyy).x,(_Q2_191).x) );
+				float4 Node18915116 = (MainHSV15118).xxxx;
+				float4 Node_19015114 = (MainHSV15118).yyyy;
+				float3 hsvTorgb3506 = HSVToRGB( float3((Node18915116).x,(Node_19015114).x,(_Q2_191).x) );
 				float4 appendResult3508 = (float4(hsvTorgb3506 , 1.0));
+				float4 HSV15112 = appendResult3508;
 				float dotResult3511 = dot( (_Q2_193).xxx , float3(0.2126,0.7152,0.0722) );
-				float3 lerpResult3516 = lerp( float3(1,1,1) , (appendResult3508).xyz , saturate( dotResult3511 ));
+				float3 lerpResult3516 = lerp( float3(1,1,1) , (HSV15112).xyz , saturate( dotResult3511 ));
 				float4 appendResult3519 = (float4(( (appendResult3500).xyz * lerpResult3516 ) , (appendResult3500).w));
 				float4 temp_cast_23 = (_Q2_101).xxxx;
 				float4 I0102 = temp_cast_23;
@@ -1904,18 +1910,24 @@ Shader "Quadratic2/Bangs/Q2_Bangs_ASE"
 				float4 localURP_SphericalHarmonics3109 = URP_SphericalHarmonics3109( I03109 );
 				float3 lerpResult3116 = lerp( (_Q2_SourceWorld).rgb , (localURP_SphericalHarmonics3109).xyz , saturate( (_Q2_SceneEnvironment).x ));
 				float4 appendResult3125 = (float4(( ( ( (_Q2_155).rgb * ( ( ( (localURP_MainLight_Shadowed_Radiance3105).xyz * saturate( dotResult3111 ) ) + (localURP_Additional_Diffuse3107).xyz ) + lerpResult3116 ) ) * 0.3183099 ) * (_Q2_LightingScale).x ) , 1.0));
-				float3 hsvTorgb3127 = RGBToHSV( (appendResult3125).xyz );
-				float4 appendResult3129 = (float4(hsvTorgb3127 , (appendResult3125).w));
-				float dotResult3133 = dot( ((appendResult3129).zzzz).xyz , float3(0.2126,0.7152,0.0722) );
+				float4 MainColor15110 = appendResult3125;
+				float3 hsvTorgb3127 = RGBToHSV( (MainColor15110).xyz );
+				float4 appendResult3129 = (float4(hsvTorgb3127 , (MainColor15110).w));
+				float4 MainHSV15118 = appendResult3129;
+				float4 Node15915121 = (MainHSV15118).zzzz;
+				float dotResult3133 = dot( (Node15915121).xyz , float3(0.2126,0.7152,0.0722) );
 				float4 lerpResult3143 = lerp( _Q2_161 , _Q2_163 , saturate( ( ( dotResult3133 - (_Q2_160).x ) / max( ( (_Q2_162).x - (_Q2_160).x ) , 1E-07 ) ) ));
 				float4 lerpResult3153 = lerp( lerpResult3143 , _Q2_165 , saturate( ( ( dotResult3133 - (_Q2_162).x ) / max( ( (_Q2_164).x - (_Q2_162).x ) , 1E-07 ) ) ));
 				float dotResult3156 = dot( (lerpResult3153).rgb , float3(0.2126,0.7152,0.0722) );
 				float4 lerpResult3158 = lerp( appendResult3041 , appendResult3062 , saturate( dotResult3156 ));
 				float4 appendResult3500 = (float4(lerpResult3158.xyz , (lerpResult3158).w));
-				float3 hsvTorgb3506 = HSVToRGB( float3(((appendResult3129).xxxx).x,((appendResult3129).yyyy).x,(_Q2_191).x) );
+				float4 Node18915116 = (MainHSV15118).xxxx;
+				float4 Node_19015114 = (MainHSV15118).yyyy;
+				float3 hsvTorgb3506 = HSVToRGB( float3((Node18915116).x,(Node_19015114).x,(_Q2_191).x) );
 				float4 appendResult3508 = (float4(hsvTorgb3506 , 1.0));
+				float4 HSV15112 = appendResult3508;
 				float dotResult3511 = dot( (_Q2_193).xxx , float3(0.2126,0.7152,0.0722) );
-				float3 lerpResult3516 = lerp( float3(1,1,1) , (appendResult3508).xyz , saturate( dotResult3511 ));
+				float3 lerpResult3516 = lerp( float3(1,1,1) , (HSV15112).xyz , saturate( dotResult3511 ));
 				float4 appendResult3519 = (float4(( (appendResult3500).xyz * lerpResult3516 ) , (appendResult3500).w));
 				float4 temp_cast_22 = (_Q2_101).xxxx;
 				float4 I0102 = temp_cast_22;
@@ -2472,18 +2484,24 @@ Shader "Quadratic2/Bangs/Q2_Bangs_ASE"
 				float4 localURP_SphericalHarmonics3109 = URP_SphericalHarmonics3109( I03109 );
 				float3 lerpResult3116 = lerp( (_Q2_SourceWorld).rgb , (localURP_SphericalHarmonics3109).xyz , saturate( (_Q2_SceneEnvironment).x ));
 				float4 appendResult3125 = (float4(( ( ( (_Q2_155).rgb * ( ( ( (localURP_MainLight_Shadowed_Radiance3105).xyz * saturate( dotResult3111 ) ) + (localURP_Additional_Diffuse3107).xyz ) + lerpResult3116 ) ) * 0.3183099 ) * (_Q2_LightingScale).x ) , 1.0));
-				float3 hsvTorgb3127 = RGBToHSV( (appendResult3125).xyz );
-				float4 appendResult3129 = (float4(hsvTorgb3127 , (appendResult3125).w));
-				float dotResult3133 = dot( ((appendResult3129).zzzz).xyz , float3(0.2126,0.7152,0.0722) );
+				float4 MainColor15110 = appendResult3125;
+				float3 hsvTorgb3127 = RGBToHSV( (MainColor15110).xyz );
+				float4 appendResult3129 = (float4(hsvTorgb3127 , (MainColor15110).w));
+				float4 MainHSV15118 = appendResult3129;
+				float4 Node15915121 = (MainHSV15118).zzzz;
+				float dotResult3133 = dot( (Node15915121).xyz , float3(0.2126,0.7152,0.0722) );
 				float4 lerpResult3143 = lerp( _Q2_161 , _Q2_163 , saturate( ( ( dotResult3133 - (_Q2_160).x ) / max( ( (_Q2_162).x - (_Q2_160).x ) , 1E-07 ) ) ));
 				float4 lerpResult3153 = lerp( lerpResult3143 , _Q2_165 , saturate( ( ( dotResult3133 - (_Q2_162).x ) / max( ( (_Q2_164).x - (_Q2_162).x ) , 1E-07 ) ) ));
 				float dotResult3156 = dot( (lerpResult3153).rgb , float3(0.2126,0.7152,0.0722) );
 				float4 lerpResult3158 = lerp( appendResult3041 , appendResult3062 , saturate( dotResult3156 ));
 				float4 appendResult3500 = (float4(lerpResult3158.xyz , (lerpResult3158).w));
-				float3 hsvTorgb3506 = HSVToRGB( float3(((appendResult3129).xxxx).x,((appendResult3129).yyyy).x,(_Q2_191).x) );
+				float4 Node18915116 = (MainHSV15118).xxxx;
+				float4 Node_19015114 = (MainHSV15118).yyyy;
+				float3 hsvTorgb3506 = HSVToRGB( float3((Node18915116).x,(Node_19015114).x,(_Q2_191).x) );
 				float4 appendResult3508 = (float4(hsvTorgb3506 , 1.0));
+				float4 HSV15112 = appendResult3508;
 				float dotResult3511 = dot( (_Q2_193).xxx , float3(0.2126,0.7152,0.0722) );
-				float3 lerpResult3516 = lerp( float3(1,1,1) , (appendResult3508).xyz , saturate( dotResult3511 ));
+				float3 lerpResult3516 = lerp( float3(1,1,1) , (HSV15112).xyz , saturate( dotResult3511 ));
 				float4 appendResult3519 = (float4(( (appendResult3500).xyz * lerpResult3516 ) , (appendResult3500).w));
 				float4 temp_cast_23 = (_Q2_101).xxxx;
 				float4 I0102 = temp_cast_23;
@@ -3041,18 +3059,24 @@ Shader "Quadratic2/Bangs/Q2_Bangs_ASE"
 				float4 localURP_SphericalHarmonics3109 = URP_SphericalHarmonics3109( I03109 );
 				float3 lerpResult3116 = lerp( (_Q2_SourceWorld).rgb , (localURP_SphericalHarmonics3109).xyz , saturate( (_Q2_SceneEnvironment).x ));
 				float4 appendResult3125 = (float4(( ( ( (_Q2_155).rgb * ( ( ( (localURP_MainLight_Shadowed_Radiance3105).xyz * saturate( dotResult3111 ) ) + (localURP_Additional_Diffuse3107).xyz ) + lerpResult3116 ) ) * 0.3183099 ) * (_Q2_LightingScale).x ) , 1.0));
-				float3 hsvTorgb3127 = RGBToHSV( (appendResult3125).xyz );
-				float4 appendResult3129 = (float4(hsvTorgb3127 , (appendResult3125).w));
-				float dotResult3133 = dot( ((appendResult3129).zzzz).xyz , float3(0.2126,0.7152,0.0722) );
+				float4 MainColor15110 = appendResult3125;
+				float3 hsvTorgb3127 = RGBToHSV( (MainColor15110).xyz );
+				float4 appendResult3129 = (float4(hsvTorgb3127 , (MainColor15110).w));
+				float4 MainHSV15118 = appendResult3129;
+				float4 Node15915121 = (MainHSV15118).zzzz;
+				float dotResult3133 = dot( (Node15915121).xyz , float3(0.2126,0.7152,0.0722) );
 				float4 lerpResult3143 = lerp( _Q2_161 , _Q2_163 , saturate( ( ( dotResult3133 - (_Q2_160).x ) / max( ( (_Q2_162).x - (_Q2_160).x ) , 1E-07 ) ) ));
 				float4 lerpResult3153 = lerp( lerpResult3143 , _Q2_165 , saturate( ( ( dotResult3133 - (_Q2_162).x ) / max( ( (_Q2_164).x - (_Q2_162).x ) , 1E-07 ) ) ));
 				float dotResult3156 = dot( (lerpResult3153).rgb , float3(0.2126,0.7152,0.0722) );
 				float4 lerpResult3158 = lerp( appendResult3041 , appendResult3062 , saturate( dotResult3156 ));
 				float4 appendResult3500 = (float4(lerpResult3158.xyz , (lerpResult3158).w));
-				float3 hsvTorgb3506 = HSVToRGB( float3(((appendResult3129).xxxx).x,((appendResult3129).yyyy).x,(_Q2_191).x) );
+				float4 Node18915116 = (MainHSV15118).xxxx;
+				float4 Node_19015114 = (MainHSV15118).yyyy;
+				float3 hsvTorgb3506 = HSVToRGB( float3((Node18915116).x,(Node_19015114).x,(_Q2_191).x) );
 				float4 appendResult3508 = (float4(hsvTorgb3506 , 1.0));
+				float4 HSV15112 = appendResult3508;
 				float dotResult3511 = dot( (_Q2_193).xxx , float3(0.2126,0.7152,0.0722) );
-				float3 lerpResult3516 = lerp( float3(1,1,1) , (appendResult3508).xyz , saturate( dotResult3511 ));
+				float3 lerpResult3516 = lerp( float3(1,1,1) , (HSV15112).xyz , saturate( dotResult3511 ));
 				float4 appendResult3519 = (float4(( (appendResult3500).xyz * lerpResult3516 ) , (appendResult3500).w));
 				float4 temp_cast_22 = (_Q2_101).xxxx;
 				float4 I0102 = temp_cast_22;
@@ -3798,18 +3822,24 @@ Shader "Quadratic2/Bangs/Q2_Bangs_ASE"
 				float4 localURP_SphericalHarmonics3109 = URP_SphericalHarmonics3109( I03109 );
 				float3 lerpResult3116 = lerp( (_Q2_SourceWorld).rgb , (localURP_SphericalHarmonics3109).xyz , saturate( (_Q2_SceneEnvironment).x ));
 				float4 appendResult3125 = (float4(( ( ( (_Q2_155).rgb * ( ( ( (localURP_MainLight_Shadowed_Radiance3105).xyz * saturate( dotResult3111 ) ) + (localURP_Additional_Diffuse3107).xyz ) + lerpResult3116 ) ) * 0.3183099 ) * (_Q2_LightingScale).x ) , 1.0));
-				float3 hsvTorgb3127 = RGBToHSV( (appendResult3125).xyz );
-				float4 appendResult3129 = (float4(hsvTorgb3127 , (appendResult3125).w));
-				float dotResult3133 = dot( ((appendResult3129).zzzz).xyz , float3(0.2126,0.7152,0.0722) );
+				float4 MainColor15110 = appendResult3125;
+				float3 hsvTorgb3127 = RGBToHSV( (MainColor15110).xyz );
+				float4 appendResult3129 = (float4(hsvTorgb3127 , (MainColor15110).w));
+				float4 MainHSV15118 = appendResult3129;
+				float4 Node15915121 = (MainHSV15118).zzzz;
+				float dotResult3133 = dot( (Node15915121).xyz , float3(0.2126,0.7152,0.0722) );
 				float4 lerpResult3143 = lerp( _Q2_161 , _Q2_163 , saturate( ( ( dotResult3133 - (_Q2_160).x ) / max( ( (_Q2_162).x - (_Q2_160).x ) , 1E-07 ) ) ));
 				float4 lerpResult3153 = lerp( lerpResult3143 , _Q2_165 , saturate( ( ( dotResult3133 - (_Q2_162).x ) / max( ( (_Q2_164).x - (_Q2_162).x ) , 1E-07 ) ) ));
 				float dotResult3156 = dot( (lerpResult3153).rgb , float3(0.2126,0.7152,0.0722) );
 				float4 lerpResult3158 = lerp( appendResult3041 , appendResult3062 , saturate( dotResult3156 ));
 				float4 appendResult3500 = (float4(lerpResult3158.xyz , (lerpResult3158).w));
-				float3 hsvTorgb3506 = HSVToRGB( float3(((appendResult3129).xxxx).x,((appendResult3129).yyyy).x,(_Q2_191).x) );
+				float4 Node18915116 = (MainHSV15118).xxxx;
+				float4 Node_19015114 = (MainHSV15118).yyyy;
+				float3 hsvTorgb3506 = HSVToRGB( float3((Node18915116).x,(Node_19015114).x,(_Q2_191).x) );
 				float4 appendResult3508 = (float4(hsvTorgb3506 , 1.0));
+				float4 HSV15112 = appendResult3508;
 				float dotResult3511 = dot( (_Q2_193).xxx , float3(0.2126,0.7152,0.0722) );
-				float3 lerpResult3516 = lerp( float3(1,1,1) , (appendResult3508).xyz , saturate( dotResult3511 ));
+				float3 lerpResult3516 = lerp( float3(1,1,1) , (HSV15112).xyz , saturate( dotResult3511 ));
 				float4 appendResult3519 = (float4(( (appendResult3500).xyz * lerpResult3516 ) , (appendResult3500).w));
 				float4 temp_cast_23 = (_Q2_101).xxxx;
 				float4 I0102 = temp_cast_23;
@@ -4679,18 +4709,24 @@ Shader "Quadratic2/Bangs/Q2_Bangs_ASE"
 				float4 localURP_SphericalHarmonics3109 = URP_SphericalHarmonics3109( I03109 );
 				float3 lerpResult3116 = lerp( (_Q2_SourceWorld).rgb , (localURP_SphericalHarmonics3109).xyz , saturate( (_Q2_SceneEnvironment).x ));
 				float4 appendResult3125 = (float4(( ( ( (_Q2_155).rgb * ( ( ( (localURP_MainLight_Shadowed_Radiance3105).xyz * saturate( dotResult3111 ) ) + (localURP_Additional_Diffuse3107).xyz ) + lerpResult3116 ) ) * 0.3183099 ) * (_Q2_LightingScale).x ) , 1.0));
-				float3 hsvTorgb3127 = RGBToHSV( (appendResult3125).xyz );
-				float4 appendResult3129 = (float4(hsvTorgb3127 , (appendResult3125).w));
-				float dotResult3133 = dot( ((appendResult3129).zzzz).xyz , float3(0.2126,0.7152,0.0722) );
+				float4 MainColor15110 = appendResult3125;
+				float3 hsvTorgb3127 = RGBToHSV( (MainColor15110).xyz );
+				float4 appendResult3129 = (float4(hsvTorgb3127 , (MainColor15110).w));
+				float4 MainHSV15118 = appendResult3129;
+				float4 Node15915121 = (MainHSV15118).zzzz;
+				float dotResult3133 = dot( (Node15915121).xyz , float3(0.2126,0.7152,0.0722) );
 				float4 lerpResult3143 = lerp( _Q2_161 , _Q2_163 , saturate( ( ( dotResult3133 - (_Q2_160).x ) / max( ( (_Q2_162).x - (_Q2_160).x ) , 1E-07 ) ) ));
 				float4 lerpResult3153 = lerp( lerpResult3143 , _Q2_165 , saturate( ( ( dotResult3133 - (_Q2_162).x ) / max( ( (_Q2_164).x - (_Q2_162).x ) , 1E-07 ) ) ));
 				float dotResult3156 = dot( (lerpResult3153).rgb , float3(0.2126,0.7152,0.0722) );
 				float4 lerpResult3158 = lerp( appendResult3041 , appendResult3062 , saturate( dotResult3156 ));
 				float4 appendResult3500 = (float4(lerpResult3158.xyz , (lerpResult3158).w));
-				float3 hsvTorgb3506 = HSVToRGB( float3(((appendResult3129).xxxx).x,((appendResult3129).yyyy).x,(_Q2_191).x) );
+				float4 Node18915116 = (MainHSV15118).xxxx;
+				float4 Node_19015114 = (MainHSV15118).yyyy;
+				float3 hsvTorgb3506 = HSVToRGB( float3((Node18915116).x,(Node_19015114).x,(_Q2_191).x) );
 				float4 appendResult3508 = (float4(hsvTorgb3506 , 1.0));
+				float4 HSV15112 = appendResult3508;
 				float dotResult3511 = dot( (_Q2_193).xxx , float3(0.2126,0.7152,0.0722) );
-				float3 lerpResult3516 = lerp( float3(1,1,1) , (appendResult3508).xyz , saturate( dotResult3511 ));
+				float3 lerpResult3516 = lerp( float3(1,1,1) , (HSV15112).xyz , saturate( dotResult3511 ));
 				float4 appendResult3519 = (float4(( (appendResult3500).xyz * lerpResult3516 ) , (appendResult3500).w));
 				float4 temp_cast_22 = (_Q2_101).xxxx;
 				float4 I0102 = temp_cast_22;
@@ -5229,18 +5265,24 @@ Shader "Quadratic2/Bangs/Q2_Bangs_ASE"
 				float4 localURP_SphericalHarmonics3109 = URP_SphericalHarmonics3109( I03109 );
 				float3 lerpResult3116 = lerp( (_Q2_SourceWorld).rgb , (localURP_SphericalHarmonics3109).xyz , saturate( (_Q2_SceneEnvironment).x ));
 				float4 appendResult3125 = (float4(( ( ( (_Q2_155).rgb * ( ( ( (localURP_MainLight_Shadowed_Radiance3105).xyz * saturate( dotResult3111 ) ) + (localURP_Additional_Diffuse3107).xyz ) + lerpResult3116 ) ) * 0.3183099 ) * (_Q2_LightingScale).x ) , 1.0));
-				float3 hsvTorgb3127 = RGBToHSV( (appendResult3125).xyz );
-				float4 appendResult3129 = (float4(hsvTorgb3127 , (appendResult3125).w));
-				float dotResult3133 = dot( ((appendResult3129).zzzz).xyz , float3(0.2126,0.7152,0.0722) );
+				float4 MainColor15110 = appendResult3125;
+				float3 hsvTorgb3127 = RGBToHSV( (MainColor15110).xyz );
+				float4 appendResult3129 = (float4(hsvTorgb3127 , (MainColor15110).w));
+				float4 MainHSV15118 = appendResult3129;
+				float4 Node15915121 = (MainHSV15118).zzzz;
+				float dotResult3133 = dot( (Node15915121).xyz , float3(0.2126,0.7152,0.0722) );
 				float4 lerpResult3143 = lerp( _Q2_161 , _Q2_163 , saturate( ( ( dotResult3133 - (_Q2_160).x ) / max( ( (_Q2_162).x - (_Q2_160).x ) , 1E-07 ) ) ));
 				float4 lerpResult3153 = lerp( lerpResult3143 , _Q2_165 , saturate( ( ( dotResult3133 - (_Q2_162).x ) / max( ( (_Q2_164).x - (_Q2_162).x ) , 1E-07 ) ) ));
 				float dotResult3156 = dot( (lerpResult3153).rgb , float3(0.2126,0.7152,0.0722) );
 				float4 lerpResult3158 = lerp( appendResult3041 , appendResult3062 , saturate( dotResult3156 ));
 				float4 appendResult3500 = (float4(lerpResult3158.xyz , (lerpResult3158).w));
-				float3 hsvTorgb3506 = HSVToRGB( float3(((appendResult3129).xxxx).x,((appendResult3129).yyyy).x,(_Q2_191).x) );
+				float4 Node18915116 = (MainHSV15118).xxxx;
+				float4 Node_19015114 = (MainHSV15118).yyyy;
+				float3 hsvTorgb3506 = HSVToRGB( float3((Node18915116).x,(Node_19015114).x,(_Q2_191).x) );
 				float4 appendResult3508 = (float4(hsvTorgb3506 , 1.0));
+				float4 HSV15112 = appendResult3508;
 				float dotResult3511 = dot( (_Q2_193).xxx , float3(0.2126,0.7152,0.0722) );
-				float3 lerpResult3516 = lerp( float3(1,1,1) , (appendResult3508).xyz , saturate( dotResult3511 ));
+				float3 lerpResult3516 = lerp( float3(1,1,1) , (HSV15112).xyz , saturate( dotResult3511 ));
 				float4 appendResult3519 = (float4(( (appendResult3500).xyz * lerpResult3516 ) , (appendResult3500).w));
 				float4 temp_cast_22 = (_Q2_101).xxxx;
 				float4 I0102 = temp_cast_22;
@@ -5311,7 +5353,7 @@ Node;AmplifyShaderEditor.CustomExpressionNode;2000;-8352,1888;Float;False;return
 Node;AmplifyShaderEditor.RegisterLocalVarNode;15099;-7920,1824;Inherit;False;Surface;-1;True;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
 Node;AmplifyShaderEditor.CommentaryNode;3540;-5650,-50;Inherit;False;2620;1200;03 法线贴图 / TBN 组合;1;128;03 法线贴图 / TBN 组合;0.25,0.6,0.75,1;0;0
 Node;AmplifyShaderEditor.RangedFloatNode;127;-6080,368;Float;False;Property;_Q2_127;图像纹理.005 / UV Channel;7;0;Create;True;0;0;0;False;0;False;0;0;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.TexturePropertyNode;2101;-6064,736;Inherit;True;Property;_Tex1;Normal;32;0;Create;True;0;0;0;True;0;False;904b4dc942354f12b7de3fb49669845e;904b4dc942354f12b7de3fb49669845e;False;white;Auto;Texture2D;-1;0;2;SAMPLER2D;0;SAMPLERSTATE;1
+Node;AmplifyShaderEditor.TexturePropertyNode;2101;-6064,736;Inherit;True;Property;_Tex1;Normal;31;0;Create;True;0;0;0;True;0;False;904b4dc942354f12b7de3fb49669845e;904b4dc942354f12b7de3fb49669845e;False;white;Auto;Texture2D;-1;0;2;SAMPLER2D;0;SAMPLERSTATE;1
 Node;AmplifyShaderEditor.GetLocalVarNode;15100;-6032,512;Inherit;False;15099;Surface;1;0;OBJECT;;False;1;FLOAT4;0
 Node;AmplifyShaderEditor.CustomExpressionNode;128;-5632,368;Float;False;return Q2Cubic(TEXTURE2D_ARGS(_Tex1,sampler_Hsin_linear_repeat),HSUV(Q2Ctx,I0.x).xy,_Tex1_TexelSize)@;4;Create;3;True;I0;FLOAT4;0,0,0,0;In;;Float;False;True;I1;FLOAT4;0,0,0,0;In;;Float;False;True;I2;SAMPLER2D;0,0,0,0;In;;Float;False;HN_Cubic;True;False;0;;False;3;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0,0,0,0;False;2;SAMPLER2D;0,0,0,0;False;1;FLOAT4;0
 Node;AmplifyShaderEditor.SwizzleNode;3064;-4760,220;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT4;0,0,0,0;False;1;FLOAT;0
@@ -5341,76 +5383,86 @@ Node;AmplifyShaderEditor.SimpleAddOpNode;3085;-3320,0;Inherit;False;2;2;0;FLOAT3
 Node;AmplifyShaderEditor.NormalizeNode;3086;-3080,0;Inherit;False;False;1;0;FLOAT3;0,0,0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.RangedFloatNode;3087;-5000,880;Inherit;False;Constant;_Float8;Float 8;67;0;Create;True;0;0;0;False;0;False;1;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.DynamicAppendNode;3088;-2864,0;Inherit;False;FLOAT4;4;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;2;FLOAT;0;False;3;FLOAT;0;False;1;FLOAT4;0
-Node;AmplifyShaderEditor.CommentaryNode;3539;-650,5350;Inherit;False;4540;1200;02 漫反射 / 主光 · 附加光 · 环境;3;3091;15103;3089;02 漫反射 / 主光 · 附加光 · 环境;0.25,0.6,0.75,1;0;0
+Node;AmplifyShaderEditor.CommentaryNode;3539;-720,4192;Inherit;False;5005.736;1243.451;02 漫反射 / 主光 · 附加光 · 环境;42;1000;3121;3124;3125;3120;3102;3101;3115;3122;3123;1002;1003;3119;3118;3117;3116;3114;155;3113;3110;3108;3112;3109;3107;3106;3111;3105;3104;3103;3100;3099;3094;3090;3089;3098;3093;3092;3097;3096;3095;3091;15103;02 漫反射 / 主光 · 附加光 · 环境;0.25,0.6,0.75,1;0;0
 Node;AmplifyShaderEditor.RegisterLocalVarNode;15101;-2553.777,-38.3443;Inherit;False;TBN;-1;True;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
-Node;AmplifyShaderEditor.GetLocalVarNode;15103;-16,5520;Inherit;False;15101;TBN;1;0;OBJECT;;False;1;FLOAT4;0
-Node;AmplifyShaderEditor.SwizzleNode;3091;256,5488;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.DotProductOpNode;3095;480,5840;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;3096;0,5620;Inherit;False;Constant;_Float10;Float 10;67;0;Create;True;0;0;0;False;0;False;1E-12;0;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.SimpleMaxOpNode;3097;720,5620;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;3092;0,5400;Inherit;False;Constant;_Float9;Float 9;67;0;Create;True;0;0;0;False;0;False;1E-08;0;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.DotProductOpNode;3093;480,5620;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.SqrtOpNode;3098;960,5400;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.CustomExpressionNode;3089;240,5392;Inherit;False;return float4(Q2Ctx.geoN,0)@;4;Create;1;True;In0;FLOAT;0;In;;Inherit;False;URP_Surface_geoN;True;False;0;;False;1;0;FLOAT;0;False;1;FLOAT4;0
-Node;AmplifyShaderEditor.SwizzleNode;3090;480,5400;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.StepOpNode;3094;720,5400;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.SimpleDivideOpNode;3099;1200,5400;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.LerpOp;3100;1440,5400;Inherit;False;3;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;2;FLOAT;0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.CustomExpressionNode;3103;1680,5400;Float;False;Light l=GetMainLight()@return float4(l.direction,0)@;4;Create;1;True;I0;FLOAT4;0,0,0,0;In;;Float;False;URP_MainLight_Direction;True;False;0;;False;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
-Node;AmplifyShaderEditor.SwizzleNode;3104;1920,5400;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.RangedFloatNode;1002;-600,0;Float;False;Property;_Q2_SceneEnvironment;Unity Environment Contribution;29;0;Create;True;0;0;0;False;0;False;0;0;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.CustomExpressionNode;3105;1680,5620;Float;False;Light l=GetMainLight(HSShadowCoord(Q2Ctx.posWS),Q2Ctx.posWS,half4(1,1,1,1))@l.shadowAttenuation=HsinCharacterShadowAttenuation(l.shadowAttenuation,Q2Ctx.localShadow)@return float4(l.color*l.distanceAttenuation*l.shadowAttenuation,0)@;4;Create;1;True;I0;FLOAT4;0,0,0,0;In;;Float;False;URP_MainLight_Shadowed_Radiance;True;False;0;;False;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
-Node;AmplifyShaderEditor.DotProductOpNode;3111;2160,5400;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.ColorNode;1003;-600,230;Float;False;Property;_Q2_SourceWorld;Blender World Background;30;0;Create;True;0;0;0;False;0;False;0.05,0.05,0.05,1;0.04999992,0.04999992,0.04999992,1;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
-Node;AmplifyShaderEditor.SwizzleNode;3101;240,5840;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.SwizzleNode;3106;1920,5620;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.CustomExpressionNode;3107;1680,5840;Float;False;return float4(Q2AdditionalDiffuse(Q2Ctx,I0.xyz),0)@;4;Create;1;True;I0;FLOAT4;0,0,0,0;In;;Float;False;URP_Additional_Diffuse;True;False;0;;False;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
-Node;AmplifyShaderEditor.CustomExpressionNode;3109;1680,6060;Float;False;return float4(max(0,SampleSH(I0.xyz))*Q2Ctx.ao,0)@;4;Create;1;True;I0;FLOAT4;0,0,0,0;In;;Float;False;URP_SphericalHarmonics;True;False;0;;False;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
-Node;AmplifyShaderEditor.SaturateNode;3112;2400,5400;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.SwizzleNode;3102;240,6060;Inherit;False;FLOAT3;0;1;2;2;1;0;COLOR;0,0,0,0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.SwizzleNode;3108;1920,5840;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.SwizzleNode;3110;1920,6060;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.SimpleMultiplyOpNode;3113;2640,5400;Inherit;False;2;2;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.SaturateNode;3115;480,6060;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.ColorNode;155;-600,5400;Float;False;Property;_Q2_155;漫射 BSDF.004 / Color;9;0;Create;True;0;0;0;False;0;False;0.8,0.8,0.8,1;0.8,0.8,0.8,1;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
-Node;AmplifyShaderEditor.SimpleAddOpNode;3114;2880,5400;Inherit;False;2;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.LerpOp;3116;2160,5620;Inherit;False;3;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;2;FLOAT;0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.SimpleAddOpNode;3117;3120,5400;Inherit;False;2;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.SwizzleNode;3118;240,6280;Inherit;False;FLOAT3;0;1;2;2;1;0;COLOR;0,0,0,0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.RangedFloatNode;1000;-600,5630;Float;False;Property;_Q2_LightingScale;Eevee Diffuse Light Calibration;28;0;Create;True;0;0;0;False;0;False;1;1;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.SimpleMultiplyOpNode;3119;3360,5400;Inherit;False;2;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.RangedFloatNode;3120;0,5840;Inherit;False;Constant;_Float11;Float 11;67;0;Create;True;0;0;0;False;0;False;0.3183099;0;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.SimpleMultiplyOpNode;3121;3600,5400;Inherit;False;2;2;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.SwizzleNode;3122;240,6500;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.SimpleMultiplyOpNode;3123;3840,5400;Inherit;False;2;2;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.RangedFloatNode;3124;0,6060;Inherit;False;Constant;_Float12;Float 12;67;0;Create;True;0;0;0;False;0;False;1;0;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.DynamicAppendNode;3125;0,6280;Inherit;False;FLOAT4;4;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;2;FLOAT;0;False;3;FLOAT;0;False;1;FLOAT4;0
-Node;AmplifyShaderEditor.SwizzleNode;3126;240,15900;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.RGBToHSVNode;3127;480,15900;Inherit;False;1;0;FLOAT3;0,0,0;False;4;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3
-Node;AmplifyShaderEditor.SwizzleNode;3128;240,16120;Inherit;False;FLOAT;3;3;3;3;1;0;FLOAT4;0,0,0,0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.DynamicAppendNode;3129;0,15900;Inherit;False;FLOAT4;4;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;2;FLOAT;0;False;3;FLOAT;0;False;1;FLOAT4;0
-Node;AmplifyShaderEditor.RangedFloatNode;160;9400,15900;Float;False;Property;_Q2_160;颜色渐变.009 / Position 0;11;0;Create;True;0;0;0;False;0;False;0.2181818;0.2181818;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;162;9400,16130;Float;False;Property;_Q2_162;颜色渐变.009 / Position 1;13;0;Create;True;0;0;0;False;0;False;0.3340908;0.3340908;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.SwizzleNode;3130;5000,15900;Inherit;False;FLOAT4;2;2;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
-Node;AmplifyShaderEditor.RangedFloatNode;167;-6464,4752;Float;False;Property;_Q2_167;图像纹理.008 / UV Channel;17;0;Create;True;0;0;0;False;0;False;0;0;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.TexturePropertyNode;2100;-6464,4944;Inherit;True;Property;_Tex0;Diffuse;31;0;Create;True;0;0;0;True;0;False;a22faa9fd1ed4f2db4623b1d4b3201b2;a22faa9fd1ed4f2db4623b1d4b3201b2;False;white;Auto;Texture2D;-1;0;2;SAMPLER2D;0;SAMPLERSTATE;1
+Node;AmplifyShaderEditor.GetLocalVarNode;15103;-32,4576;Inherit;False;15101;TBN;1;0;OBJECT;;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.SwizzleNode;3091;272,4592;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.RangedFloatNode;3096;720,4832;Inherit;False;Constant;_Float10;Float 10;67;0;Create;True;0;0;0;False;0;False;1E-12;0;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.DotProductOpNode;3095;736,4704;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.SimpleMaxOpNode;3097;912,4704;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.CustomExpressionNode;3089;256,4496;Inherit;False;return float4(Q2Ctx.geoN,0)@;4;Create;1;True;In0;FLOAT;0;In;;Inherit;False;URP_Surface_geoN;True;False;0;;False;1;0;FLOAT;0;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.SqrtOpNode;3098;1040,4704;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.DotProductOpNode;3093;848,5024;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;3092;832,4944;Inherit;False;Constant;_Float9;Float 9;67;0;Create;True;0;0;0;False;0;False;1E-08;0;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.SwizzleNode;3090;496,4496;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.SimpleDivideOpNode;3099;1168,4624;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.StepOpNode;3094;1024,4944;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.LerpOp;3100;1456,4496;Inherit;False;3;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;2;FLOAT;0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.CustomExpressionNode;3103;1696,4656;Float;False;Light l=GetMainLight()@return float4(l.direction,0)@;4;Create;1;True;I0;FLOAT4;0,0,0,0;In;;Float;False;URP_MainLight_Direction;True;False;0;;False;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.SwizzleNode;3104;1936,4656;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.DotProductOpNode;3111;2176,4592;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;1002;1872,5264;Float;False;Property;_Q2_SceneEnvironment;Unity Environment Contribution;28;0;Create;True;0;0;0;False;0;False;0;0;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.CustomExpressionNode;3105;2080,4464;Float;False;Light l=GetMainLight(HSShadowCoord(Q2Ctx.posWS),Q2Ctx.posWS,half4(1,1,1,1))@l.shadowAttenuation=HsinCharacterShadowAttenuation(l.shadowAttenuation,Q2Ctx.localShadow)@return float4(l.color*l.distanceAttenuation*l.shadowAttenuation,0)@;4;Create;1;True;I0;FLOAT4;0,0,0,0;In;;Float;False;URP_MainLight_Shadowed_Radiance;True;False;0;;False;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.SaturateNode;3112;2416,4592;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.ColorNode;1003;1840,4912;Float;False;Property;_Q2_SourceWorld;Blender World Background;29;0;Create;True;0;0;0;False;0;False;0.05,0.05,0.05,1;0.04999992,0.04999992,0.04999992,1;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
+Node;AmplifyShaderEditor.SwizzleNode;3101;2176,5280;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT;0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.CustomExpressionNode;3109;2016,5152;Float;False;return float4(max(0,SampleSH(I0.xyz))*Q2Ctx.ao,0)@;4;Create;1;True;I0;FLOAT4;0,0,0,0;In;;Float;False;URP_SphericalHarmonics;True;False;0;;False;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.SwizzleNode;3106;2416,4464;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.CustomExpressionNode;3107;2400,4752;Float;False;return float4(Q2AdditionalDiffuse(Q2Ctx,I0.xyz),0)@;4;Create;1;True;I0;FLOAT4;0,0,0,0;In;;Float;False;URP_Additional_Diffuse;True;False;0;;False;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.SimpleMultiplyOpNode;3113;2656,4592;Inherit;False;2;2;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.SwizzleNode;3102;2272,4960;Inherit;False;FLOAT3;0;1;2;2;1;0;COLOR;0,0,0,0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.SaturateNode;3115;2368,5280;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.SwizzleNode;3110;2256,5152;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.SwizzleNode;3108;2640,4752;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.SimpleAddOpNode;3114;2896,4592;Inherit;False;2;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.LerpOp;3116;2560,4960;Inherit;False;3;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;2;FLOAT;0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.ColorNode;155;2768,4336;Float;False;Property;_Q2_155;漫射 BSDF.004 / Color;9;0;Create;True;0;0;0;False;0;False;0.8,0.8,0.8,1;0.8,0.8,0.8,1;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
+Node;AmplifyShaderEditor.SimpleAddOpNode;3117;3088,4928;Inherit;False;2;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.SwizzleNode;3118;3152,4496;Inherit;False;FLOAT3;0;1;2;2;1;0;COLOR;0,0,0,0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.SimpleMultiplyOpNode;3119;3376,4592;Inherit;False;2;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.RangedFloatNode;1000;3232,5136;Float;False;Property;_Q2_LightingScale;Eevee Diffuse Light Calibration;27;0;Create;True;0;0;0;False;0;False;1;1;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;3120;3376,4800;Inherit;False;Constant;_Float11;Float 11;67;0;Create;True;0;0;0;False;0;False;0.3183099;0;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.SwizzleNode;3122;3536,5136;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT;0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.SimpleMultiplyOpNode;3121;3584,4592;Inherit;False;2;2;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.SimpleMultiplyOpNode;3123;3792,4816;Inherit;False;2;2;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.RangedFloatNode;3124;3808,4928;Inherit;False;Constant;_Float12;Float 12;67;0;Create;True;0;0;0;False;0;False;1;0;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.DynamicAppendNode;3125;4000,4848;Inherit;False;FLOAT4;4;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;2;FLOAT;0;False;3;FLOAT;0;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.CommentaryNode;3553;-400,15680;Inherit;False;1273.47;680.7637;光照 RGB → HSV;6;3129;3128;3127;3126;15111;15118;光照 RGB → HSV;0.25,0.6,0.75,1;0;0
+Node;AmplifyShaderEditor.RegisterLocalVarNode;15110;4160,4848;Inherit;False;MainColor;-1;True;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.GetLocalVarNode;15111;-352,15728;Inherit;False;15110;MainColor;1;0;OBJECT;;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.SwizzleNode;3126;-160,15728;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.RGBToHSVNode;3127;64,15728;Inherit;False;1;0;FLOAT3;0,0,0;False;4;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3
+Node;AmplifyShaderEditor.SwizzleNode;3128;-128,15920;Inherit;False;FLOAT;3;3;3;3;1;0;FLOAT4;0,0,0,0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.DynamicAppendNode;3129;320,15888;Inherit;False;FLOAT4;4;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;2;FLOAT;0;False;3;FLOAT;0;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.RegisterLocalVarNode;15118;608,16000;Inherit;False;MainHSV;-1;True;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.CommentaryNode;3554;960,15808;Inherit;False;756;289.334;节点计算 159;2;15121;3130;ASE Native 159;0.25,0.6,0.75,1;0;0
+Node;AmplifyShaderEditor.GetLocalVarNode;15119;704,16400;Inherit;False;15118;MainHSV;1;0;OBJECT;;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.SwizzleNode;3130;1088,15872;Inherit;False;FLOAT4;2;2;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.CommentaryNode;3555;9350,15850;Inherit;False;2620;1250;明暗三段色阶;2;160;3132;明暗三段色阶;0.25,0.6,0.75,1;0;0
+Node;AmplifyShaderEditor.RegisterLocalVarNode;15121;1392,15968;Inherit;False;Node159;-1;True;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.RangedFloatNode;162;9400,16130;Float;False;Property;_Q2_162;颜色渐变.009 / Position 1;12;0;Create;True;0;0;0;False;0;False;0.3340908;0.3340908;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;167;-6464,4752;Float;False;Property;_Q2_167;图像纹理.008 / UV Channel;16;0;Create;True;0;0;0;False;0;False;0;0;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.TexturePropertyNode;2100;-6464,4944;Inherit;True;Property;_Tex0;Diffuse;30;0;Create;True;0;0;0;True;0;False;a22faa9fd1ed4f2db4623b1d4b3201b2;a22faa9fd1ed4f2db4623b1d4b3201b2;False;white;Auto;Texture2D;-1;0;2;SAMPLER2D;0;SAMPLERSTATE;1
 Node;AmplifyShaderEditor.GetLocalVarNode;15109;-6384,4848;Inherit;False;15099;Surface;1;0;OBJECT;;False;1;FLOAT4;0
-Node;AmplifyShaderEditor.RangedFloatNode;164;9400,16820;Float;False;Property;_Q2_164;颜色渐变.009 / Position 2;15;0;Create;True;0;0;0;False;0;False;0.3454544;0.3454544;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.SwizzleNode;3131;10480,15900;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.Vector3Node;3132;10000,15900;Inherit;False;Constant;_Vector2;Vector 2;67;0;Create;True;0;0;0;False;0;False;0.2126,0.7152,0.0722;0,0,0;0;4;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3
+Node;AmplifyShaderEditor.RangedFloatNode;160;9408,16032;Float;False;Property;_Q2_160;颜色渐变.009 / Position 0;10;0;Create;True;0;0;0;False;0;False;0.2181818;0.2181818;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.GetLocalVarNode;15122;10173.03,15705.34;Inherit;False;15121;Node159;1;0;OBJECT;;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.RangedFloatNode;164;9400,16820;Float;False;Property;_Q2_164;颜色渐变.009 / Position 2;14;0;Create;True;0;0;0;False;0;False;0.3454544;0.3454544;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SwizzleNode;3136;10240,16120;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SwizzleNode;3137;10240,16340;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.CustomExpressionNode;168;-6016,4752;Float;False;return SAMPLE_TEXTURE2D(_Tex0,sampler_Hsin_linear_repeat,HSUV(Q2Ctx,I0.x).xy)@;4;Create;3;True;I0;FLOAT4;0,0,0,0;In;;Float;False;True;I1;FLOAT4;0,0,0,0;In;;Float;False;True;I2;SAMPLER2D;0,0,0,0;In;;Float;False;Diffuse_Texture_Linear;True;False;0;;False;3;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0,0,0,0;False;2;SAMPLER2D;0,0,0,0;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.Vector3Node;3132;9952,15968;Inherit;False;Constant;_Vector2;Vector 2;67;0;Create;True;0;0;0;False;0;False;0.2126,0.7152,0.0722;0,0,0;0;4;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3
+Node;AmplifyShaderEditor.SwizzleNode;3131;10464,15712;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.SwizzleNode;3021;15240,15900;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.SwizzleNode;3042;240,18200;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.DotProductOpNode;3133;10720,15900;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.CommentaryNode;3541;4368,8416;Inherit;False;1365.059;485.3242;节点计算 104;6;3001;3000;15107;101;102;2103;ASE Native 104;0.25,0.6,0.75,1;0;0
 Node;AmplifyShaderEditor.SwizzleNode;3134;10240,15900;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleSubtractOpNode;3138;10480,16120;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;3139;10000,16120;Inherit;False;Constant;_Float13;Float 13;67;0;Create;True;0;0;0;False;0;False;1E-07;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SwizzleNode;3146;10240,16780;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SwizzleNode;3147;10240,17000;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;169;14400,15900;Float;False;Property;_Q2_169;色相/饱和度/明度.006 / Hue;18;0;Create;True;0;0;0;False;0;False;0.5;0.5;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;174;-600,18200;Float;False;Property;_Q2_174;色相/饱和度/明度.007 / Hue;22;0;Create;True;0;0;0;False;0;False;0.5;0.5;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.DotProductOpNode;3133;10720,15712;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;169;14400,15900;Float;False;Property;_Q2_169;色相/饱和度/明度.006 / Hue;17;0;Create;True;0;0;0;False;0;False;0.5;0.5;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;174;-600,18200;Float;False;Property;_Q2_174;色相/饱和度/明度.007 / Hue;21;0;Create;True;0;0;0;False;0;False;0.5;0.5;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.RGBToHSVNode;3022;15480,15900;Inherit;False;1;0;FLOAT3;0,0,0;False;4;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3
 Node;AmplifyShaderEditor.RGBToHSVNode;3043;480,18200;Inherit;False;1;0;FLOAT3;0,0,0;False;4;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3
 Node;AmplifyShaderEditor.SimpleSubtractOpNode;3135;10960,15900;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
@@ -5418,11 +5470,11 @@ Node;AmplifyShaderEditor.SimpleMaxOpNode;3140;10720,16120;Inherit;False;2;0;FLOA
 Node;AmplifyShaderEditor.SwizzleNode;3144;10240,16560;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleSubtractOpNode;3148;10480,16340;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;3149;10000,16340;Inherit;False;Constant;_Float14;Float 14;67;0;Create;True;0;0;0;False;0;False;1E-07;0;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;101;-7408,2944;Float;False;Property;_Q2_101;图像纹理.006 / UV Channel;0;0;Create;True;0;0;0;False;0;False;0;0;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.TexturePropertyNode;2103;-7456,3152;Inherit;True;Property;_Tex3;Opacity Mask;34;0;Create;True;0;0;0;True;0;False;111cc734ea0e4771bbddfae2fd9a04ef;111cc734ea0e4771bbddfae2fd9a04ef;False;white;Auto;Texture2D;-1;0;2;SAMPLER2D;0;SAMPLERSTATE;1
-Node;AmplifyShaderEditor.GetLocalVarNode;15107;-7328,3024;Inherit;False;15099;Surface;1;0;OBJECT;;False;1;FLOAT4;0
-Node;AmplifyShaderEditor.RangedFloatNode;170;14400,16130;Float;False;Property;_Q2_170;色相/饱和度/明度.006 / Saturation;19;0;Create;True;0;0;0;False;0;False;1;1;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;175;-600,18430;Float;False;Property;_Q2_175;色相/饱和度/明度.007 / Saturation;23;0;Create;True;0;0;0;False;0;False;1.25;1.25;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;101;4464,8464;Float;False;Property;_Q2_101;图像纹理.006 / UV Channel;0;0;Create;True;0;0;0;False;0;False;0;0;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.GetLocalVarNode;15107;4560,8560;Inherit;False;15099;Surface;1;0;OBJECT;;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.TexturePropertyNode;2103;4432,8656;Inherit;True;Property;_Tex3;Opacity Mask;33;0;Create;True;0;0;0;True;0;False;111cc734ea0e4771bbddfae2fd9a04ef;111cc734ea0e4771bbddfae2fd9a04ef;False;white;Auto;Texture2D;-1;0;2;SAMPLER2D;0;SAMPLERSTATE;1
+Node;AmplifyShaderEditor.RangedFloatNode;170;14400,16130;Float;False;Property;_Q2_170;色相/饱和度/明度.006 / Saturation;18;0;Create;True;0;0;0;False;0;False;1;1;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;175;-600,18430;Float;False;Property;_Q2_175;色相/饱和度/明度.007 / Saturation;22;0;Create;True;0;0;0;False;0;False;1.25;1.25;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SwizzleNode;3023;15720,15900;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT3;0,0,0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SwizzleNode;3024;15240,16120;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SwizzleNode;3044;720,18200;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT3;0,0,0;False;1;FLOAT;0
@@ -5430,11 +5482,15 @@ Node;AmplifyShaderEditor.SwizzleNode;3045;240,18420;Inherit;False;FLOAT;0;0;0;0;
 Node;AmplifyShaderEditor.SimpleDivideOpNode;3141;11200,15900;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleSubtractOpNode;3145;10960,16120;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMaxOpNode;3150;10720,16340;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.CustomExpressionNode;102;-7120,3024;Float;False;return Q2Cubic(TEXTURE2D_ARGS(_Tex3,sampler_Hsin_linear_repeat),HSUV(Q2Ctx,I0.x).xy,_Tex3_TexelSize)@;4;Create;3;True;I0;FLOAT4;0,0,0,0;In;;Float;False;True;I1;FLOAT4;0,0,0,0;In;;Float;False;True;I2;SAMPLER2D;0,0,0,0;In;;Float;False;FTM_Cubic;True;False;0;;False;3;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0,0,0,0;False;2;SAMPLER2D;0,0,0,0;False;1;FLOAT4;0
-Node;AmplifyShaderEditor.ColorNode;161;9400,16360;Float;False;Property;_Q2_161;颜色渐变.009 / Color 0;12;0;Create;True;0;0;0;False;0;False;1,1,1,1;1,1,1,1;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
-Node;AmplifyShaderEditor.ColorNode;163;9400,16590;Float;False;Property;_Q2_163;颜色渐变.009 / Color 1;14;0;Create;True;0;0;0;False;0;False;0.4999998,0.4999998,0.4999998,1;0.4999998,0.4999998,0.4999998,1;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
-Node;AmplifyShaderEditor.RangedFloatNode;171;14400,16360;Float;False;Property;_Q2_171;色相/饱和度/明度.006 / Value;20;0;Create;True;0;0;0;False;0;False;1;1;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;176;-600,18660;Float;False;Property;_Q2_176;色相/饱和度/明度.007 / Value;24;0;Create;True;0;0;0;False;0;False;0.5;0.5;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.CommentaryNode;3542;4350,8950;Inherit;False;2795.637;788.1025;FTM 透明度色阶;16;3013;108;106;3006;3008;3009;3010;3007;3012;3011;3005;3004;3003;3002;107;105;FTM 透明度色阶;0.25,0.6,0.75,1;0;0
+Node;AmplifyShaderEditor.CommentaryNode;3562;944,16784;Inherit;False;530.4858;250.3203;节点计算 189;2;15116;3501;ASE Native 189;0.25,0.6,0.75,1;0;0
+Node;AmplifyShaderEditor.CommentaryNode;3563;960,16288;Inherit;False;721.29;373.4199;节点计算 190;2;3503;15114;ASE Native 190;0.25,0.6,0.75,1;0;0
+Node;AmplifyShaderEditor.CustomExpressionNode;102;4784,8528;Float;False;return Q2Cubic(TEXTURE2D_ARGS(_Tex3,sampler_Hsin_linear_repeat),HSUV(Q2Ctx,I0.x).xy,_Tex3_TexelSize)@;4;Create;3;True;I0;FLOAT4;0,0,0,0;In;;Float;False;True;I1;FLOAT4;0,0,0,0;In;;Float;False;True;I2;SAMPLER2D;0,0,0,0;In;;Float;False;FTM_Cubic;True;False;0;;False;3;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0,0,0,0;False;2;SAMPLER2D;0,0,0,0;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.GetLocalVarNode;15120;736,16880;Inherit;False;15118;MainHSV;1;0;OBJECT;;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.ColorNode;161;9400,16360;Float;False;Property;_Q2_161;颜色渐变.009 / Color 0;11;0;Create;True;0;0;0;False;0;False;1,1,1,1;1,1,1,1;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
+Node;AmplifyShaderEditor.ColorNode;163;9400,16590;Float;False;Property;_Q2_163;颜色渐变.009 / Color 1;13;0;Create;True;0;0;0;False;0;False;0.4999998,0.4999998,0.4999998,1;0.4999998,0.4999998,0.4999998,1;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
+Node;AmplifyShaderEditor.RangedFloatNode;171;14400,16360;Float;False;Property;_Q2_171;色相/饱和度/明度.006 / Value;19;0;Create;True;0;0;0;False;0;False;1;1;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;176;-600,18660;Float;False;Property;_Q2_176;色相/饱和度/明度.007 / Value;23;0;Create;True;0;0;0;False;0;False;0.5;0.5;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleAddOpNode;3025;15960,15900;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;3026;15000,15900;Inherit;False;Constant;_Float2;Float 2;67;0;Create;True;0;0;0;False;0;False;0.5;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SwizzleNode;3029;15720,16120;Inherit;False;FLOAT;1;1;1;1;1;0;FLOAT3;0,0,0;False;1;FLOAT;0
@@ -5445,10 +5501,12 @@ Node;AmplifyShaderEditor.SwizzleNode;3050;720,18420;Inherit;False;FLOAT;1;1;1;1;
 Node;AmplifyShaderEditor.SwizzleNode;3051;240,18640;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SaturateNode;3142;11440,15900;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleDivideOpNode;3151;11200,16120;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;105;4400,9000;Float;False;Property;_Q2_105;颜色渐变.006 / Position 0;1;0;Create;True;0;0;0;False;0;False;0.01;0.01;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;107;4400,9230;Float;False;Property;_Q2_107;颜色渐变.006 / Position 1;3;0;Create;True;0;0;0;False;0;False;0.99;0.99;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.SwizzleNode;3000;0,9000;Inherit;False;FLOAT4;0;0;0;0;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
-Node;AmplifyShaderEditor.ColorNode;165;9400,17050;Float;False;Property;_Q2_165;颜色渐变.009 / Color 2;16;0;Create;True;0;0;0;False;0;False;0,0,0,1;0,0,0,1;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
+Node;AmplifyShaderEditor.SwizzleNode;3000;4992,8528;Inherit;False;FLOAT4;0;0;0;0;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.RangedFloatNode;105;5296,9120;Float;False;Property;_Q2_105;颜色渐变.006 / Position 0;1;0;Create;True;0;0;0;False;0;False;0.01;0.01;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;107;5280,9328;Float;False;Property;_Q2_107;颜色渐变.006 / Position 1;3;0;Create;True;0;0;0;False;0;False;0.99;0.99;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.SwizzleNode;3501;992,16880;Inherit;False;FLOAT4;0;0;0;0;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.SwizzleNode;3503;1008,16368;Inherit;False;FLOAT4;1;1;1;1;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.ColorNode;165;9400,17050;Float;False;Property;_Q2_165;颜色渐变.009 / Color 2;15;0;Create;True;0;0;0;False;0;False;0,0,0,1;0,0,0,1;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.SimpleSubtractOpNode;3027;16200,15900;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;3031;15960,16120;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SwizzleNode;3033;15720,16340;Inherit;False;FLOAT;2;2;2;2;1;0;FLOAT3;0,0,0;False;1;FLOAT;0
@@ -5459,12 +5517,15 @@ Node;AmplifyShaderEditor.SwizzleNode;3054;720,18640;Inherit;False;FLOAT;2;2;2;2;
 Node;AmplifyShaderEditor.SwizzleNode;3055;240,18860;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.LerpOp;3143;11680,15900;Inherit;False;3;0;COLOR;0,0,0,0;False;1;COLOR;0,0,0,0;False;2;FLOAT;0;False;1;COLOR;0
 Node;AmplifyShaderEditor.SaturateNode;3152;11440,16120;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.SwizzleNode;3001;5480,9000;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.Vector3Node;3002;5000,9000;Inherit;False;Constant;_Vector0;Vector 0;67;0;Create;True;0;0;0;False;0;False;0.2126,0.7152,0.0722;0,0,0;0;4;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3
-Node;AmplifyShaderEditor.SwizzleNode;3006;5240,9220;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.SwizzleNode;3007;5240,9440;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;172;14400,16590;Float;False;Property;_Q2_172;色相/饱和度/明度.006 / Factor;21;0;Create;True;0;0;0;False;0;False;1;1;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;177;-600,18890;Float;False;Property;_Q2_177;色相/饱和度/明度.007 / Factor;25;0;Create;True;0;0;0;False;0;False;1;1;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.CommentaryNode;3564;-768,22432;Inherit;False;1645.334;604;光照色调 HSV;10;3507;3506;3505;3504;3502;191;3508;15112;15115;15117;光照色调 HSV;0.25,0.6,0.75,1;0;0
+Node;AmplifyShaderEditor.SwizzleNode;3006;5680,9328;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT;0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.SwizzleNode;3007;5680,9424;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT;0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.SwizzleNode;3001;5232,8528;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.RegisterLocalVarNode;15116;1200,16880;Inherit;False;Node189;-1;True;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.RegisterLocalVarNode;15114;1216,16368;Inherit;False;Node 190;-1;True;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.RangedFloatNode;172;14400,16590;Float;False;Property;_Q2_172;色相/饱和度/明度.006 / Factor;20;0;Create;True;0;0;0;False;0;False;1;1;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;177;-600,18890;Float;False;Property;_Q2_177;色相/饱和度/明度.007 / Factor;24;0;Create;True;0;0;0;False;0;False;1;1;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.FractNode;3028;16440,15900;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SaturateNode;3032;16200,16120;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;3035;15960,16340;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
@@ -5473,10 +5534,13 @@ Node;AmplifyShaderEditor.SaturateNode;3053;1200,18420;Inherit;False;1;0;FLOAT;0;
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;3056;960,18640;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.LerpOp;3153;11920,15900;Inherit;False;3;0;COLOR;0,0,0,0;False;1;COLOR;0,0,0,0;False;2;FLOAT;0;False;1;COLOR;0
 Node;AmplifyShaderEditor.DotProductOpNode;3003;5720,9000;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.SwizzleNode;3004;5240,9000;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.SimpleSubtractOpNode;3008;5480,9220;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;3009;5000,9220;Inherit;False;Constant;_Float0;Float 0;67;0;Create;True;0;0;0;False;0;False;1E-07;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.CommentaryNode;3557;-650,18150;Inherit;False;2620;1420;暗部颜色 HSV;2;3057;3061;暗部颜色 HSV;0.25,0.6,0.75,1;0;0
+Node;AmplifyShaderEditor.SwizzleNode;3004;5696,9104;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT;0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;3009;5856,9456;Inherit;False;Constant;_Float0;Float 0;67;0;Create;True;0;0;0;False;0;False;1E-07;0;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.SimpleSubtractOpNode;3008;5856,9328;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;191;-736,22848;Float;False;Property;_Q2_191;Combine Color / Blue;25;0;Create;True;0;0;0;False;0;False;1;1;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.GetLocalVarNode;15115;-656,22720;Inherit;False;15114;Node 190;1;0;OBJECT;;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.GetLocalVarNode;15117;-688,22512;Inherit;False;15116;Node189;1;0;OBJECT;;False;1;FLOAT4;0
 Node;AmplifyShaderEditor.HSVToRGBNode;3036;16680,15900;Inherit;False;3;0;FLOAT;0;False;1;FLOAT;0;False;2;FLOAT;0;False;4;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3
 Node;AmplifyShaderEditor.SwizzleNode;3037;15240,16780;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.SwizzleNode;3038;15240,17000;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT;0;False;1;FLOAT;0
@@ -5485,68 +5549,66 @@ Node;AmplifyShaderEditor.SwizzleNode;3059;240,19300;Inherit;False;FLOAT;0;0;0;0;
 Node;AmplifyShaderEditor.SwizzleNode;3154;7160,18200;Inherit;False;FLOAT3;0;1;2;2;1;0;COLOR;0,0,0,0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.Vector3Node;3155;5000,18200;Inherit;False;Constant;_Vector3;Vector 3;67;0;Create;True;0;0;0;False;0;False;0.2126,0.7152,0.0722;0,0,0;0;4;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3
 Node;AmplifyShaderEditor.SimpleSubtractOpNode;3005;5960,9000;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.SimpleMaxOpNode;3010;5720,9220;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.CommentaryNode;3562;4950,20450;Inherit;False;290.6665;176;节点计算 189;1;3501;ASE Native 189;0.25,0.6,0.75,1;0;0
 Node;AmplifyShaderEditor.HSVToRGBNode;3057;1616,18208;Inherit;False;3;0;FLOAT;0;False;1;FLOAT;0;False;2;FLOAT;0;False;4;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3
+Node;AmplifyShaderEditor.SimpleMaxOpNode;3010;6096,9424;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.SwizzleNode;3504;-432,22672;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT4;0,0,0,0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.SwizzleNode;3505;-432,22816;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT;0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.SwizzleNode;3502;-432,22512;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT4;0,0,0,0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.LerpOp;3039;16920,15900;Inherit;False;3;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;2;FLOAT;0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.SwizzleNode;3040;15240,17220;Inherit;False;FLOAT;3;3;3;3;1;0;FLOAT4;0,0,0,0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.LerpOp;3060;1920,18200;Inherit;False;3;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;2;FLOAT;0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.DotProductOpNode;3156;7400,18200;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;191;14400,20500;Float;False;Property;_Q2_191;Combine Color / Blue;26;0;Create;True;0;0;0;False;0;False;1;1;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.SimpleDivideOpNode;3011;6200,9000;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.SwizzleNode;3503;10000,20500;Inherit;False;FLOAT4;1;1;1;1;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
-Node;AmplifyShaderEditor.SwizzleNode;3501;4992,20480;Inherit;False;FLOAT4;0;0;0;0;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
 Node;AmplifyShaderEditor.SwizzleNode;3061;256,19424;Inherit;False;FLOAT;3;3;3;3;1;0;FLOAT4;0,0,0,0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.CommentaryNode;3565;-64,23232;Inherit;False;1937.426;841.9824;光照颜色叠加;10;3510;3512;3509;3511;193;3514;3513;3515;3516;15113;光照颜色叠加;0.25,0.6,0.75,1;0;0
+Node;AmplifyShaderEditor.SimpleDivideOpNode;3011;6288,9424;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;3507;-160,22752;Inherit;False;Constant;_Float48;Float 48;67;0;Create;True;0;0;0;False;0;False;1;0;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.HSVToRGBNode;3506;-176,22512;Inherit;False;3;0;FLOAT;0;False;1;FLOAT;0;False;2;FLOAT;0;False;4;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3
 Node;AmplifyShaderEditor.DynamicAppendNode;3041;15000,16120;Inherit;False;FLOAT4;4;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;2;FLOAT;0;False;3;FLOAT;0;False;1;FLOAT4;0
 Node;AmplifyShaderEditor.SaturateNode;3157;7640,18200;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.ColorNode;106;4400,9460;Float;False;Property;_Q2_106;颜色渐变.006 / Color 0;2;0;Create;True;0;0;0;False;0;False;0.35,0.35,0.35,1;0.3499998,0.3499998,0.3499998,1;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
-Node;AmplifyShaderEditor.ColorNode;108;4400,9690;Float;False;Property;_Q2_108;颜色渐变.006 / Color 1;4;0;Create;True;0;0;0;False;0;False;1,1,1,1;1,1,1,1;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
-Node;AmplifyShaderEditor.RangedFloatNode;193;-600,22800;Float;False;Property;_Q2_193;Mix.003 / Factor;27;0;Create;True;0;0;0;False;0;False;1;1;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.SaturateNode;3012;6440,9000;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.SwizzleNode;3502;15480,20500;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT4;0,0,0,0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.SwizzleNode;3504;15480,20720;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT4;0,0,0,0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.SwizzleNode;3505;15240,20500;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.CommentaryNode;3543;3664,22800;Inherit;False;1050.625;454.8252;透明表面颜色;4;3020;3019;3018;110;透明表面颜色;0.25,0.6,0.75,1;0;0
 Node;AmplifyShaderEditor.DynamicAppendNode;3062;2144,18192;Inherit;False;FLOAT4;4;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;2;FLOAT;0;False;3;FLOAT;0;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.ColorNode;106;6416,9008;Float;False;Property;_Q2_106;颜色渐变.006 / Color 0;2;0;Create;True;0;0;0;False;0;False;0.35,0.35,0.35,1;0.3499998,0.3499998,0.3499998,1;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
+Node;AmplifyShaderEditor.ColorNode;108;6432,9216;Float;False;Property;_Q2_108;颜色渐变.006 / Color 1;4;0;Create;True;0;0;0;False;0;False;1,1,1,1;1,1,1,1;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
+Node;AmplifyShaderEditor.SaturateNode;3012;6528,9424;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;193;672,23632;Float;False;Property;_Q2_193;Mix.003 / Factor;26;0;Create;True;0;0;0;False;0;False;1;1;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.DynamicAppendNode;3508;96,22512;Inherit;False;FLOAT4;4;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;2;FLOAT;0;False;3;FLOAT;0;False;1;FLOAT4;0
 Node;AmplifyShaderEditor.LerpOp;3158;7880,18200;Inherit;False;3;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0,0,0,0;False;2;FLOAT;0;False;1;FLOAT4;0
 Node;AmplifyShaderEditor.ColorNode;110;3728,22848;Float;False;Property;_Q2_110;透明 BSDF.002 / Color;5;0;Create;True;0;0;0;False;0;False;1,1,1,1;1,1,1,1;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
-Node;AmplifyShaderEditor.LerpOp;3013;6680,9000;Inherit;False;3;0;COLOR;0,0,0,0;False;1;COLOR;0,0,0,0;False;2;FLOAT;0;False;1;COLOR;0
-Node;AmplifyShaderEditor.HSVToRGBNode;3506;15720,20500;Inherit;False;3;0;FLOAT;0;False;1;FLOAT;0;False;2;FLOAT;0;False;4;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3
-Node;AmplifyShaderEditor.RangedFloatNode;3507;15000,20500;Inherit;False;Constant;_Float48;Float 48;67;0;Create;True;0;0;0;False;0;False;1;0;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.SwizzleNode;3509;240,22800;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT;0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.Vector3Node;3510;0,22800;Inherit;False;Constant;_Vector15;Vector 15;67;0;Create;True;0;0;0;False;0;False;0.2126,0.7152,0.0722;0,0,0;0;4;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3
 Node;AmplifyShaderEditor.CommentaryNode;3561;-50,20450;Inherit;False;3700;540;高光与底色叠加;1;3499;高光与底色叠加;0.25,0.6,0.75,1;0;0
 Node;AmplifyShaderEditor.CommentaryNode;3566;4950,22750;Inherit;False;3460;980;半透明表面混合;6;3528;3530;3520;3015;3016;3531;半透明表面混合;0.25,0.6,0.75,1;0;0
+Node;AmplifyShaderEditor.LerpOp;3013;6768,9024;Inherit;False;3;0;COLOR;0,0,0,0;False;1;COLOR;0,0,0,0;False;2;FLOAT;0;False;1;COLOR;0
+Node;AmplifyShaderEditor.SwizzleNode;3509;912,23632;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT;0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.Vector3Node;3510;672,23728;Inherit;False;Constant;_Vector15;Vector 15;67;0;Create;True;0;0;0;False;0;False;0.2126,0.7152,0.0722;0,0,0;0;4;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3
+Node;AmplifyShaderEditor.RegisterLocalVarNode;15112;304,22512;Inherit;False;HSV;-1;True;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
 Node;AmplifyShaderEditor.SwizzleNode;3014;6920,22800;Inherit;False;FLOAT3;0;1;2;2;1;0;COLOR;0,0,0,0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.DynamicAppendNode;3508;15000,20720;Inherit;False;FLOAT4;4;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;2;FLOAT;0;False;3;FLOAT;0;False;1;FLOAT4;0
-Node;AmplifyShaderEditor.DotProductOpNode;3511;480,22800;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.CommentaryNode;3565;-650,22750;Inherit;False;1900;760;光照颜色叠加;1;3515;光照颜色叠加;0.25,0.6,0.75,1;0;0
 Node;AmplifyShaderEditor.RangedFloatNode;3019;4048,23120;Inherit;False;Constant;_Float1;Float 1;67;0;Create;True;0;0;0;False;0;False;0;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SwizzleNode;3018;4032,22864;Inherit;False;FLOAT3;0;1;2;2;1;0;COLOR;0,0,0,0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.Vector3Node;3015;6912,22912;Inherit;False;Constant;_Vector1;Vector 1;67;0;Create;True;0;0;0;False;0;False;0.2126,0.7152,0.0722;0,0,0;0;4;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3
 Node;AmplifyShaderEditor.SwizzleNode;3499;3328,20704;Inherit;False;FLOAT;3;3;3;3;1;0;FLOAT4;0,0,0,0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.DotProductOpNode;3511;1136,23648;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.GetLocalVarNode;15113;1072,23552;Inherit;False;15112;HSV;1;0;OBJECT;;False;1;FLOAT4;0
 Node;AmplifyShaderEditor.DynamicAppendNode;3020;4256,23072;Inherit;False;FLOAT4;4;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;2;FLOAT;0;False;3;FLOAT;0;False;1;FLOAT4;0
 Node;AmplifyShaderEditor.DynamicAppendNode;3500;0,20720;Inherit;False;FLOAT4;4;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;2;FLOAT;0;False;3;FLOAT;0;False;1;FLOAT4;0
-Node;AmplifyShaderEditor.SaturateNode;3512;720,22800;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.Vector3Node;3514;0,23020;Inherit;False;Constant;_Vector16;Vector 16;67;0;Create;True;0;0;0;False;0;False;1,1,1;0,0,0;0;4;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3
-Node;AmplifyShaderEditor.SwizzleNode;3515;720,23056;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.DotProductOpNode;3016;7184,22800;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.SwizzleNode;3515;1312,23568;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.Vector3Node;3514;1312,23408;Inherit;False;Constant;_Vector16;Vector 16;67;0;Create;True;0;0;0;False;0;False;1,1,1;0,0,0;0;4;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3
+Node;AmplifyShaderEditor.SaturateNode;3512;1344,23664;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SaturateNode;3017;7400,22800;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.SwizzleNode;3513;240,23020;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.LerpOp;3516;960,22800;Inherit;False;3;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;2;FLOAT;0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.SwizzleNode;3530;5264,23600;Inherit;False;FLOAT;3;3;3;3;1;0;FLOAT4;0,0,0,0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SwizzleNode;3520;5216,22864;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.Vector3Node;3521;5184,22576;Inherit;False;Constant;_Vector17;Vector 17;67;0;Create;True;0;0;0;False;0;False;0.2126,0.7152,0.0722;0,0,0;0;4;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3
-Node;AmplifyShaderEditor.SimpleMultiplyOpNode;3517;1200,22800;Inherit;False;2;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.SwizzleNode;3513;1520,23264;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.LerpOp;3516;1536,23408;Inherit;False;3;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;2;FLOAT;0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.DotProductOpNode;3522;5480,22800;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.OneMinusNode;3529;7640,23020;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.SwizzleNode;3518;1200,22928;Inherit;False;FLOAT;3;3;3;3;1;0;FLOAT4;0,0,0,0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.OneMinusNode;3531;7648,23152;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
+Node;AmplifyShaderEditor.SimpleMultiplyOpNode;3517;1792,23280;Inherit;False;2;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT3;0
+Node;AmplifyShaderEditor.SwizzleNode;3518;1792,23408;Inherit;False;FLOAT;3;3;3;3;1;0;FLOAT4;0,0,0,0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SaturateNode;3523;5720,22800;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SwizzleNode;3524;5240,23020;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.SwizzleNode;3525;5240,23240;Inherit;False;FLOAT;3;3;3;3;1;0;FLOAT4;0,0,0,0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;3532;7880,22800;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.DynamicAppendNode;3519;1408,22800;Inherit;False;FLOAT4;4;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;2;FLOAT;0;False;3;FLOAT;0;False;1;FLOAT4;0
+Node;AmplifyShaderEditor.DynamicAppendNode;3519;2000,23280;Inherit;False;FLOAT4;4;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;2;FLOAT;0;False;3;FLOAT;0;False;1;FLOAT4;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;3526;5480,23020;Inherit;False;2;2;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.SwizzleNode;3527;5240,23460;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;3533;8120,22800;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
@@ -5569,11 +5631,11 @@ Node;AmplifyShaderEditor.CommentaryNode;14055;24000,26848;Inherit;False;3740;318
 Node;AmplifyShaderEditor.CommentaryNode;10634;23950,-50;Inherit;False;7600;4090;源材质附加高光；原生 ASE 连线，可直接修改。;8;10002;10026;10006;10008;10010;10012;10014;10016;ExtraAnisotropicHairHighlight · 参数与球形法线;0.75,0.5,0.16,1;0;0
 Node;AmplifyShaderEditor.RegisterLocalVarNode;15088;-6272,1664;Inherit;False;Alpha;-1;True;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.CommentaryNode;10635;23950,3750;Inherit;False;10100;5770;源材质附加高光；原生 ASE 连线，可直接修改。;1;10108;发丝方向 · UV5/6/7 预计算流向;0.75,0.5,0.16,1;0;0
-Node;AmplifyShaderEditor.RangedFloatNode;10000;24000,0;Inherit;False;Property;_HairHighlightEnabled;Enable Extra Anisotropic Highlight;58;1;[ToggleUI];Create;True;0;0;0;True;0;False;1;0;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;10001;24000,210;Inherit;False;Property;_HairHighlightStrength;Highlight Strength (0 = Off);57;0;Create;True;0;0;0;True;0;False;1.83;0;0;10;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;10000;24000,0;Inherit;False;Property;_HairHighlightEnabled;Enable Extra Anisotropic Highlight;57;1;[ToggleUI];Create;True;0;0;0;True;0;False;1;0;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;10001;24000,210;Inherit;False;Property;_HairHighlightStrength;Highlight Strength (0 = Off);56;0;Create;True;0;0;0;True;0;False;1.83;0;0;10;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SwizzleNode;10003;24250,0;Inherit;False;FLOAT3;0;1;2;2;1;0;COLOR;0,0,0,0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.RangedFloatNode;10004;24000,630;Inherit;False;Property;_HairHighlightWidth;Highlight Width;55;0;Create;True;0;0;0;True;0;False;0.1892955;0;0;1;0;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;10005;24000,840;Inherit;False;Property;_HairHighlightDarkInfluence;Dark Region Influence (0 Ignore - 1 Full);54;0;Create;True;0;0;0;True;0;False;0.764;0;0;1;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;10004;24000,630;Inherit;False;Property;_HairHighlightWidth;Highlight Width;54;0;Create;True;0;0;0;True;0;False;0.1892955;0;0;1;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;10005;24000,840;Inherit;False;Property;_HairHighlightDarkInfluence;Dark Region Influence (0 Ignore - 1 Full);53;0;Create;True;0;0;0;True;0;False;0.764;0;0;1;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SwizzleNode;10007;24250,210;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.SwizzleNode;10009;24250,420;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.SwizzleNode;10011;24250,630;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
@@ -5589,7 +5651,7 @@ Node;AmplifyShaderEditor.SwizzleNode;10023;24250,1260;Inherit;False;FLOAT;3;3;3;
 Node;AmplifyShaderEditor.RangedFloatNode;10024;24000,2520;Inherit;False;Constant;_Float56;Float 56;67;0;Create;True;0;0;0;False;0;False;1E-12;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.StepOpNode;10025;24500,210;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SwizzleNode;10027;24250,1470;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.Vector4Node;10028;24000,2940;Inherit;False;Property;_HairCenterOffset;Sphere Center In Head Space;53;0;Create;True;0;0;0;True;0;False;0.13,0.2,-1.3,0;0,0,0,0;0;5;FLOAT4;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4
+Node;AmplifyShaderEditor.Vector4Node;10028;24000,2940;Inherit;False;Property;_HairCenterOffset;Sphere Center In Head Space;52;0;Create;True;0;0;0;True;0;False;0.13,0.2,-1.3,0;0,0,0,0;0;5;FLOAT4;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4
 Node;AmplifyShaderEditor.SwizzleNode;10029;24250,1680;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.SwizzleNode;10030;24250,1890;Inherit;False;FLOAT;0;0;0;0;1;0;FLOAT4;0,0,0,0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10031;24500,420;Inherit;False;2;2;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;1;FLOAT3;0
@@ -5608,10 +5670,10 @@ Node;AmplifyShaderEditor.RangedFloatNode;10044;24000,3150;Inherit;False;Constant
 Node;AmplifyShaderEditor.SimpleMaxOpNode;10045;27750,0;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SqrtOpNode;10046;28000,0;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleDivideOpNode;10047;28250,0;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.RangedFloatNode;10048;24000,3360;Inherit;False;Property;_HairRadialNormalBlend;Mesh Normal Blend;52;0;Create;True;0;0;0;True;0;False;0.573;0;0;1;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;10048;24000,3360;Inherit;False;Property;_HairRadialNormalBlend;Mesh Normal Blend;51;0;Create;True;0;0;0;True;0;False;0.573;0;0;1;0;1;FLOAT;0
 Node;AmplifyShaderEditor.LerpOp;10049;28500,0;Inherit;False;3;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;2;FLOAT;0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.SimpleSubtractOpNode;10050;24500,840;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.RangedFloatNode;10051;24000,3570;Inherit;False;Property;_HairDetailNormalStrength;Existing Strand Normal Detail;51;0;Create;True;0;0;0;True;0;False;0;0;0;1;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;10051;24000,3570;Inherit;False;Property;_HairDetailNormalStrength;Existing Strand Normal Detail;50;0;Create;True;0;0;0;True;0;False;0;0;0;1;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10052;24750,210;Inherit;False;2;2;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.SimpleAddOpNode;10053;28750,0;Inherit;False;2;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.DotProductOpNode;10054;29000,0;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT;0
@@ -5627,7 +5689,7 @@ Node;AmplifyShaderEditor.RangedFloatNode;10063;24000,3990;Inherit;False;Constant
 Node;AmplifyShaderEditor.SimpleMaxOpNode;10064;31000,0;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SqrtOpNode;10065;31250,0;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleDivideOpNode;10066;31500,0;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.RangedFloatNode;10067;24000,3800;Inherit;False;Property;_HairStrandUV;Strand UV Channel;47;0;Create;True;0;0;0;True;0;False;3;0;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;10067;24000,3800;Inherit;False;Property;_HairStrandUV;Strand UV Channel;46;0;Create;True;0;0;0;True;0;False;3;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.TextureCoordinatesNode;10068;24000,4010;Inherit;False;5;-1;4;3;2;SAMPLER2D;;False;0;FLOAT2;1,1;False;1;FLOAT2;0,0;False;5;FLOAT4;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4
 Node;AmplifyShaderEditor.TextureCoordinatesNode;10069;24000,4220;Inherit;False;6;-1;4;3;2;SAMPLER2D;;False;0;FLOAT2;1,1;False;1;FLOAT2;0,0;False;5;FLOAT4;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4
 Node;AmplifyShaderEditor.TextureCoordinatesNode;10070;24000,4430;Inherit;False;7;-1;4;3;2;SAMPLER2D;;False;0;FLOAT2;1,1;False;1;FLOAT2;0,0;False;5;FLOAT4;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4
@@ -5661,7 +5723,7 @@ Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10097;26250,4010;Inherit;False;2;2
 Node;AmplifyShaderEditor.SimpleAddOpNode;10098;26500,3800;Inherit;False;2;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.SwizzleNode;10099;26750,3800;Inherit;False;FLOAT2;0;1;1;1;1;0;FLOAT3;0,0,0;False;1;FLOAT2;0
 Node;AmplifyShaderEditor.RangedFloatNode;10100;24000,6320;Inherit;False;Constant;_Float69;Float 69;67;0;Create;True;0;0;0;False;0;False;0.5;0;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;10101;24000,6530;Inherit;False;Property;_HairUVFlowAxis;Strand Direction Axis;50;0;Create;True;0;0;0;True;0;False;1;0;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;10101;24000,6530;Inherit;False;Property;_HairUVFlowAxis;Strand Direction Axis;49;0;Create;True;0;0;0;True;0;False;1;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.StepOpNode;10102;24250,5060;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.LerpOp;10103;27000,3800;Inherit;False;3;0;FLOAT2;0,0;False;1;FLOAT2;0,0;False;2;FLOAT;0;False;1;FLOAT2;0
 Node;AmplifyShaderEditor.SwizzleNode;10105;24250,5270;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
@@ -5700,7 +5762,7 @@ Node;AmplifyShaderEditor.DotProductOpNode;10138;30750,3800;Inherit;False;2;0;FLO
 Node;AmplifyShaderEditor.StepOpNode;10139;31000,3800;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10140;31250,3800;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10141;31500,3800;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;10142;24000,8840;Inherit;False;Property;_HairUVFlowStrength;UV Direction Influence;49;0;Create;True;0;0;0;True;0;False;1;0;0;1;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;10142;24000,8840;Inherit;False;Property;_HairUVFlowStrength;UV Direction Influence;48;0;Create;True;0;0;0;True;0;False;1;0;0;1;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SaturateNode;10143;24250,6110;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10144;31750,4010;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.DotProductOpNode;10145;30750,4010;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT;0
@@ -5719,7 +5781,7 @@ Node;AmplifyShaderEditor.RangedFloatNode;10157;24000,9470;Inherit;False;Constant
 Node;AmplifyShaderEditor.StepOpNode;10158;32000,4010;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.LerpOp;10159;34000,3800;Inherit;False;3;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;2;FLOAT;0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.SwizzleNode;10162;24250,7600;Inherit;False;FLOAT2;0;1;1;1;1;0;FLOAT4;0,0,0,0;False;1;FLOAT2;0
-Node;AmplifyShaderEditor.Vector4Node;10163;24000,8020;Inherit;False;Property;_HairStrandTiling;Noise Tiling XY;59;0;Create;True;0;0;0;True;0;False;100,2,0,0;0,0,0,0;0;5;FLOAT4;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4
+Node;AmplifyShaderEditor.Vector4Node;10163;24000,8020;Inherit;False;Property;_HairStrandTiling;Noise Tiling XY;58;0;Create;True;0;0;0;True;0;False;100,2,0,0;0,0,0,0;0;5;FLOAT4;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4
 Node;AmplifyShaderEditor.SwizzleNode;10164;24250,7810;Inherit;False;FLOAT2;0;1;1;1;1;0;FLOAT4;0,0,0,0;False;1;FLOAT2;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10165;24500,7600;Inherit;False;2;2;0;FLOAT2;0,0;False;1;FLOAT2;0,0;False;1;FLOAT2;0
 Node;AmplifyShaderEditor.Vector3Node;10166;24000,8230;Inherit;False;Constant;_Vector22;Vector 22;67;0;Create;True;0;0;0;False;0;False;1,0,0;0,0,0;0;4;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3
@@ -5913,7 +5975,7 @@ Node;AmplifyShaderEditor.SimpleDivideOpNode;10353;28750,7600;Inherit;False;2;0;F
 Node;AmplifyShaderEditor.SimpleSubtractOpNode;10355;29000,7600;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;10356;24000,20620;Inherit;False;Constant;_Float109;Float 109;67;0;Create;True;0;0;0;False;0;False;2;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10357;29250,7600;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;10358;24000,20830;Inherit;False;Property;_HairStrandNoise;Strand Noise Strength (0 = Off);46;0;Create;True;0;0;0;True;0;False;0.072;0;0;0.3;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;10358;24000,20830;Inherit;False;Property;_HairStrandNoise;Strand Noise Strength (0 = Off);45;0;Create;True;0;0;0;True;0;False;0.072;0;0;0.3;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10359;29500,7600;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.DotProductOpNode;10360;25750,11400;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10361;26000,11400;Inherit;False;2;2;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;1;FLOAT3;0
@@ -5956,7 +6018,7 @@ Node;AmplifyShaderEditor.SaturateNode;10397;28750,11400;Inherit;False;1;0;FLOAT;
 Node;AmplifyShaderEditor.RangedFloatNode;10398;24000,12870;Inherit;False;Constant;_Float118;Float 118;67;0;Create;True;0;0;0;False;0;False;1E-06;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMaxOpNode;10399;29000,11400;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;10400;24000,13080;Inherit;False;Constant;_Float119;Float 119;67;0;Create;True;0;0;0;False;0;False;5;0;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;10401;24000,13290;Inherit;False;Property;_HairBandViewFalloff;Anisotropic Concentration (0 Broad - 1 Focused);43;0;Create;True;0;0;0;True;0;False;1;0;0;1;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;10401;24000,13290;Inherit;False;Property;_HairBandViewFalloff;Anisotropic Concentration (0 Broad - 1 Focused);42;0;Create;True;0;0;0;True;0;False;1;0;0;1;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SaturateNode;10402;24250,11610;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10403;24500,11610;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.Exp2OpNode;10404;24750,11820;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
@@ -5969,7 +6031,7 @@ Node;AmplifyShaderEditor.SaturateNode;10413;24500,11820;Inherit;False;1;0;FLOAT;
 Node;AmplifyShaderEditor.RangedFloatNode;10414;24000,14340;Inherit;False;Constant;_Float122;Float 122;67;0;Create;True;0;0;0;False;0;False;-0.05;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;10415;24000,14550;Inherit;False;Constant;_Float123;Float 123;67;0;Create;True;0;0;0;False;0;False;0.2;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SwizzleNode;10417;24250,12240;Inherit;False;FLOAT3;0;1;2;2;1;0;FLOAT4;0,0,0,0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.RangedFloatNode;10418;24000,14970;Inherit;False;Property;_HairDiffuseNormalInfluence;Diffuse Normal Detail;36;0;Create;True;0;0;0;True;0;False;0;0;0;1;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;10418;24000,14970;Inherit;False;Property;_HairDiffuseNormalInfluence;Diffuse Normal Detail;35;0;Create;True;0;0;0;True;0;False;0;0;0;1;0;1;FLOAT;0
 Node;AmplifyShaderEditor.LerpOp;10419;24500,12030;Inherit;False;3;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;2;FLOAT;0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.DotProductOpNode;10420;24750,12030;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;10421;24000,15180;Inherit;False;Constant;_Float125;Float 125;67;0;Create;True;0;0;0;False;0;False;1E-12;0;0;0;0;1;FLOAT;0
@@ -6014,7 +6076,7 @@ Node;AmplifyShaderEditor.RangedFloatNode;10459;24000,15200;Inherit;False;Constan
 Node;AmplifyShaderEditor.SimpleMaxOpNode;10460;24750,15200;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SqrtOpNode;10461;25000,15200;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleDivideOpNode;10462;25250,15200;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.RangedFloatNode;10464;24000,15410;Inherit;False;Property;_HairHighlightShift;Highlight Band Position;37;0;Create;True;0;0;0;True;0;False;0.375;0;-1;1;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;10464;24000,15410;Inherit;False;Property;_HairHighlightShift;Highlight Band Position;36;0;Create;True;0;0;0;True;0;False;0.375;0;-1;1;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleAddOpNode;10465;34500,15200;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleAddOpNode;10466;34750,15200;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;10467;24000,15620;Inherit;False;Constant;_Float132;Float 132;67;0;Create;True;0;0;0;False;0;False;0.001;0;0;0;0;1;FLOAT;0
@@ -6040,9 +6102,9 @@ Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10486;35250,15620;Inherit;False;2;
 Node;AmplifyShaderEditor.SimpleDivideOpNode;10487;36250,15410;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.ExpOpNode;10488;36500,15410;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10489;36750,15200;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;10490;24000,16460;Inherit;False;Property;_HairSecondaryOffset;Secondary Band Offset;38;0;Create;True;0;0;0;True;0;False;-0.017;0;-0.5;0.5;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;10490;24000,16460;Inherit;False;Property;_HairSecondaryOffset;Secondary Band Offset;37;0;Create;True;0;0;0;True;0;False;-0.017;0;-0.5;0.5;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleAddOpNode;10491;35000,15830;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;10492;24000,16670;Inherit;False;Property;_HairSecondaryWidth;Secondary Width;39;0;Create;True;0;0;0;True;0;False;0.2707317;0;0;1;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;10492;24000,16670;Inherit;False;Property;_HairSecondaryWidth;Secondary Width;38;0;Create;True;0;0;0;True;0;False;0.2707317;0;0;1;0;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;10493;24000,16880;Inherit;False;Constant;_Float138;Float 138;67;0;Create;True;0;0;0;False;0;False;0.001;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;10494;24000,17090;Inherit;False;Constant;_Float139;Float 139;67;0;Create;True;0;0;0;False;0;False;0.6;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SaturateNode;10495;24250,15620;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
@@ -6066,18 +6128,18 @@ Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10512;35500,15830;Inherit;False;2;
 Node;AmplifyShaderEditor.SimpleDivideOpNode;10513;36500,15830;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.ExpOpNode;10514;36750,15620;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10515;37000,15200;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;10516;24000,17720;Inherit;False;Property;_HairSecondaryStrength;Secondary Strength;45;0;Create;True;0;0;0;True;0;False;0;0;0;10;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;10516;24000,17720;Inherit;False;Property;_HairSecondaryStrength;Secondary Strength;44;0;Create;True;0;0;0;True;0;False;0;0;0;10;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10517;37250,15200;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleAddOpNode;10518;37500,15200;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SaturateNode;10519;37750,15200;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10520;38000,15200;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleAddOpNode;10521;34500,15410;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;10522;24000,17930;Inherit;False;Property;_HairUndercoatOffset;Undercoat Band Offset;41;0;Create;True;0;0;0;True;0;False;-0.026;0;-0.5;0.5;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;10522;24000,17930;Inherit;False;Property;_HairUndercoatOffset;Undercoat Band Offset;40;0;Create;True;0;0;0;True;0;False;-0.026;0;-0.5;0.5;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleAddOpNode;10523;34750,15410;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;10524;24000,18140;Inherit;False;Constant;_Float144;Float 144;67;0;Create;True;0;0;0;False;0;False;0.35;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10525;29750,15200;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleAddOpNode;10526;35000,16040;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;10527;24000,18350;Inherit;False;Property;_HairUndercoatWidth;Undercoat Width;42;0;Create;True;0;0;0;True;0;False;0.3374085;0;0;1;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;10527;24000,18350;Inherit;False;Property;_HairUndercoatWidth;Undercoat Width;41;0;Create;True;0;0;0;True;0;False;0.3374085;0;0;1;0;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;10528;24000,18560;Inherit;False;Constant;_Float146;Float 146;67;0;Create;True;0;0;0;False;0;False;0.001;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;10529;24000,18770;Inherit;False;Constant;_Float147;Float 147;67;0;Create;True;0;0;0;False;0;False;0.6;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SaturateNode;10530;24250,16040;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
@@ -6119,7 +6181,7 @@ Node;AmplifyShaderEditor.RangedFloatNode;10572;24000,20890;Inherit;False;Constan
 Node;AmplifyShaderEditor.RangedFloatNode;10573;24000,21100;Inherit;False;Constant;_Float156;Float 156;67;0;Create;True;0;0;0;False;0;False;0.12;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SmoothstepOpNode;10574;35000,19000;Inherit;False;3;0;FLOAT;0;False;1;FLOAT;0;False;2;FLOAT;1;False;1;FLOAT;0
 Node;AmplifyShaderEditor.LerpOp;10575;35250,19000;Inherit;False;3;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;2;FLOAT;0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.RangedFloatNode;10577;24000,21520;Inherit;False;Property;_HairChromaticTint;Green Pink Fringe;35;0;Create;True;0;0;0;True;0;False;0;0;0;1;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;10577;24000,21520;Inherit;False;Property;_HairChromaticTint;Green Pink Fringe;34;0;Create;True;0;0;0;True;0;False;0;0;0;1;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10579;35750,19000;Inherit;False;2;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.SimpleSubtractOpNode;10580;38250,19000;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.RangedFloatNode;10581;24000,21730;Inherit;False;Constant;_Float158;Float 158;67;0;Create;True;0;0;0;False;0;False;0;0;0;0;0;1;FLOAT;0
@@ -6127,7 +6189,7 @@ Node;AmplifyShaderEditor.SimpleMaxOpNode;10582;38500,19000;Inherit;False;2;0;FLO
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10583;38250,19210;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10584;38500,19210;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT3;0,0,0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.SaturateNode;10585;38750,19000;Inherit;False;1;0;FLOAT3;0,0,0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.RangedFloatNode;10588;24000,21940;Inherit;False;Property;_HairHighlightDebug;Hair Debug View;60;0;Create;True;0;0;0;True;0;False;0;0;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;10588;24000,21940;Inherit;False;Property;_HairHighlightDebug;Hair Debug View;59;0;Create;True;0;0;0;True;0;False;0;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;10590;24000,22150;Inherit;False;Constant;_Float160;Float 160;67;0;Create;True;0;0;0;False;0;False;0.5;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.StepOpNode;10591;24250,19420;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;10593;24000,22360;Inherit;False;Constant;_Float161;Float 161;67;0;Create;True;0;0;0;False;0;False;1.5;0;0;0;0;1;FLOAT;0
@@ -6167,15 +6229,15 @@ Node;AmplifyShaderEditor.RangedFloatNode;10629;24000,25300;Inherit;False;Constan
 Node;AmplifyShaderEditor.StepOpNode;10630;24250,21730;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMaxOpNode;10631;24500,19420;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10632;24750,19210;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;13002;23056,23344;Inherit;False;Property;_HairFringeStrengthA;Fringe Side A Strength;62;0;Create;True;0;0;0;True;0;False;1;0;0;1;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;13002;23056,23344;Inherit;False;Property;_HairFringeStrengthA;Fringe Side A Strength;61;0;Create;True;0;0;0;True;0;False;1;0;0;1;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SwizzleNode;13005;23456,23632;Inherit;False;FLOAT3;0;1;2;2;1;0;COLOR;0,0,0,0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.DotProductOpNode;15000;24280,30500;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;15001;24000,30500;Inherit;False;Constant;_Float110;Float 110;100;0;Create;True;0;0;0;False;0;False;1E-12;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMaxOpNode;15002;24560,30500;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SqrtOpNode;15003;24840,30500;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleDivideOpNode;15004;25120,30500;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.RangedFloatNode;15005;24000,30720;Inherit;False;Property;_HairLightTiltLeftMax;Light Tilt Left Max (Degrees);67;0;Create;True;0;0;0;True;0;False;30;0;0;90;0;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;15006;24000,30940;Inherit;False;Property;_HairLightTiltRightMax;Light Tilt Right Max (Degrees);68;0;Create;True;0;0;0;True;0;False;30;0;0;90;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;15005;24000,30720;Inherit;False;Property;_HairLightTiltLeftMax;Light Tilt Left Max (Degrees);66;0;Create;True;0;0;0;True;0;False;30;0;0;90;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;15006;24000,30940;Inherit;False;Property;_HairLightTiltRightMax;Light Tilt Right Max (Degrees);67;0;Create;True;0;0;0;True;0;False;30;0;0;90;0;1;FLOAT;0
 Node;AmplifyShaderEditor.DotProductOpNode;15007;25400,30500;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.DotProductOpNode;15008;24280,30720;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;15009;24000,31160;Inherit;False;Constant;_Float142;Float 142;100;0;Create;True;0;0;0;False;0;False;1E-06;0;0;0;0;1;FLOAT;0
@@ -6261,25 +6323,25 @@ Node;AmplifyShaderEditor.GetLocalVarNode;15091;20400,9232;Inherit;False;15090;Em
 Node;AmplifyShaderEditor.SwizzleNode;13004;23392,23136;Inherit;False;FLOAT3;0;1;2;2;1;0;COLOR;0,0,0,0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.SaturateNode;13006;23376,23344;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;10606;34032,19072;Inherit;False;Constant;_Float165;Float 165;67;0;Create;True;0;0;0;False;0;False;0.5;0;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.ColorNode;13000;23072,23136;Inherit;False;Property;_HairFringeColorA;Fringe Side A Color;61;1;[HDR];Create;True;0;0;0;True;0;False;1,0.8,1,1;0,0,0,0;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
+Node;AmplifyShaderEditor.ColorNode;13000;23072,23136;Inherit;False;Property;_HairFringeColorA;Fringe Side A Color;60;1;[HDR];Create;True;0;0;0;True;0;False;1,0.8,1,1;0,0,0,0;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.RangedFloatNode;10608;34256,19104;Inherit;False;Constant;_Float166;Float 166;67;0;Create;True;0;0;0;False;0;False;0.5;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SaturateNode;13007;23456,23760;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;13003;23056,23840;Inherit;False;Property;_HairFringeStrengthB;Fringe Side B Strength;64;0;Create;True;0;0;0;True;0;False;1;0;0;1;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;13003;23056,23840;Inherit;False;Property;_HairFringeStrengthB;Fringe Side B Strength;63;0;Create;True;0;0;0;True;0;False;1;0;0;1;0;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;15092;23472,23552;Inherit;False;Constant;_Float120;Float 120;102;0;Create;True;0;0;0;False;0;False;1;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.LerpOp;13009;23680,23616;Inherit;False;3;0;FLOAT3;1,1,1;False;1;FLOAT3;0,0,0;False;2;FLOAT;0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.LerpOp;13008;23568,23120;Inherit;False;3;0;FLOAT3;1,1,1;False;1;FLOAT3;0,0,0;False;2;FLOAT;0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.ColorNode;13001;23072,23616;Inherit;False;Property;_HairFringeColorB;Fringe Side B Color;63;1;[HDR];Create;True;0;0;0;True;0;False;0.79,1,0.94,1;0,0,0,0;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
+Node;AmplifyShaderEditor.ColorNode;13001;23072,23616;Inherit;False;Property;_HairFringeColorB;Fringe Side B Color;62;1;[HDR];Create;True;0;0;0;True;0;False;0.79,1,0.94,1;0,0,0,0;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.Vector3Node;10570;23792,20480;Inherit;False;Constant;_Vector59;Vector 59;67;0;Create;True;0;0;0;False;0;False;1,0.8,1;0,0,0;0;4;FLOAT3;0;FLOAT;1;FLOAT;2;FLOAT;3
 Node;AmplifyShaderEditor.RangedFloatNode;10610;24000,20464;Inherit;False;Constant;_Float167;Float 167;67;0;Create;True;0;0;0;False;0;False;5.5;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;10354;28752,7744;Inherit;False;Constant;_Float108;Float 108;67;0;Create;True;0;0;0;False;0;False;0.5;0;0;0;0;1;FLOAT;0
-Node;AmplifyShaderEditor.ColorNode;10553;23680,19200;Inherit;False;Property;_HairUndercoatColor;Undercoat Color;40;1;[HDR];Create;True;0;0;0;True;0;False;0.245184,0.3223107,0.4842767,1;0,0,0,0;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
+Node;AmplifyShaderEditor.ColorNode;10553;23680,19200;Inherit;False;Property;_HairUndercoatColor;Undercoat Color;39;1;[HDR];Create;True;0;0;0;True;0;False;0.245184,0.3223107,0.4842767,1;0,0,0,0;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.LerpOp;10578;35520,18992;Inherit;False;3;0;FLOAT3;1,1,1;False;1;FLOAT3;0,0,0;False;2;FLOAT;0;False;1;FLOAT3;0
-Node;AmplifyShaderEditor.ColorNode;10002;24000,420;Inherit;False;Property;_HairHighlightColor;Highlight Color;56;1;[HDR];Create;True;0;0;0;True;0;False;1,1,1,1;0,0,0,0;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
+Node;AmplifyShaderEditor.ColorNode;10002;24000,420;Inherit;False;Property;_HairHighlightColor;Highlight Color;55;1;[HDR];Create;True;0;0;0;True;0;False;1,1,1,1;0,0,0,0;True;True;0;6;COLOR;0;FLOAT;1;FLOAT;2;FLOAT;3;FLOAT;4;FLOAT3;5
 Node;AmplifyShaderEditor.LerpOp;10633;41728,18784;Inherit;False;3;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;2;FLOAT;0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.RegisterLocalVarNode;15090;41920,18784;Inherit;False;Emission;-1;True;1;0;FLOAT3;0,0,0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.SaturateNode;10557;37728,18864;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10556;37520,18832;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;10555;37152,18880;Inherit;False;Property;_HairUndercoatStrength;Undercoat Strength;44;0;Create;True;0;0;0;True;0;False;0.98;0;0;10;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;10555;37152,18880;Inherit;False;Property;_HairUndercoatStrength;Undercoat Strength;43;0;Create;True;0;0;0;True;0;False;0.98;0;0;10;0;1;FLOAT;0
 Node;AmplifyShaderEditor.LerpOp;10558;38016,18816;Inherit;False;3;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;2;FLOAT;0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;10586;39008,19024;Inherit;False;2;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.SimpleAddOpNode;10587;39280,18832;Inherit;False;2;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT3;0
@@ -6329,8 +6391,8 @@ Node;AmplifyShaderEditor.RangedFloatNode;14041;24048,28880;Inherit;False;Constan
 Node;AmplifyShaderEditor.ASinOpNode;14042;26000,27344;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;14043;26288,27344;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SinOpNode;14044;26560,27120;Inherit;False;1;0;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;14045;24048,29104;Inherit;False;Property;_HairViewOffsetUp;View Offset Up Max;65;0;Create;True;0;0;0;True;0;False;0.1;0;0;1;0;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;14046;24048,29328;Inherit;False;Property;_HairViewOffsetDown;View Offset Down Max;66;0;Create;True;0;0;0;True;0;False;0.1;0;0;1;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;14045;24048,29104;Inherit;False;Property;_HairViewOffsetUp;View Offset Up Max;64;0;Create;True;0;0;0;True;0;False;0.1;0;0;1;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;14046;24048,29328;Inherit;False;Property;_HairViewOffsetDown;View Offset Down Max;65;0;Create;True;0;0;0;True;0;False;0.1;0;0;1;0;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;14047;24048,29536;Inherit;False;Constant;_Float124;Float 124;98;0;Create;True;0;0;0;False;0;False;-1;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.RangedFloatNode;14048;24048,29760;Inherit;False;Constant;_Float131;Float 131;98;0;Create;True;0;0;0;False;0;False;0;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleMaxOpNode;14049;24320,28000;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
@@ -6339,12 +6401,10 @@ Node;AmplifyShaderEditor.RangedFloatNode;14051;24048,29984;Inherit;False;Constan
 Node;AmplifyShaderEditor.SimpleMaxOpNode;14052;24320,28224;Inherit;False;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.ClampOpNode;14053;26848,27120;Inherit;False;3;0;FLOAT;0;False;1;FLOAT;0;False;2;FLOAT;1;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleAddOpNode;14054;27680,26896;Inherit;False;2;2;0;FLOAT;0;False;1;FLOAT;0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.RangedFloatNode;156;4150,7720;Float;False;Property;_Q2_156;漫射 BSDF.004 / Roughness;10;0;Create;True;0;0;0;False;0;False;0;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleDivideOpNode;15045;27280,27120;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.DotProductOpNode;14031;27424,26912;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.SimpleDivideOpNode;14030;26976,27616;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT;0;False;1;FLOAT3;0
 Node;AmplifyShaderEditor.DotProductOpNode;10463;34352,14960;Inherit;False;2;0;FLOAT3;0,0,0;False;1;FLOAT3;0,0,0;False;1;FLOAT;0
-Node;AmplifyShaderEditor.RegisterLocalVarNode;15093;2384,18416;Inherit;False;myVarName;-1;True;1;0;FLOAT;0;False;1;FLOAT;0
 Node;AmplifyShaderEditor.RegisterLocalVarNode;15096;-6480,1776;Inherit;False;RGBA;-1;True;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
 Node;AmplifyShaderEditor.GetLocalVarNode;15097;20064,9024;Inherit;False;15096;RGBA;1;0;OBJECT;;False;1;FLOAT4;0
 Node;AmplifyShaderEditor.SimpleMultiplyOpNode;9002;20256,9040;Inherit;False;2;2;0;FLOAT4;0,0,0,0;False;1;FLOAT;0;False;1;FLOAT4;0
@@ -6364,13 +6424,13 @@ Node;AmplifyShaderEditor.CustomExpressionNode;10161;23920,7696;Float;False;retur
 Node;AmplifyShaderEditor.CustomExpressionNode;10108;23952,6960;Float;False;return float4(Q2Ctx.B,0)@;4;Create;1;True;I0;FLOAT4;0,0,0,0;In;;Float;False;URP B;True;False;0;;False;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
 Node;AmplifyShaderEditor.CustomExpressionNode;10104;23936,6736;Float;False;return float4(Q2Ctx.T,0)@;4;Create;1;True;I0;FLOAT4;0,0,0,0;In;;Float;False;URP T;True;False;0;;False;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
 Node;AmplifyShaderEditor.GetLocalVarNode;15105;23570.72,7203.661;Inherit;False;15099;Surface;1;0;OBJECT;;False;1;FLOAT4;0
-Node;AmplifyShaderEditor.RangedFloatNode;10160;23664,7696;Inherit;False;Property;_HairNoiseUV;Noise UV Channel;48;0;Create;True;0;0;0;True;0;False;3;0;0;0;0;1;FLOAT;0
+Node;AmplifyShaderEditor.RangedFloatNode;10160;23664,7696;Inherit;False;Property;_HairNoiseUV;Noise UV Channel;47;0;Create;True;0;0;0;True;0;False;3;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.CustomExpressionNode;10409;23744,13968;Float;False;Light l=GetMainLight(HSShadowCoord(Q2Ctx.posWS))@return float4(l.color,0)@;4;Create;1;True;I0;FLOAT4;0,0,0,0;In;;Float;False;URP main light colour;True;False;0;;False;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
 Node;AmplifyShaderEditor.CustomExpressionNode;10408;23744,13728;Float;False;Light l=GetMainLight(HSShadowCoord(Q2Ctx.posWS))@return float4(l.direction,l.distanceAttenuation)@;4;Create;1;True;I0;FLOAT4;0,0,0,0;In;;Float;False;URP main light;True;False;0;;False;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
 Node;AmplifyShaderEditor.CustomExpressionNode;10411;23712,14176;Float;False;Light l=GetMainLight(HSShadowCoord(Q2Ctx.posWS))@return HsinCharacterShadowAttenuation(l.shadowAttenuation,Q2Ctx.localShadow)@;4;Create;1;True;I0;FLOAT4;0,0,0,0;In;;Float;False;URP shadow visibility;True;False;0;;False;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
 Node;AmplifyShaderEditor.CustomExpressionNode;10416;23728,14480;Float;False;return float4(Q2Ctx.geoN,0)@;4;Create;1;True;I0;FLOAT4;0,0,0,0;In;;Float;False;URP geoN;True;False;0;;False;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
 Node;AmplifyShaderEditor.GetLocalVarNode;15106;23232.73,13942.77;Inherit;False;15099;Surface;1;0;OBJECT;;False;1;FLOAT4;0
-Node;AmplifyShaderEditor.TexturePropertyNode;2102;-8224,2784;Inherit;True;Property;_Tex2;Highlight Mask;33;0;Create;True;0;0;0;True;0;False;3f0f6a6210c448a784d572909096c9e2;3f0f6a6210c448a784d572909096c9e2;False;white;Auto;Texture2D;-1;0;2;SAMPLER2D;0;SAMPLERSTATE;1
+Node;AmplifyShaderEditor.TexturePropertyNode;2102;-8224,2784;Inherit;True;Property;_Tex2;Highlight Mask;32;0;Create;True;0;0;0;True;0;False;3f0f6a6210c448a784d572909096c9e2;3f0f6a6210c448a784d572909096c9e2;False;white;Auto;Texture2D;-1;0;2;SAMPLER2D;0;SAMPLERSTATE;1
 Node;AmplifyShaderEditor.CustomExpressionNode;113;-7824,2688;Float;False;return Q2Cubic(TEXTURE2D_ARGS(_Tex2,sampler_Hsin_linear_repeat),HSUV(Q2Ctx,I0.x).xy,_Tex2_TexelSize)@;4;Create;3;True;I0;FLOAT4;0,0,0,0;In;;Float;False;True;I1;FLOAT4;0,0,0,0;In;;Float;False;True;I2;SAMPLER2D;0,0,0,0;In;;Float;False;HM_Cubic;True;False;0;;False;3;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0,0,0,0;False;2;SAMPLER2D;0,0,0,0;False;1;FLOAT4;0
 Node;AmplifyShaderEditor.RangedFloatNode;112;-8176,2544;Float;False;Property;_Q2_112;图像纹理.009 / UV Channel;6;0;Create;True;0;0;0;False;0;False;0;0;0;0;0;1;FLOAT;0
 Node;AmplifyShaderEditor.RegisterLocalVarNode;1004;-7632,2688;Inherit;False;UV_Chanel009;-1;True;1;0;FLOAT4;0,0,0,0;False;1;FLOAT4;0
@@ -6385,29 +6445,10 @@ Node;AmplifyShaderEditor.TemplateMultiPassMasterNode;7;0,0;Float;False;False;-1;
 Node;AmplifyShaderEditor.TemplateMultiPassMasterNode;8;0,0;Float;False;False;-1;3;UnityEditor.ShaderGraphLitGUI;0;12;New Amplify Shader;94348b07e5e8bab40bd6c8a1e3df54cd;True;SceneSelectionPass;0;8;SceneSelectionPass;0;False;False;False;False;False;False;False;False;False;False;False;False;True;0;False;;False;True;0;False;;False;False;False;False;False;False;False;False;False;True;False;0;False;;255;False;;255;False;;0;False;;0;False;;0;False;;0;False;;0;False;;0;False;;0;False;;0;False;;False;True;1;False;;True;3;False;;True;True;0;False;;0;False;;True;4;RenderPipeline=UniversalPipeline;RenderType=Opaque=RenderType;Queue=Geometry=Queue=0;UniversalMaterialType=Lit;True;3;True;12;all;0;False;False;False;False;False;False;False;False;False;False;False;False;True;0;False;;False;True;2;False;;False;False;False;False;False;False;False;False;False;False;False;False;False;False;True;1;LightMode=SceneSelectionPass;False;False;3;Include;;False;;Native;False;0;0;;Include;Assets/Art/Hero/Quadratic/Quadratic2/Shader/Bangs/Shaders/Q2_Bangs_ASE_Functions.hlsl;False;;Custom;False;0;0;;Include;Assets/Art/Hero/Quadratic/Quadratic2/Shader/Bangs/Shaders/Q2ExtraHairInterfaces.hlsl;False;;Custom;False;0;0;;;0;0;Standard;0;False;0
 Node;AmplifyShaderEditor.TemplateMultiPassMasterNode;9;0,0;Float;False;False;-1;3;UnityEditor.ShaderGraphLitGUI;0;12;New Amplify Shader;94348b07e5e8bab40bd6c8a1e3df54cd;True;ScenePickingPass;0;9;ScenePickingPass;0;False;False;False;False;False;False;False;False;False;False;False;False;True;0;False;;False;True;0;False;;False;False;False;False;False;False;False;False;False;True;False;0;False;;255;False;;255;False;;0;False;;0;False;;0;False;;0;False;;0;False;;0;False;;0;False;;0;False;;False;True;1;False;;True;3;False;;True;True;0;False;;0;False;;True;4;RenderPipeline=UniversalPipeline;RenderType=Opaque=RenderType;Queue=Geometry=Queue=0;UniversalMaterialType=Lit;True;3;True;12;all;0;False;False;False;False;False;False;False;False;False;False;False;False;True;0;False;;False;False;False;False;False;False;False;False;False;False;False;False;False;False;False;False;True;1;LightMode=Picking;False;False;3;Include;;False;;Native;False;0;0;;Include;Assets/Art/Hero/Quadratic/Quadratic2/Shader/Bangs/Shaders/Q2_Bangs_ASE_Functions.hlsl;False;;Custom;False;0;0;;Include;Assets/Art/Hero/Quadratic/Quadratic2/Shader/Bangs/Shaders/Q2ExtraHairInterfaces.hlsl;False;;Custom;False;0;0;;;0;0;Standard;0;False;0
 Node;AmplifyShaderEditor.TemplateMultiPassMasterNode;1;20736,8992;Float;False;True;-1;3;Q2BangsASEShaderGUI;0;12;Quadratic2/Bangs/Q2_Bangs_ASE;94348b07e5e8bab40bd6c8a1e3df54cd;True;Forward;0;1;Forward;21;False;False;False;False;False;False;False;False;False;False;False;False;True;0;False;;False;True;2;False;;False;False;False;False;False;False;False;False;False;True;False;0;False;;255;False;;255;False;;0;False;;0;False;;0;False;;0;False;;0;False;;0;False;;0;False;;0;False;;False;True;2;False;;True;3;False;;True;True;0;False;;0;False;;True;4;RenderPipeline=UniversalPipeline;RenderType=Transparent=RenderType;Queue=Transparent=Queue=0;UniversalMaterialType=Lit;True;4;True;12;all;0;False;True;1;5;False;;10;False;;1;1;False;;10;False;;False;False;False;False;False;False;False;False;False;False;False;False;False;False;True;True;True;True;True;0;False;;False;False;False;False;False;False;False;True;False;0;False;;255;False;;255;False;;0;False;;0;False;;0;False;;0;False;;0;False;;0;False;;0;False;;0;False;;False;True;2;False;;True;3;False;;True;True;0;False;;0;False;;True;1;LightMode=UniversalForwardOnly;False;False;3;Include;;False;;Native;False;0;0;;Include;Assets/Art/Hero/Quadratic/Quadratic2/Shader/Bangs/Shaders/Q2_Bangs_ASE_Functions.hlsl;False;;Custom;False;0;0;;Include;Assets/Art/Hero/Quadratic/Quadratic2/Shader/Bangs/Shaders/Q2ExtraHairInterfaces.hlsl;False;;Custom;False;0;0;;;0;0;Standard;43;Lighting Model;0;0;Workflow;0;0;Surface;1;0;  Refraction Model;0;0;  Blend;0;0;Two Sided;0;0;Alpha Clipping;0;0;  Use Shadow Threshold;0;0;Fragment Normal Space,InvertActionOnDeselection;0;0;Forward Only;1;0;Transmission;0;0;  Transmission Shadow;0.5,False,;0;Translucency;0;0;  Translucency Strength;1,False,;0;  Normal Distortion;0.5,False,;0;  Scattering;2,False,;0;  Direct;0.9,False,;0;  Ambient;0.1,False,;0;  Shadow;0.5,False,;0;Cast Shadows;0;0;Receive Shadows;1;0;Receive SSAO;0;0;GPU Instancing;1;0;LOD CrossFade;0;0;Built-in Fog;1;0;_FinalColorxAlpha;0;0;Meta Pass;0;0;Override Baked GI;0;0;Extra Pre Pass;0;0;Tessellation;0;0;  Phong;0;0;  Strength;0.5,False,;0;  Type;0;0;  Tess;16,False,;0;  Min;10,False,;0;  Max;25,False,;0;  Edge Length;16,False,;0;  Max Displacement;25,False,;0;Write Depth;0;0;  Early Z;0;0;Vertex Position,InvertActionOnDeselection;1;0;Debug Display;0;0;Clear Coat;0;0;0;10;False;True;False;True;False;True;True;True;True;True;False;;True;0
-Node;AmplifyShaderEditor.CommentaryNode;3544;-672,9872;Inherit;False;258.667;240;节点计算 115;0;ASE Native 115;0.25,0.6,0.75,1;0;0
 Node;AmplifyShaderEditor.CommentaryNode;15087;23950,30450;Inherit;False;4860;4720;上限约束头部空间光源半角方向的侧向转角（度），不是屏幕斜线测量角度。亮区集中度用真实 normalize(L+V)、发丝切向 T 与横截面法线计算；0 为宽分布，1 更集中。主副光带共用倾转限制；既有上下观察限幅继续保留。全部原生节点。;0;新增高光 · 左右倾转限幅 / 光源-视线-发丝集中度;0.4,0.65,0.25,1;0;0
 Node;AmplifyShaderEditor.CommentaryNode;10637;23950,11350;Inherit;False;6100;5140;源材质附加高光；原生 ASE 连线，可直接修改。;0;暗部遮罩与视角包络;0.75,0.5,0.16,1;0;0
-Node;AmplifyShaderEditor.CommentaryNode;3538;-650,-50;Inherit;False;8860;6040;01 主光高光 GGX / D · G · Fresnel · Clearcoat;0;01 主光高光 GGX / D · G · Fresnel · Clearcoat;0.8,0.55,0.15,1;0;0
-Node;AmplifyShaderEditor.CommentaryNode;3547;9350,11250;Inherit;False;2380;790;HM 绿通道粗糙度;0;HM 绿通道粗糙度;0.25,0.6,0.75,1;0;0
-Node;AmplifyShaderEditor.CommentaryNode;3546;4950,11250;Inherit;False;100;100;节点计算 121;0;ASE Native 121;0.25,0.6,0.75,1;0;0
-Node;AmplifyShaderEditor.CommentaryNode;3548;14350,11250;Inherit;False;2140;790;高光明度色阶;0;高光明度色阶;0.25,0.6,0.75,1;0;0
-Node;AmplifyShaderEditor.CommentaryNode;3553;-50,15850;Inherit;False;580;320;光照 RGB → HSV;0;光照 RGB → HSV;0.25,0.6,0.75,1;0;0
-Node;AmplifyShaderEditor.CommentaryNode;3545;-650,11250;Inherit;False;2380;790;HM 红通道高光遮罩;0;HM 红通道高光遮罩;0.25,0.6,0.75,1;0;0
-Node;AmplifyShaderEditor.CommentaryNode;3559;9350,18150;Inherit;False;2620;1420;高光颜色 HSV;0;高光颜色 HSV;0.25,0.6,0.75,1;0;0
-Node;AmplifyShaderEditor.CommentaryNode;3551;9350,13550;Inherit;False;2380;790;HM 蓝通道高光遮罩;0;HM 蓝通道高光遮罩;0.25,0.6,0.75,1;0;0
-Node;AmplifyShaderEditor.CommentaryNode;3555;9350,15850;Inherit;False;2620;1250;明暗三段色阶;0;明暗三段色阶;0.25,0.6,0.75,1;0;0
-Node;AmplifyShaderEditor.CommentaryNode;3554;4950,15850;Inherit;False;100;100;节点计算 159;0;ASE Native 159;0.25,0.6,0.75,1;0;0
-Node;AmplifyShaderEditor.CommentaryNode;3550;4950,13550;Inherit;False;100;100;节点计算 147;0;ASE Native 147;0.25,0.6,0.75,1;0;0
-Node;AmplifyShaderEditor.CommentaryNode;3549;-650,13550;Inherit;False;2860;540;红遮罩 × 高光色阶;0;红遮罩 × 高光色阶;0.25,0.6,0.75,1;0;0
 Node;AmplifyShaderEditor.CommentaryNode;3556;14350,15850;Inherit;False;2620;1420;亮部颜色 HSV;0;亮部颜色 HSV;0.25,0.6,0.75,1;0;0
-Node;AmplifyShaderEditor.CommentaryNode;3552;14350,13550;Inherit;False;3100;540;高光遮罩组合;0;高光遮罩组合;0.25,0.6,0.75,1;0;0
-Node;AmplifyShaderEditor.CommentaryNode;3560;14350,18150;Inherit;False;1900;980;高光亮度与对比度;0;高光亮度与对比度;0.25,0.6,0.75,1;0;0
-Node;AmplifyShaderEditor.CommentaryNode;3542;4350,8950;Inherit;False;2380;790;FTM 透明度色阶;0;FTM 透明度色阶;0.25,0.6,0.75,1;0;0
-Node;AmplifyShaderEditor.CommentaryNode;3541;-50,8950;Inherit;False;100;100;节点计算 104;0;ASE Native 104;0.25,0.6,0.75,1;0;0
 Node;AmplifyShaderEditor.CommentaryNode;3558;4950,18150;Inherit;False;2980;100;亮部与暗部颜色混合;0;亮部与暗部颜色混合;0.25,0.6,0.75,1;0;0
-Node;AmplifyShaderEditor.CommentaryNode;3564;14350,20450;Inherit;False;1420;320;光照色调 HSV;0;光照色调 HSV;0.25,0.6,0.75,1;0;0
-Node;AmplifyShaderEditor.CommentaryNode;3563;9950,20450;Inherit;False;100;100;节点计算 190;0;ASE Native 190;0.25,0.6,0.75,1;0;0
 WireConnection;2000;0;2001;0
 WireConnection;2000;1;2002;0
 WireConnection;2000;2;2003;0
@@ -6461,34 +6502,34 @@ WireConnection;3095;0;3091;0
 WireConnection;3095;1;3091;0
 WireConnection;3097;0;3095;0
 WireConnection;3097;1;3096;0
+WireConnection;3089;0;15103;0
+WireConnection;3098;0;3097;0
 WireConnection;3093;0;3091;0
 WireConnection;3093;1;3091;0
-WireConnection;3098;0;3097;0
-WireConnection;3089;0;15103;0
 WireConnection;3090;0;3089;0
-WireConnection;3094;0;3092;0
-WireConnection;3094;1;3093;0
 WireConnection;3099;0;3091;0
 WireConnection;3099;1;3098;0
+WireConnection;3094;0;3092;0
+WireConnection;3094;1;3093;0
 WireConnection;3100;0;3090;0
 WireConnection;3100;1;3099;0
 WireConnection;3100;2;3094;0
 WireConnection;3103;0;3100;0
 WireConnection;3104;0;3103;0
-WireConnection;3105;0;3100;0
 WireConnection;3111;0;3100;0
 WireConnection;3111;1;3104;0
+WireConnection;3105;0;3100;0
+WireConnection;3112;0;3111;0
 WireConnection;3101;0;1002;0
+WireConnection;3109;0;3100;0
 WireConnection;3106;0;3105;0
 WireConnection;3107;0;3100;0
-WireConnection;3109;0;3100;0
-WireConnection;3112;0;3111;0
-WireConnection;3102;0;1003;0
-WireConnection;3108;0;3107;0
-WireConnection;3110;0;3109;0
 WireConnection;3113;0;3106;0
 WireConnection;3113;1;3112;0
+WireConnection;3102;0;1003;0
 WireConnection;3115;0;3101;0
+WireConnection;3110;0;3109;0
+WireConnection;3108;0;3107;0
 WireConnection;3114;0;3113;0
 WireConnection;3114;1;3108;0
 WireConnection;3116;0;3102;0
@@ -6499,34 +6540,37 @@ WireConnection;3117;1;3116;0
 WireConnection;3118;0;155;0
 WireConnection;3119;0;3118;0
 WireConnection;3119;1;3117;0
+WireConnection;3122;0;1000;0
 WireConnection;3121;0;3119;0
 WireConnection;3121;1;3120;0
-WireConnection;3122;0;1000;0
 WireConnection;3123;0;3121;0
 WireConnection;3123;1;3122;0
 WireConnection;3125;0;3123;0
 WireConnection;3125;3;3124;0
-WireConnection;3126;0;3125;0
+WireConnection;15110;0;3125;0
+WireConnection;3126;0;15111;0
 WireConnection;3127;0;3126;0
-WireConnection;3128;0;3125;0
+WireConnection;3128;0;15111;0
 WireConnection;3129;0;3127;0
 WireConnection;3129;3;3128;0
-WireConnection;3130;0;3129;0
-WireConnection;3131;0;3130;0
+WireConnection;15118;0;3129;0
+WireConnection;3130;0;15119;0
+WireConnection;15121;0;3130;0
 WireConnection;3136;0;162;0
 WireConnection;3137;0;160;0
 WireConnection;168;0;167;0
 WireConnection;168;1;15109;0
 WireConnection;168;2;2100;0
+WireConnection;3131;0;15122;0
 WireConnection;3021;0;168;0
 WireConnection;3042;0;168;0
-WireConnection;3133;0;3131;0
-WireConnection;3133;1;3132;0
 WireConnection;3134;0;160;0
 WireConnection;3138;0;3136;0
 WireConnection;3138;1;3137;0
 WireConnection;3146;0;164;0
 WireConnection;3147;0;162;0
+WireConnection;3133;0;3131;0
+WireConnection;3133;1;3132;0
 WireConnection;3022;0;3021;0
 WireConnection;3043;0;3042;0
 WireConnection;3135;0;3133;0
@@ -6561,6 +6605,8 @@ WireConnection;3142;0;3141;0
 WireConnection;3151;0;3145;0
 WireConnection;3151;1;3150;0
 WireConnection;3000;0;102;0
+WireConnection;3501;0;15120;0
+WireConnection;3503;0;15119;0
 WireConnection;3027;0;3025;0
 WireConnection;3027;1;3026;0
 WireConnection;3031;0;3029;0
@@ -6577,9 +6623,11 @@ WireConnection;3143;0;161;0
 WireConnection;3143;1;163;0
 WireConnection;3143;2;3142;0
 WireConnection;3152;0;3151;0
-WireConnection;3001;0;3000;0
 WireConnection;3006;0;107;0
 WireConnection;3007;0;105;0
+WireConnection;3001;0;3000;0
+WireConnection;15116;0;3501;0
+WireConnection;15114;0;3503;0
 WireConnection;3028;0;3027;0
 WireConnection;3032;0;3031;0
 WireConnection;3035;0;3033;0
@@ -6606,11 +6654,14 @@ WireConnection;3059;0;177;0
 WireConnection;3154;0;3153;0
 WireConnection;3005;0;3003;0
 WireConnection;3005;1;3004;0
-WireConnection;3010;0;3008;0
-WireConnection;3010;1;3009;0
 WireConnection;3057;0;3049;0
 WireConnection;3057;1;3053;0
 WireConnection;3057;2;3056;0
+WireConnection;3010;0;3008;0
+WireConnection;3010;1;3009;0
+WireConnection;3504;0;15115;0
+WireConnection;3505;0;191;0
+WireConnection;3502;0;15117;0
 WireConnection;3039;0;3037;0
 WireConnection;3039;1;3036;0
 WireConnection;3039;2;3038;0
@@ -6620,59 +6671,55 @@ WireConnection;3060;1;3057;0
 WireConnection;3060;2;3059;0
 WireConnection;3156;0;3154;0
 WireConnection;3156;1;3155;0
+WireConnection;3061;0;168;0
 WireConnection;3011;0;3005;0
 WireConnection;3011;1;3010;0
-WireConnection;3503;0;3129;0
-WireConnection;3501;0;3129;0
-WireConnection;3061;0;168;0
+WireConnection;3506;0;3502;0
+WireConnection;3506;1;3504;0
+WireConnection;3506;2;3505;0
 WireConnection;3041;0;3039;0
 WireConnection;3041;3;3040;0
 WireConnection;3157;0;3156;0
-WireConnection;3012;0;3011;0
-WireConnection;3502;0;3501;0
-WireConnection;3504;0;3503;0
-WireConnection;3505;0;191;0
 WireConnection;3062;0;3060;0
 WireConnection;3062;3;3061;0
+WireConnection;3012;0;3011;0
+WireConnection;3508;0;3506;0
+WireConnection;3508;3;3507;0
 WireConnection;3158;0;3041;0
 WireConnection;3158;1;3062;0
 WireConnection;3158;2;3157;0
 WireConnection;3013;0;106;0
 WireConnection;3013;1;108;0
 WireConnection;3013;2;3012;0
-WireConnection;3506;0;3502;0
-WireConnection;3506;1;3504;0
-WireConnection;3506;2;3505;0
 WireConnection;3509;0;193;0
+WireConnection;15112;0;3508;0
 WireConnection;3014;0;3013;0
-WireConnection;3508;0;3506;0
-WireConnection;3508;3;3507;0
-WireConnection;3511;0;3509;0
-WireConnection;3511;1;3510;0
 WireConnection;3018;0;110;0
 WireConnection;3499;0;3158;0
+WireConnection;3511;0;3509;0
+WireConnection;3511;1;3510;0
 WireConnection;3020;0;3018;0
 WireConnection;3020;3;3019;0
 WireConnection;3500;0;3158;0
 WireConnection;3500;3;3499;0
-WireConnection;3512;0;3511;0
-WireConnection;3515;0;3508;0
 WireConnection;3016;0;3014;0
 WireConnection;3016;1;3015;0
+WireConnection;3515;0;15113;0
+WireConnection;3512;0;3511;0
 WireConnection;3017;0;3016;0
+WireConnection;3530;0;3020;0
+WireConnection;3520;0;3020;0
 WireConnection;3513;0;3500;0
 WireConnection;3516;0;3514;0
 WireConnection;3516;1;3515;0
 WireConnection;3516;2;3512;0
-WireConnection;3530;0;3020;0
-WireConnection;3520;0;3020;0
-WireConnection;3517;0;3513;0
-WireConnection;3517;1;3516;0
 WireConnection;3522;0;3520;0
 WireConnection;3522;1;3521;0
 WireConnection;3529;0;3017;0
-WireConnection;3518;0;3500;0
 WireConnection;3531;0;3530;0
+WireConnection;3517;0;3513;0
+WireConnection;3517;1;3516;0
+WireConnection;3518;0;3500;0
 WireConnection;3523;0;3522;0
 WireConnection;3524;0;3020;0
 WireConnection;3525;0;3020;0
@@ -7732,4 +7779,4 @@ WireConnection;1;4;3537;0
 WireConnection;1;5;3537;0
 WireConnection;1;6;15089;0
 ASEEND*/
-//CHKSM=370E2B01FBF294B4B6675151EA15EE96D195022C
+//CHKSM=9331ED1F8855F7E4463E4232C7F2E78DC9273064
